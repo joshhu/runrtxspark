@@ -24,9 +24,9 @@
       "url": "https://raw.githubusercontent.com/microsoft/winget-pkgs/master/manifests/t/Terraform-docs/Terraform-docs/v0.25.1/Terraform-docs.Terraform-docs.installer.yaml",
       "title": "winget manifest v0.25.1: terraform-docs-v0.25.1-windows-arm64.zip",
       "type": "release",
-      "checked": "2026-11-14"
+      "checked": "2026-11-29"
     }
   ],
   "addedAt": "2026-11-14",
-  "verifiedAt": "2026-11-14"
+  "verifiedAt": "2026-11-29"
 }

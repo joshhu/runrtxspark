@@ -1,0 +1,36 @@
+{
+  "id": "pdf24-creator",
+  "name": "PDF24 Creator",
+  "vendor": "geek software",
+  "category": "utility",
+  "status": "native",
+  "scope": "windows-on-arm",
+  "maturity": "stable",
+  "confidence": "medium",
+  "version": "11.36.0+",
+  "homepage": "https://tools.pdf24.org",
+  "summary": {
+    "en": "Free PDF creation and editing toolbox; the 11.36.0 release ships arm64 MSI and EXE installers.",
+    "zh-TW": "免費的 PDF 建立與編輯工具箱，11.36.0 版提供 arm64 MSI 與 EXE 安裝檔。"
+  },
+  "caveats": [
+    {
+      "en": "Source covers Windows on Arm in general; RTX Spark was not tested.",
+      "zh-TW": "來源涵蓋一般 Windows on Arm，未針對 RTX Spark 測試。"
+    },
+    {
+      "en": "Only the installer architecture in the winget manifest was confirmed; runtime behavior is untested.",
+      "zh-TW": "只確認了 winget 資訊清單中的安裝檔架構，執行行為尚未驗證。"
+    }
+  ],
+  "evidence": [
+    {
+      "url": "https://raw.githubusercontent.com/microsoft/winget-pkgs/master/manifests/g/geeksoftwareGmbH/PDF24Creator/11.36.0/geeksoftwareGmbH.PDF24Creator.installer.yaml",
+      "title": "winget manifest 11.36.0: pdf24-creator-11.36.0-arm64.msi",
+      "type": "release",
+      "checked": "2026-11-29"
+    }
+  ],
+  "addedAt": "2026-11-29",
+  "verifiedAt": "2026-11-29"
+}

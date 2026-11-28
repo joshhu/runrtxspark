@@ -1,0 +1,32 @@
+{
+  "id": "huya-client",
+  "name": "Huya Live (虎牙直播)",
+  "vendor": "Tencent",
+  "category": "utility",
+  "status": "native",
+  "scope": "windows-on-arm",
+  "maturity": "stable",
+  "confidence": "medium",
+  "version": "7.8.0.0",
+  "homepage": "https://www.huya.com/download/",
+  "summary": {
+    "en": "Huya live-streaming client; Linaro lists it as native Arm64.",
+    "zh-TW": "虎牙直播用戶端；Linaro 列為原生 Arm64。"
+  },
+  "caveats": [
+    {
+      "en": "Source covers Windows on Arm in general (validated on Qualcomm hardware, last updated 2026-03-02); RTX Spark was not tested.",
+      "zh-TW": "來源涵蓋一般 Windows on Arm（於 Qualcomm 硬體驗證，最後更新 2026-03-02），未針對 RTX Spark 測試。"
+    }
+  ],
+  "evidence": [
+    {
+      "url": "https://raw.githubusercontent.com/Linaro/works-on-woa/staging/src/data/content/projects.json",
+      "title": "Linaro Works on WoA record: 虎牙直播 (Huya Client), native, from 7.8.0.0",
+      "type": "aggregator",
+      "checked": "2026-11-29"
+    }
+  ],
+  "addedAt": "2026-11-29",
+  "verifiedAt": "2026-11-29"
+}

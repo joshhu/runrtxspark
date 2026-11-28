@@ -24,9 +24,9 @@
       "url": "https://raw.githubusercontent.com/microsoft/winget-pkgs/master/manifests/m/Microsoft/DotNet/SDK/11/11.0.100/Microsoft.DotNet.SDK.11.installer.yaml",
       "title": "winget manifest 11.0.100: dotnet-sdk-11.0.100-win-arm64.exe",
       "type": "release",
-      "checked": "2026-11-14"
+      "checked": "2026-11-29"
     }
   ],
   "addedAt": "2026-11-14",
-  "verifiedAt": "2026-11-14"
+  "verifiedAt": "2026-11-29"
 }

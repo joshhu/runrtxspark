@@ -1,0 +1,36 @@
+{
+  "id": "thonny",
+  "name": "Thonny",
+  "vendor": "Thonny",
+  "category": "developer",
+  "status": "native",
+  "scope": "windows-on-arm",
+  "maturity": "stable",
+  "confidence": "medium",
+  "version": "5.0.1+",
+  "homepage": "https://thonny.org",
+  "summary": {
+    "en": "Python IDE for beginners; the 5.0.1 release ships an arm64 installer.",
+    "zh-TW": "適合初學者的 Python 整合開發環境，5.0.1 版提供 arm64 安裝檔。"
+  },
+  "caveats": [
+    {
+      "en": "Source covers Windows on Arm in general; RTX Spark was not tested.",
+      "zh-TW": "來源涵蓋一般 Windows on Arm，未針對 RTX Spark 測試。"
+    },
+    {
+      "en": "Only the installer architecture in the winget manifest was confirmed; runtime behavior is untested.",
+      "zh-TW": "只確認了 winget 資訊清單中的安裝檔架構，執行行為尚未驗證。"
+    }
+  ],
+  "evidence": [
+    {
+      "url": "https://raw.githubusercontent.com/microsoft/winget-pkgs/master/manifests/a/AivarAnnamaa/Thonny/5.0.1/AivarAnnamaa.Thonny.installer.yaml",
+      "title": "winget manifest 5.0.1: thonny-5.0.1-arm64.exe",
+      "type": "release",
+      "checked": "2026-11-29"
+    }
+  ],
+  "addedAt": "2026-11-29",
+  "verifiedAt": "2026-11-29"
+}
