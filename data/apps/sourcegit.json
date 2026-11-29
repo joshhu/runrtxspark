@@ -1,0 +1,32 @@
+{
+  "id": "sourcegit",
+  "name": "SourceGit",
+  "vendor": "sourcegit-scm",
+  "category": "developer",
+  "status": "native",
+  "scope": "windows-on-arm",
+  "maturity": "community",
+  "confidence": "medium",
+  "version": "2026.23",
+  "homepage": "https://github.com/sourcegit-scm/sourcegit",
+  "summary": {
+    "en": "Open-source Git client with a win-arm64 portable ZIP on its releases.",
+    "zh-TW": "開源 Git 用戶端，發行版提供 win-arm64 免安裝 ZIP。"
+  },
+  "caveats": [
+    {
+      "en": "Portable ZIP only. Source is a winget installer manifest listing an arm64 build; it does not test RTX Spark.",
+      "zh-TW": "僅提供免安裝 ZIP。來源為 winget 安裝程式清單，列有 arm64 版本；未針對 RTX Spark 測試。"
+    }
+  ],
+  "evidence": [
+    {
+      "url": "https://raw.githubusercontent.com/microsoft/winget-pkgs/master/manifests/s/sourcegit-scm/SourceGit/2026.23/sourcegit-scm.SourceGit.installer.yaml",
+      "title": "winget manifest 2026.23: sourcegit_2026.23.win-arm64.zip",
+      "type": "release",
+      "checked": "2026-11-30"
+    }
+  ],
+  "addedAt": "2026-11-30",
+  "verifiedAt": "2026-11-30"
+}

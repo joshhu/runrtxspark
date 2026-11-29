@@ -1,0 +1,32 @@
+{
+  "id": "chatgpt-desktop",
+  "name": "ChatGPT desktop app",
+  "vendor": "OpenAI",
+  "category": "ai",
+  "status": "native",
+  "scope": "windows-on-arm",
+  "maturity": "stable",
+  "confidence": "medium",
+  "version": "26.1120.6357.0",
+  "homepage": "https://openai.com/chatgpt/download/",
+  "summary": {
+    "en": "OpenAI ChatGPT desktop app, shipped as an MSIX with a separate arm64 package.",
+    "zh-TW": "OpenAI 的 ChatGPT 桌面應用程式，以 MSIX 發行並提供獨立的 arm64 套件。"
+  },
+  "caveats": [
+    {
+      "en": "Source is a winget installer manifest listing an arm64 build; it does not test RTX Spark.",
+      "zh-TW": "來源為 winget 安裝程式清單，列有 arm64 版本；未針對 RTX Spark 測試。"
+    }
+  ],
+  "evidence": [
+    {
+      "url": "https://raw.githubusercontent.com/microsoft/winget-pkgs/master/manifests/o/OpenAI/ChatGPT/26.1120.6357.0/OpenAI.ChatGPT.installer.yaml",
+      "title": "winget manifest 26.1120.6357.0: ChatGPT-arm64.msix",
+      "type": "release",
+      "checked": "2026-11-30"
+    }
+  ],
+  "addedAt": "2026-11-30",
+  "verifiedAt": "2026-11-30"
+}

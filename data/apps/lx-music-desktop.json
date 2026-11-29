@@ -1,0 +1,38 @@
+{
+  "id": "lx-music-desktop",
+  "name": "LX Music Desktop (洛雪音乐)",
+  "vendor": "lyswhut",
+  "category": "utility",
+  "status": "native",
+  "scope": "windows-on-arm",
+  "maturity": "community",
+  "confidence": "high",
+  "version": "2.12.7",
+  "homepage": "https://github.com/lyswhut/lx-music-desktop",
+  "summary": {
+    "en": "Open-source Chinese music player; the v2.12.7 release has an arm64 installer and a portable arm64 archive.",
+    "zh-TW": "開源的中文音樂播放器；v2.12.7 提供 arm64 安裝程式與免安裝 arm64 壓縮檔。"
+  },
+  "caveats": [
+    {
+      "en": "The release page's quick-download links list x64 only; the arm64 files are in the assets. Not tested on RTX Spark.",
+      "zh-TW": "發行頁的快速下載連結只列 x64，arm64 檔案在資產清單中。未針對 RTX Spark 測試。"
+    }
+  ],
+  "evidence": [
+    {
+      "url": "https://github.com/lyswhut/lx-music-desktop/releases/tag/v2.12.7",
+      "title": "LX Music v2.12.7 release: arm64-Setup.exe and win_arm64-green.7z",
+      "type": "release",
+      "checked": "2026-11-30"
+    },
+    {
+      "url": "https://raw.githubusercontent.com/microsoft/winget-pkgs/master/manifests/l/lyswhut/lx-music-desktop/2.12.7/lyswhut.lx-music-desktop.installer.yaml",
+      "title": "winget manifest 2.12.7: arm64-Setup.exe",
+      "type": "release",
+      "checked": "2026-11-30"
+    }
+  ],
+  "addedAt": "2026-11-30",
+  "verifiedAt": "2026-11-30"
+}

@@ -1,0 +1,32 @@
+{
+  "id": "wecom",
+  "name": "WeCom (企业微信)",
+  "vendor": "Tencent",
+  "category": "communication",
+  "status": "prism",
+  "scope": "windows-on-arm",
+  "maturity": "stable",
+  "confidence": "medium",
+  "version": "4.133.600",
+  "homepage": "https://work.weixin.qq.com/",
+  "summary": {
+    "en": "Tencent's enterprise messaging client; Linaro records it as running through emulation.",
+    "zh-TW": "騰訊的企業通訊軟體；Linaro 記錄為透過模擬執行。"
+  },
+  "caveats": [
+    {
+      "en": "Source covers Windows on Arm in general (validated on Qualcomm hardware, last updated 2026-03-02); RTX Spark was not tested.",
+      "zh-TW": "來源涵蓋一般 Windows on Arm（於 Qualcomm 硬體驗證，最後更新 2026-03-02），未針對 RTX Spark 測試。"
+    }
+  ],
+  "evidence": [
+    {
+      "url": "https://raw.githubusercontent.com/Linaro/works-on-woa/staging/src/data/content/projects.json",
+      "title": "Linaro Works on WoA record: 企业微信 (WeCom), emulation, from 4.133.600",
+      "type": "aggregator",
+      "checked": "2026-11-30"
+    }
+  ],
+  "addedAt": "2026-11-30",
+  "verifiedAt": "2026-11-30"
+}

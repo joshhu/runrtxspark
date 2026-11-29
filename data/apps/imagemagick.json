@@ -1,0 +1,32 @@
+{
+  "id": "imagemagick",
+  "name": "ImageMagick",
+  "vendor": "ImageMagick Studio LLC",
+  "category": "creative",
+  "status": "native",
+  "scope": "windows-on-arm",
+  "maturity": "stable",
+  "confidence": "medium",
+  "version": "7.1.2.36",
+  "homepage": "https://imagemagick.org",
+  "summary": {
+    "en": "Command-line image processing suite with an official arm64 Windows installer.",
+    "zh-TW": "命令列影像處理工具集，官方提供 arm64 Windows 安裝程式。"
+  },
+  "caveats": [
+    {
+      "en": "Source is a winget installer manifest listing an arm64 build; it does not test RTX Spark.",
+      "zh-TW": "來源為 winget 安裝程式清單，列有 arm64 版本；未針對 RTX Spark 測試。"
+    }
+  ],
+  "evidence": [
+    {
+      "url": "https://raw.githubusercontent.com/microsoft/winget-pkgs/master/manifests/i/ImageMagick/ImageMagick/7.1.2.36/ImageMagick.ImageMagick.installer.yaml",
+      "title": "winget manifest 7.1.2.36: ImageMagick-7.1.2-36-Q16-HDRI-arm64-dll.exe",
+      "type": "release",
+      "checked": "2026-11-30"
+    }
+  ],
+  "addedAt": "2026-11-30",
+  "verifiedAt": "2026-11-30"
+}

@@ -14,7 +14,7 @@
       "url": "https://developer.nvidia.com/topics/ai/local-ai/port-apps",
       "title": "NVIDIA: porting local AI apps",
       "type": "vendor",
-      "checked": "2026-11-03"
+      "checked": "2026-11-30"
     },
     {
       "url": "https://github.com/ollama/ollama/releases/expanded_assets/v0.40.15",
@@ -24,7 +24,7 @@
     }
   ],
   "addedAt": "2026-10-31",
-  "verifiedAt": "2026-11-10",
+  "verifiedAt": "2026-11-30",
   "caveats": [
     {
       "en": "The Arm64 build ships as a ZIP; the release has no Arm64 OllamaSetup.exe.",

@@ -28,9 +28,9 @@
       "url": "https://raw.githubusercontent.com/microsoft/winget-pkgs/master/manifests/d/DBeaver/DBeaver/Community/26.2.3/DBeaver.DBeaver.Community.installer.yaml",
       "title": "winget manifest: DBeaver Community 26.2.3 (arm64 aarch64 installer)",
       "type": "aggregator",
-      "checked": "2026-11-15"
+      "checked": "2026-11-30"
     }
   ],
   "addedAt": "2026-11-15",
-  "verifiedAt": "2026-11-15"
+  "verifiedAt": "2026-11-30"
 }
