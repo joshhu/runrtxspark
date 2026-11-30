@@ -28,9 +28,9 @@
       "url": "https://raw.githubusercontent.com/microsoft/winget-pkgs/master/manifests/u/Unity/UnityHub/3.22.6.65535/Unity.UnityHub.installer.yaml",
       "title": "winget manifest: Unity Hub 3.22.6 (arm64 installer)",
       "type": "aggregator",
-      "checked": "2026-11-15"
+      "checked": "2026-12-01"
     }
   ],
   "addedAt": "2026-11-15",
-  "verifiedAt": "2026-11-15"
+  "verifiedAt": "2026-12-01"
 }

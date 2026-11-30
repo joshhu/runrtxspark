@@ -1,0 +1,32 @@
+{
+  "id": "hugo",
+  "name": "Hugo",
+  "vendor": "The Hugo Authors",
+  "category": "developer",
+  "status": "native",
+  "scope": "windows-on-arm",
+  "maturity": "stable",
+  "confidence": "medium",
+  "version": "0.170.1",
+  "homepage": "https://gohugo.io",
+  "summary": {
+    "en": "Static site generator. The release ships hugo_0.170.1_windows-arm64.zip.",
+    "zh-TW": "靜態網站產生器。官方釋出提供 hugo_0.170.1_windows-arm64.zip。"
+  },
+  "caveats": [
+    {
+      "en": "Source covers Windows on Arm in general; RTX Spark was not tested.",
+      "zh-TW": "來源涵蓋一般 Windows on Arm，未針對 RTX Spark 測試。"
+    }
+  ],
+  "evidence": [
+    {
+      "url": "https://raw.githubusercontent.com/microsoft/winget-pkgs/master/manifests/h/Hugo/Hugo/0.170.1/Hugo.Hugo.installer.yaml",
+      "title": "winget manifest 0.170.1: arm64 installer",
+      "type": "release",
+      "checked": "2026-12-01"
+    }
+  ],
+  "addedAt": "2026-12-01",
+  "verifiedAt": "2026-12-01"
+}

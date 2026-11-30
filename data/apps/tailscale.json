@@ -30,9 +30,9 @@
       "url": "https://raw.githubusercontent.com/microsoft/winget-pkgs/master/manifests/t/Tailscale/Tailscale/1.104.4/Tailscale.Tailscale.installer.yaml",
       "title": "winget manifest 1.104.4: tailscale-setup-1.104.4-arm64.msi",
       "type": "release",
-      "checked": "2026-11-13"
+      "checked": "2026-12-01"
     }
   ],
   "addedAt": "2026-11-02",
-  "verifiedAt": "2026-11-13"
+  "verifiedAt": "2026-12-01"
 }

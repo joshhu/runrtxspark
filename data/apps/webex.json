@@ -1,0 +1,32 @@
+{
+  "id": "webex",
+  "name": "Webex",
+  "vendor": "Cisco",
+  "category": "communication",
+  "status": "native",
+  "scope": "windows-on-arm",
+  "maturity": "stable",
+  "confidence": "medium",
+  "version": "46.11.0.36194",
+  "homepage": "https://www.webex.com",
+  "summary": {
+    "en": "Meeting and calling client. The winget manifest lists a win-arm-64 Webex.msi.",
+    "zh-TW": "視訊會議與通話用戶端。winget 清單列有 win-arm-64 的 Webex.msi。"
+  },
+  "caveats": [
+    {
+      "en": "Source covers Windows on Arm in general; RTX Spark was not tested.",
+      "zh-TW": "來源涵蓋一般 Windows on Arm，未針對 RTX Spark 測試。"
+    }
+  ],
+  "evidence": [
+    {
+      "url": "https://raw.githubusercontent.com/microsoft/winget-pkgs/master/manifests/c/Cisco/Webex/46.11.0.36194/Cisco.Webex.installer.yaml",
+      "title": "winget manifest 46.11.0.36194: arm64 installer",
+      "type": "release",
+      "checked": "2026-12-01"
+    }
+  ],
+  "addedAt": "2026-12-01",
+  "verifiedAt": "2026-12-01"
+}

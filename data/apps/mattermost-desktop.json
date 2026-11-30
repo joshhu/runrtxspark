@@ -1,17 +1,17 @@
 {
   "id": "mattermost-desktop",
   "name": "Mattermost Desktop",
-  "vendor": "Mattermost",
+  "vendor": "Mattermost, Inc.",
   "category": "communication",
   "status": "native",
   "scope": "windows-on-arm",
   "maturity": "stable",
-  "confidence": "high",
-  "version": "6.3.2",
-  "homepage": "https://mattermost.com",
+  "confidence": "medium",
+  "version": "6.4.0",
+  "homepage": "https://mattermost.com/apps/",
   "summary": {
-    "en": "Team chat desktop app with a Windows arm64 MSI on GitHub releases.",
-    "zh-TW": "團隊聊天桌面應用程式，GitHub 發行頁提供 Windows arm64 MSI。"
+    "en": "Team chat desktop app. The release ships mattermost-desktop-6.4.0-win-arm64.msi.",
+    "zh-TW": "團隊聊天桌面應用程式。官方釋出提供 mattermost-desktop-6.4.0-win-arm64.msi。"
   },
   "caveats": [
     {
@@ -21,12 +21,12 @@
   ],
   "evidence": [
     {
-      "url": "https://raw.githubusercontent.com/microsoft/winget-pkgs/master/manifests/m/Mattermost/MattermostDesktop/6.3.2/Mattermost.MattermostDesktop.installer.yaml",
-      "title": "winget manifest 6.3.2: mattermost-desktop-6.3.2-win-arm64.msi",
+      "url": "https://raw.githubusercontent.com/microsoft/winget-pkgs/master/manifests/m/Mattermost/MattermostDesktop/6.4.0/Mattermost.MattermostDesktop.installer.yaml",
+      "title": "winget manifest 6.4.0: arm64 installer",
       "type": "release",
-      "checked": "2026-11-21"
+      "checked": "2026-12-01"
     }
   ],
-  "addedAt": "2026-11-09",
-  "verifiedAt": "2026-11-21"
+  "addedAt": "2026-12-01",
+  "verifiedAt": "2026-12-01"
 }

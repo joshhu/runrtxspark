@@ -1,0 +1,32 @@
+{
+  "id": "bandiview",
+  "name": "BandiView",
+  "vendor": "Bandisoft",
+  "category": "utility",
+  "status": "native",
+  "scope": "windows-on-arm",
+  "maturity": "stable",
+  "confidence": "medium",
+  "version": "8.05",
+  "homepage": "https://www.bandisoft.com/bandiview/",
+  "summary": {
+    "en": "Image viewer from Korea. The winget manifest lists an arm64 installer.",
+    "zh-TW": "韓國 Bandisoft 的看圖軟體。winget 清單列有 arm64 安裝程式。"
+  },
+  "caveats": [
+    {
+      "en": "Source covers Windows on Arm in general; RTX Spark was not tested.",
+      "zh-TW": "來源涵蓋一般 Windows on Arm，未針對 RTX Spark 測試。"
+    }
+  ],
+  "evidence": [
+    {
+      "url": "https://raw.githubusercontent.com/microsoft/winget-pkgs/master/manifests/b/Bandisoft/BandiView/8.05/Bandisoft.BandiView.installer.yaml",
+      "title": "winget manifest 8.05: arm64 installer",
+      "type": "release",
+      "checked": "2026-12-01"
+    }
+  ],
+  "addedAt": "2026-12-01",
+  "verifiedAt": "2026-12-01"
+}

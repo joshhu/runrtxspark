@@ -28,9 +28,9 @@
       "url": "https://raw.githubusercontent.com/microsoft/winget-pkgs/master/manifests/r/RoyalApps/RoyalTS/7/7.4.51113.0/RoyalApps.RoyalTS.7.installer.yaml",
       "title": "winget manifest: Royal TS 7.4.51113.0 (arm64 MSI)",
       "type": "aggregator",
-      "checked": "2026-11-15"
+      "checked": "2026-12-01"
     }
   ],
   "addedAt": "2026-11-15",
-  "verifiedAt": "2026-11-15"
+  "verifiedAt": "2026-12-01"
 }
