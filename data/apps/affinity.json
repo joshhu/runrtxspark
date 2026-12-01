@@ -18,8 +18,14 @@
       "title": "Affinity downloads",
       "type": "vendor",
       "checked": "2026-11-15"
+    },
+    {
+      "url": "https://learn.microsoft.com/surface/surface-arm-faq",
+      "title": "Surface Arm FAQ",
+      "type": "vendor",
+      "checked": "2026-12-02"
     }
   ],
   "addedAt": "2026-10-31",
-  "verifiedAt": "2026-11-15"
+  "verifiedAt": "2026-12-02"
 }

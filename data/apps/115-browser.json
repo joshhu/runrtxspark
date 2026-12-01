@@ -1,0 +1,32 @@
+{
+  "id": "115-browser",
+  "name": "115 Browser (115浏览器)",
+  "vendor": "115.com",
+  "category": "browser",
+  "status": "prism",
+  "scope": "windows-on-arm",
+  "maturity": "stable",
+  "confidence": "medium",
+  "version": "35.8.0.1+",
+  "homepage": "https://pc.115.com/browser.html",
+  "summary": {
+    "en": "Chinese browser tied to the 115 cloud service; Linaro records it as running through emulation.",
+    "zh-TW": "結合 115 雲端服務的中國瀏覽器；Linaro 記錄為透過模擬執行。"
+  },
+  "caveats": [
+    {
+      "en": "Source covers Windows on Arm in general (validated on Qualcomm hardware, last updated 2026-03-02); RTX Spark was not tested.",
+      "zh-TW": "來源涵蓋一般 Windows on Arm（於 Qualcomm 硬體驗證，最後更新 2026-03-02），未針對 RTX Spark 測試。"
+    }
+  ],
+  "evidence": [
+    {
+      "url": "https://raw.githubusercontent.com/Linaro/works-on-woa/staging/src/data/content/projects.json",
+      "title": "Linaro Works on WoA record: 115浏览器 (115 Browser), emulation, from 35.8.0.1",
+      "type": "aggregator",
+      "checked": "2026-12-02"
+    }
+  ],
+  "addedAt": "2026-12-02",
+  "verifiedAt": "2026-12-02"
+}

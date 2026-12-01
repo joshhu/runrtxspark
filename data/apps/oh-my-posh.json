@@ -1,0 +1,32 @@
+{
+  "id": "oh-my-posh",
+  "name": "Oh My Posh",
+  "vendor": "Jan De Dobbeleer",
+  "category": "developer",
+  "status": "native",
+  "scope": "windows-on-arm",
+  "maturity": "stable",
+  "confidence": "medium",
+  "version": "33.4.1",
+  "homepage": "https://ohmyposh.dev",
+  "summary": {
+    "en": "Prompt theme engine for any shell. The release ships install-arm64.msix.",
+    "zh-TW": "適用任何 shell 的提示字元佈景引擎。官方釋出提供 install-arm64.msix。"
+  },
+  "caveats": [
+    {
+      "en": "Source covers Windows on Arm in general; RTX Spark was not tested.",
+      "zh-TW": "來源涵蓋一般 Windows on Arm，未針對 RTX Spark 測試。"
+    }
+  ],
+  "evidence": [
+    {
+      "url": "https://raw.githubusercontent.com/microsoft/winget-pkgs/master/manifests/j/JanDeDobbeleer/OhMyPosh/33.4.1/JanDeDobbeleer.OhMyPosh.installer.yaml",
+      "title": "winget manifest 33.4.1: arm64 installer",
+      "type": "release",
+      "checked": "2026-12-02"
+    }
+  ],
+  "addedAt": "2026-12-02",
+  "verifiedAt": "2026-12-02"
+}

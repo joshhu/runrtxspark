@@ -24,9 +24,9 @@
       "url": "https://raw.githubusercontent.com/microsoft/winget-pkgs/master/manifests/a/Alibaba/DingTalkWorkspaceCLI/1.0.68/Alibaba.DingTalkWorkspaceCLI.installer.yaml",
       "title": "winget manifest 1.0.68: dws-windows-arm64.zip",
       "type": "release",
-      "checked": "2026-11-16"
+      "checked": "2026-12-02"
     }
   ],
   "addedAt": "2026-11-16",
-  "verifiedAt": "2026-11-16"
+  "verifiedAt": "2026-12-02"
 }

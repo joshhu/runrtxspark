@@ -1,0 +1,32 @@
+{
+  "id": "msys2",
+  "name": "MSYS2",
+  "vendor": "MSYS2 contributors",
+  "category": "developer",
+  "status": "native",
+  "scope": "windows-on-arm",
+  "maturity": "stable",
+  "confidence": "medium",
+  "version": "20260927",
+  "homepage": "https://www.msys2.org",
+  "summary": {
+    "en": "Unix-like build environment and package manager for Windows. The release ships msys2-arm64-20260927.exe.",
+    "zh-TW": "Windows 上的類 Unix 建置環境與套件管理員。官方釋出提供 msys2-arm64-20260927.exe。"
+  },
+  "caveats": [
+    {
+      "en": "Source covers Windows on Arm in general; RTX Spark was not tested.",
+      "zh-TW": "來源涵蓋一般 Windows on Arm，未針對 RTX Spark 測試。"
+    }
+  ],
+  "evidence": [
+    {
+      "url": "https://raw.githubusercontent.com/microsoft/winget-pkgs/master/manifests/m/MSYS2/MSYS2/20260927/MSYS2.MSYS2.installer.yaml",
+      "title": "winget manifest 20260927: arm64 installer",
+      "type": "release",
+      "checked": "2026-12-02"
+    }
+  ],
+  "addedAt": "2026-12-02",
+  "verifiedAt": "2026-12-02"
+}

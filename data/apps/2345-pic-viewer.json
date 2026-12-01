@@ -1,0 +1,32 @@
+{
+  "id": "2345-pic-viewer",
+  "name": "2345 Pic Viewer (2345看图王)",
+  "vendor": "2345 Network Technology",
+  "category": "utility",
+  "status": "native",
+  "scope": "windows-on-arm",
+  "maturity": "stable",
+  "confidence": "medium",
+  "version": "11.5+",
+  "homepage": "https://pic.2345.cc/",
+  "summary": {
+    "en": "Chinese image viewer; Linaro records a native Arm64 build.",
+    "zh-TW": "中國圖片檢視器；Linaro 記錄有原生 Arm64 版本。"
+  },
+  "caveats": [
+    {
+      "en": "Source covers Windows on Arm in general (validated on Qualcomm hardware, last updated 2026-03-02); RTX Spark was not tested.",
+      "zh-TW": "來源涵蓋一般 Windows on Arm（於 Qualcomm 硬體驗證，最後更新 2026-03-02），未針對 RTX Spark 測試。"
+    }
+  ],
+  "evidence": [
+    {
+      "url": "https://raw.githubusercontent.com/Linaro/works-on-woa/staging/src/data/content/projects.json",
+      "title": "Linaro Works on WoA record: 2345看图王 (2345 Pic Viewer), native, from 11.5",
+      "type": "aggregator",
+      "checked": "2026-12-02"
+    }
+  ],
+  "addedAt": "2026-12-02",
+  "verifiedAt": "2026-12-02"
+}

@@ -1,0 +1,32 @@
+{
+  "id": "proton-drive",
+  "name": "Proton Drive",
+  "vendor": "Proton",
+  "category": "utility",
+  "status": "native",
+  "scope": "windows-on-arm",
+  "maturity": "stable",
+  "confidence": "medium",
+  "version": "3.1.0",
+  "homepage": "https://proton.me/drive",
+  "summary": {
+    "en": "Encrypted cloud storage sync client. The installer manifest lists a separate arm64 download.",
+    "zh-TW": "加密雲端儲存同步用戶端。安裝程式清單列有獨立的 arm64 下載。"
+  },
+  "caveats": [
+    {
+      "en": "Source covers Windows on Arm in general; RTX Spark was not tested.",
+      "zh-TW": "來源涵蓋一般 Windows on Arm，未針對 RTX Spark 測試。"
+    }
+  ],
+  "evidence": [
+    {
+      "url": "https://raw.githubusercontent.com/microsoft/winget-pkgs/master/manifests/p/Proton/ProtonDrive/3.1.0/Proton.ProtonDrive.installer.yaml",
+      "title": "winget manifest 3.1.0: arm64 installer",
+      "type": "release",
+      "checked": "2026-12-02"
+    }
+  ],
+  "addedAt": "2026-12-02",
+  "verifiedAt": "2026-12-02"
+}

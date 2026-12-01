@@ -1,0 +1,32 @@
+{
+  "id": "rust",
+  "name": "Rust (MSVC toolchain)",
+  "vendor": "The Rust Project",
+  "category": "developer",
+  "status": "native",
+  "scope": "windows-on-arm",
+  "maturity": "stable",
+  "confidence": "medium",
+  "version": "1.100.1",
+  "homepage": "https://www.rust-lang.org",
+  "summary": {
+    "en": "Rust compiler toolchain. The release ships rust-1.100.1-aarch64-pc-windows-msvc.msi.",
+    "zh-TW": "Rust 編譯器工具鏈。官方釋出提供 rust-1.100.1-aarch64-pc-windows-msvc.msi。"
+  },
+  "caveats": [
+    {
+      "en": "Source covers Windows on Arm in general; RTX Spark was not tested.",
+      "zh-TW": "來源涵蓋一般 Windows on Arm，未針對 RTX Spark 測試。"
+    }
+  ],
+  "evidence": [
+    {
+      "url": "https://raw.githubusercontent.com/microsoft/winget-pkgs/master/manifests/r/Rustlang/Rust/MSVC/1.100.1/Rustlang.Rust.MSVC.installer.yaml",
+      "title": "winget manifest 1.100.1: arm64 installer",
+      "type": "release",
+      "checked": "2026-12-02"
+    }
+  ],
+  "addedAt": "2026-12-02",
+  "verifiedAt": "2026-12-02"
+}

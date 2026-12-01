@@ -1,0 +1,32 @@
+{
+  "id": "123-cloud-disk",
+  "name": "123 Cloud Disk (123云盘)",
+  "vendor": "123pan",
+  "category": "utility",
+  "status": "prism",
+  "scope": "windows-on-arm",
+  "maturity": "stable",
+  "confidence": "medium",
+  "version": "2.3.2.0+",
+  "homepage": "https://www.123pan.com/Downloadclient",
+  "summary": {
+    "en": "Chinese cloud storage client; Linaro records it as running through emulation.",
+    "zh-TW": "中國雲端硬碟用戶端；Linaro 記錄為透過模擬執行。"
+  },
+  "caveats": [
+    {
+      "en": "Source covers Windows on Arm in general (validated on Qualcomm hardware, last updated 2026-03-02); RTX Spark was not tested.",
+      "zh-TW": "來源涵蓋一般 Windows on Arm（於 Qualcomm 硬體驗證，最後更新 2026-03-02），未針對 RTX Spark 測試。"
+    }
+  ],
+  "evidence": [
+    {
+      "url": "https://raw.githubusercontent.com/Linaro/works-on-woa/staging/src/data/content/projects.json",
+      "title": "Linaro Works on WoA record: 123云盘 (123 Cloud Disk), emulation, from 2.3.2.0",
+      "type": "aggregator",
+      "checked": "2026-12-02"
+    }
+  ],
+  "addedAt": "2026-12-02",
+  "verifiedAt": "2026-12-02"
+}

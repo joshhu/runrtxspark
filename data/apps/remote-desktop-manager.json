@@ -1,0 +1,32 @@
+{
+  "id": "remote-desktop-manager",
+  "name": "Remote Desktop Manager",
+  "vendor": "Devolutions",
+  "category": "utility",
+  "status": "native",
+  "scope": "windows-on-arm",
+  "maturity": "stable",
+  "confidence": "medium",
+  "version": "2026.3.13.0",
+  "homepage": "https://devolutions.net/remote-desktop-manager/",
+  "summary": {
+    "en": "Remote connection and credential manager. The release ships a win-arm64 MSI.",
+    "zh-TW": "遠端連線與認證管理工具。官方釋出提供 win-arm64 MSI。"
+  },
+  "caveats": [
+    {
+      "en": "Source covers Windows on Arm in general; RTX Spark was not tested.",
+      "zh-TW": "來源涵蓋一般 Windows on Arm，未針對 RTX Spark 測試。"
+    }
+  ],
+  "evidence": [
+    {
+      "url": "https://raw.githubusercontent.com/microsoft/winget-pkgs/master/manifests/d/Devolutions/RemoteDesktopManager/2026.3.13.0/Devolutions.RemoteDesktopManager.installer.yaml",
+      "title": "winget manifest 2026.3.13.0: arm64 installer",
+      "type": "release",
+      "checked": "2026-12-02"
+    }
+  ],
+  "addedAt": "2026-12-02",
+  "verifiedAt": "2026-12-02"
+}

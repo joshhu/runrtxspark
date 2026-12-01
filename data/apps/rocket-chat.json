@@ -1,0 +1,32 @@
+{
+  "id": "rocket-chat",
+  "name": "Rocket.Chat",
+  "vendor": "Rocket.Chat",
+  "category": "communication",
+  "status": "native",
+  "scope": "windows-on-arm",
+  "maturity": "stable",
+  "confidence": "medium",
+  "version": "4.19.3",
+  "homepage": "https://rocket.chat",
+  "summary": {
+    "en": "Desktop client for the Rocket.Chat team messaging platform. The installer manifest lists arm64 builds.",
+    "zh-TW": "Rocket.Chat 團隊通訊平台的桌面用戶端。安裝程式清單列有 arm64 版本。"
+  },
+  "caveats": [
+    {
+      "en": "Source covers Windows on Arm in general; RTX Spark was not tested.",
+      "zh-TW": "來源涵蓋一般 Windows on Arm，未針對 RTX Spark 測試。"
+    }
+  ],
+  "evidence": [
+    {
+      "url": "https://raw.githubusercontent.com/microsoft/winget-pkgs/master/manifests/r/RocketChat/RocketChat/4.19.3/RocketChat.RocketChat.installer.yaml",
+      "title": "winget manifest 4.19.3: arm64 installer",
+      "type": "release",
+      "checked": "2026-12-02"
+    }
+  ],
+  "addedAt": "2026-12-02",
+  "verifiedAt": "2026-12-02"
+}

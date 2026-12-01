@@ -24,9 +24,9 @@
       "url": "https://raw.githubusercontent.com/microsoft/winget-pkgs/master/manifests/i/Iterate/CyberduckCLI/9.6.0.46406/Iterate.CyberduckCLI.installer.yaml",
       "title": "winget manifest 9.6.0.46406: duck-9.6.0.46406-arm64.msi",
       "type": "release",
-      "checked": "2026-11-16"
+      "checked": "2026-12-02"
     }
   ],
   "addedAt": "2026-11-16",
-  "verifiedAt": "2026-11-16"
+  "verifiedAt": "2026-12-02"
 }

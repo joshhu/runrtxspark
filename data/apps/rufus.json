@@ -1,0 +1,32 @@
+{
+  "id": "rufus",
+  "name": "Rufus",
+  "vendor": "Pete Batard",
+  "category": "utility",
+  "status": "native",
+  "scope": "windows-on-arm",
+  "maturity": "stable",
+  "confidence": "medium",
+  "version": "4.16",
+  "homepage": "https://rufus.ie",
+  "summary": {
+    "en": "Bootable USB drive creator. The release ships rufus-4.16_arm64.exe.",
+    "zh-TW": "開機 USB 隨身碟製作工具。官方釋出提供 rufus-4.16_arm64.exe。"
+  },
+  "caveats": [
+    {
+      "en": "Source covers Windows on Arm in general; RTX Spark was not tested.",
+      "zh-TW": "來源涵蓋一般 Windows on Arm，未針對 RTX Spark 測試。"
+    }
+  ],
+  "evidence": [
+    {
+      "url": "https://raw.githubusercontent.com/microsoft/winget-pkgs/master/manifests/r/Rufus/Rufus/4.16/Rufus.Rufus.installer.yaml",
+      "title": "winget manifest 4.16: arm64 installer",
+      "type": "release",
+      "checked": "2026-12-02"
+    }
+  ],
+  "addedAt": "2026-12-02",
+  "verifiedAt": "2026-12-02"
+}
