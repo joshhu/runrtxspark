@@ -28,9 +28,9 @@
       "url": "https://raw.githubusercontent.com/microsoft/winget-pkgs/master/manifests/w/WiresharkFoundation/Stratoshark/0.10.4/WiresharkFoundation.Stratoshark.installer.yaml",
       "title": "winget manifest 0.10.4: Stratoshark-0.10.4-arm64.exe",
       "type": "release",
-      "checked": "2026-11-16"
+      "checked": "2026-12-03"
     }
   ],
   "addedAt": "2026-11-16",
-  "verifiedAt": "2026-11-16"
+  "verifiedAt": "2026-12-03"
 }

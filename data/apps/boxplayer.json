@@ -1,0 +1,36 @@
+{
+  "id": "boxplayer",
+  "name": "BoxPlayer",
+  "vendor": "gaozhangmin",
+  "category": "utility",
+  "status": "native",
+  "scope": "windows-on-arm",
+  "maturity": "stable",
+  "confidence": "medium",
+  "version": "6.0.0",
+  "homepage": "https://github.com/gaozhangmin/boxplayer",
+  "summary": {
+    "en": "Media player popular in China. The release ships boxplayer-6.0.0-win-arm64.exe.",
+    "zh-TW": "中國常用的媒體播放器。官方釋出提供 boxplayer-6.0.0-win-arm64.exe。"
+  },
+  "caveats": [
+    {
+      "en": "Source covers Windows on Arm in general; RTX Spark was not tested.",
+      "zh-TW": "來源涵蓋一般 Windows on Arm，未針對 RTX Spark 測試。"
+    },
+    {
+      "en": "Unofficial community project; popularity not measured.",
+      "zh-TW": "社群專案；使用人數未經確認。"
+    }
+  ],
+  "evidence": [
+    {
+      "url": "https://raw.githubusercontent.com/microsoft/winget-pkgs/master/manifests/g/gaozhangmin/BoxPlayer/6.0.0/gaozhangmin.BoxPlayer.installer.yaml",
+      "title": "winget manifest 6.0.0: arm64 installer",
+      "type": "release",
+      "checked": "2026-12-03"
+    }
+  ],
+  "addedAt": "2026-12-03",
+  "verifiedAt": "2026-12-03"
+}

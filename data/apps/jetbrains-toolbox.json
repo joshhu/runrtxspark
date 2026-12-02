@@ -1,0 +1,32 @@
+{
+  "id": "jetbrains-toolbox",
+  "name": "JetBrains Toolbox",
+  "vendor": "JetBrains",
+  "category": "developer",
+  "status": "native",
+  "scope": "windows-on-arm",
+  "maturity": "stable",
+  "confidence": "medium",
+  "version": "3.10.0.0",
+  "homepage": "https://www.jetbrains.com/toolbox-app/",
+  "summary": {
+    "en": "IDE manager. The winget manifest lists jetbrains-toolbox-3.10.0.90010-arm64.exe.",
+    "zh-TW": "IDE 管理工具。winget 資訊清單列有 jetbrains-toolbox-3.10.0.90010-arm64.exe。"
+  },
+  "caveats": [
+    {
+      "en": "Source covers Windows on Arm in general; RTX Spark was not tested.",
+      "zh-TW": "來源涵蓋一般 Windows on Arm，未針對 RTX Spark 測試。"
+    }
+  ],
+  "evidence": [
+    {
+      "url": "https://raw.githubusercontent.com/microsoft/winget-pkgs/master/manifests/j/JetBrains/Toolbox/3.10.0.0/JetBrains.Toolbox.installer.yaml",
+      "title": "winget manifest 3.10.0.0: arm64 installer",
+      "type": "release",
+      "checked": "2026-12-03"
+    }
+  ],
+  "addedAt": "2026-12-03",
+  "verifiedAt": "2026-12-03"
+}

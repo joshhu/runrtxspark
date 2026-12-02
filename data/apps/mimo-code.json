@@ -24,9 +24,9 @@
       "url": "https://raw.githubusercontent.com/microsoft/winget-pkgs/master/manifests/x/Xiaomi/MiMoCode/0.1.17/Xiaomi.MiMoCode.installer.yaml",
       "title": "winget manifest 0.1.17: mimocode-windows-arm64.zip",
       "type": "release",
-      "checked": "2026-11-16"
+      "checked": "2026-12-03"
     }
   ],
   "addedAt": "2026-11-16",
-  "verifiedAt": "2026-11-16"
+  "verifiedAt": "2026-12-03"
 }

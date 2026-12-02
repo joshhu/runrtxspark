@@ -1,0 +1,32 @@
+{
+  "id": "age",
+  "name": "age",
+  "vendor": "Filippo Valsorda",
+  "category": "utility",
+  "status": "native",
+  "scope": "windows-on-arm",
+  "maturity": "stable",
+  "confidence": "medium",
+  "version": "1.4.0",
+  "homepage": "https://github.com/FiloSottile/age",
+  "summary": {
+    "en": "File encryption tool. The release ships age-v1.4.0-windows-arm64.zip.",
+    "zh-TW": "檔案加密工具。官方釋出提供 age-v1.4.0-windows-arm64.zip。"
+  },
+  "caveats": [
+    {
+      "en": "Source covers Windows on Arm in general; RTX Spark was not tested.",
+      "zh-TW": "來源涵蓋一般 Windows on Arm，未針對 RTX Spark 測試。"
+    }
+  ],
+  "evidence": [
+    {
+      "url": "https://raw.githubusercontent.com/microsoft/winget-pkgs/master/manifests/f/FiloSottile/age/1.4.0/FiloSottile.age.installer.yaml",
+      "title": "winget manifest 1.4.0: arm64 zip",
+      "type": "release",
+      "checked": "2026-12-03"
+    }
+  ],
+  "addedAt": "2026-12-03",
+  "verifiedAt": "2026-12-03"
+}

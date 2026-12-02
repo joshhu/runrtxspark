@@ -1,0 +1,36 @@
+{
+  "id": "azure-functions-core-tools",
+  "name": "Azure Functions Core Tools",
+  "vendor": "Microsoft",
+  "category": "developer",
+  "status": "native",
+  "scope": "windows-on-arm",
+  "maturity": "stable",
+  "confidence": "medium",
+  "version": "4.16.1",
+  "homepage": "https://github.com/Azure/azure-functions-core-tools",
+  "summary": {
+    "en": "CLI for local Azure Functions development. The release ships a win-arm64 portable zip.",
+    "zh-TW": "本機開發 Azure Functions 的命令列工具。官方釋出提供 win-arm64 免安裝 zip。"
+  },
+  "caveats": [
+    {
+      "en": "Source covers Windows on Arm in general; RTX Spark was not tested.",
+      "zh-TW": "來源涵蓋一般 Windows on Arm，未針對 RTX Spark 測試。"
+    },
+    {
+      "en": "Only the portable zip has an Arm64 build; the MSI is x86/x64.",
+      "zh-TW": "僅免安裝 zip 有 Arm64 版本；MSI 為 x86/x64。"
+    }
+  ],
+  "evidence": [
+    {
+      "url": "https://raw.githubusercontent.com/microsoft/winget-pkgs/master/manifests/m/Microsoft/Azure/FunctionsCoreTools/4.16.1/Microsoft.Azure.FunctionsCoreTools.installer.yaml",
+      "title": "winget manifest 4.16.1: arm64 portable zip",
+      "type": "release",
+      "checked": "2026-12-03"
+    }
+  ],
+  "addedAt": "2026-12-03",
+  "verifiedAt": "2026-12-03"
+}

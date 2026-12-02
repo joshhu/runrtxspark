@@ -1,0 +1,32 @@
+{
+  "id": "cubepdf-utility",
+  "name": "CubePDF Utility",
+  "vendor": "CubeSoft",
+  "category": "productivity",
+  "status": "native",
+  "scope": "windows-on-arm",
+  "maturity": "stable",
+  "confidence": "medium",
+  "version": "4.7.0",
+  "homepage": "https://www.cube-soft.jp",
+  "summary": {
+    "en": "PDF editing utility from Japan. The winget manifest lists cubepdf-utility-4.7.0-arm64.exe.",
+    "zh-TW": "日本 CubeSoft 的 PDF 編輯工具。winget 資訊清單列有 cubepdf-utility-4.7.0-arm64.exe。"
+  },
+  "caveats": [
+    {
+      "en": "Source covers Windows on Arm in general; RTX Spark was not tested.",
+      "zh-TW": "來源涵蓋一般 Windows on Arm，未針對 RTX Spark 測試。"
+    }
+  ],
+  "evidence": [
+    {
+      "url": "https://raw.githubusercontent.com/microsoft/winget-pkgs/master/manifests/c/CubeSoft/CubePDFUtility/4.7.0/CubeSoft.CubePDFUtility.installer.yaml",
+      "title": "winget manifest 4.7.0: arm64 installer",
+      "type": "release",
+      "checked": "2026-12-03"
+    }
+  ],
+  "addedAt": "2026-12-03",
+  "verifiedAt": "2026-12-03"
+}

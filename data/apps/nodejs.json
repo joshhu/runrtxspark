@@ -23,9 +23,15 @@
       "url": "https://nodejs.org/dist/latest/",
       "title": "Node.js latest downloads",
       "type": "release",
-      "checked": "2026-11-22"
+      "checked": "2026-12-03"
+    },
+    {
+      "url": "https://raw.githubusercontent.com/microsoft/winget-pkgs/master/manifests/o/OpenJS/NodeJS/LTS/26.14.0/OpenJS.NodeJS.LTS.installer.yaml",
+      "title": "winget manifest 26.14.0: node-v26.14.0-arm64.msi",
+      "type": "release",
+      "checked": "2026-12-03"
     }
   ],
   "addedAt": "2026-10-31",
-  "verifiedAt": "2026-11-22"
+  "verifiedAt": "2026-12-03"
 }
