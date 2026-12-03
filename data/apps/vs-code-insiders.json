@@ -24,9 +24,9 @@
       "url": "https://raw.githubusercontent.com/microsoft/winget-pkgs/master/manifests/m/Microsoft/VisualStudioCode/Insiders/1.146.0/Microsoft.VisualStudioCode.Insiders.installer.yaml",
       "title": "winget manifest 1.146.0: VSCodeSetup-arm64-1.146.0-insider.exe",
       "type": "release",
-      "checked": "2026-11-16"
+      "checked": "2026-12-04"
     }
   ],
   "addedAt": "2026-11-16",
-  "verifiedAt": "2026-11-16"
+  "verifiedAt": "2026-12-04"
 }

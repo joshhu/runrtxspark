@@ -1,0 +1,36 @@
+{
+  "id": "amazon-kindle-for-pc",
+  "name": "Amazon Kindle for PC",
+  "vendor": "Amazon",
+  "category": "productivity",
+  "status": "prism",
+  "scope": "windows-on-arm",
+  "maturity": "stable",
+  "confidence": "medium",
+  "version": "x64 2.3.5",
+  "homepage": "https://www.amazon.com/kindle-dbs/fd/kcp",
+  "summary": {
+    "en": "E-book reader. Linaro records it as running through emulation.",
+    "zh-TW": "電子書閱讀程式。Linaro 記錄為透過模擬執行。"
+  },
+  "caveats": [
+    {
+      "en": "Source covers Windows on Arm in general; RTX Spark was not tested.",
+      "zh-TW": "來源涵蓋一般 Windows on Arm，未針對 RTX Spark 測試。"
+    },
+    {
+      "en": "Result rests on the Linaro catalog (validated on Qualcomm hardware, last updated 2026-03-02); the vendor page was not read.",
+      "zh-TW": "結果依據 Linaro 目錄（於 Qualcomm 硬體驗證，最後更新 2026-03-02），未讀取原廠頁面。"
+    }
+  ],
+  "evidence": [
+    {
+      "url": "https://raw.githubusercontent.com/Linaro/works-on-woa/staging/src/data/content/projects.json",
+      "title": "Linaro Works on WoA record: Amazon Kindle for PC 2.3.5, emulation",
+      "type": "aggregator",
+      "checked": "2026-12-04"
+    }
+  ],
+  "addedAt": "2026-12-04",
+  "verifiedAt": "2026-12-04"
+}

@@ -1,0 +1,32 @@
+{
+  "id": "apifox",
+  "name": "Apifox",
+  "vendor": "Apifox (广州睿狐科技)",
+  "category": "developer",
+  "status": "prism",
+  "scope": "windows-on-arm",
+  "maturity": "stable",
+  "confidence": "medium",
+  "version": "x64 2.7.44",
+  "homepage": "https://www.apifox.cn",
+  "summary": {
+    "en": "Chinese API design, testing and documentation tool. Linaro records it as running through emulation.",
+    "zh-TW": "中國的 API 設計、測試與文件工具。Linaro 記錄為透過模擬執行。"
+  },
+  "caveats": [
+    {
+      "en": "Source covers Windows on Arm in general; RTX Spark was not tested.",
+      "zh-TW": "來源涵蓋一般 Windows on Arm，未針對 RTX Spark 測試。"
+    }
+  ],
+  "evidence": [
+    {
+      "url": "https://raw.githubusercontent.com/Linaro/works-on-woa/staging/src/data/content/projects.json",
+      "title": "Linaro Works on WoA record: Apifox 2.7.44, emulation",
+      "type": "aggregator",
+      "checked": "2026-12-04"
+    }
+  ],
+  "addedAt": "2026-12-04",
+  "verifiedAt": "2026-12-04"
+}

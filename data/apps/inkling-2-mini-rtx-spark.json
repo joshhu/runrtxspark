@@ -1,0 +1,36 @@
+{
+  "id": "inkling-2-mini-rtx-spark",
+  "name": "Inkling 2 Mini NVFP4 (RTX Spark)",
+  "vendor": "edisonchan",
+  "category": "ai",
+  "status": "native",
+  "scope": "rtx-spark",
+  "maturity": "community",
+  "confidence": "low",
+  "version": "2026.12.03",
+  "homepage": "https://github.com/edisonchan/Inkling-2-Mini-NVFP4-RTX-Spark",
+  "summary": {
+    "en": "Community local LLM setup with a prebuilt native Windows 11 ARM64 engine, run by its author on an ASUS ProArt GR1X (RTX Spark).",
+    "zh-TW": "社群製作的本機 LLM 執行環境，提供預先建置的原生 Windows 11 ARM64 引擎，作者在 ASUS ProArt GR1X（RTX Spark）上執行。"
+  },
+  "caveats": [
+    {
+      "en": "Measurements are self-reported by the author and not controlled benchmarks; no independent verification.",
+      "zh-TW": "效能數據由作者自行回報，並非受控基準測試，未經獨立驗證。"
+    },
+    {
+      "en": "Only the README was read; the release assets were not listed.",
+      "zh-TW": "僅讀取 README，未列出發行檔案。"
+    }
+  ],
+  "evidence": [
+    {
+      "url": "https://raw.githubusercontent.com/edisonchan/Inkling-2-Mini-NVFP4-RTX-Spark/main/README.md",
+      "title": "README: prebuilt Windows ARM64 zip 2026.12.03, verified on ASUS ProArt GR1X",
+      "type": "community",
+      "checked": "2026-12-04"
+    }
+  ],
+  "addedAt": "2026-12-04",
+  "verifiedAt": "2026-12-04"
+}

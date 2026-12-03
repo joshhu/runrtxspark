@@ -24,9 +24,9 @@
       "url": "https://raw.githubusercontent.com/microsoft/winget-pkgs/master/manifests/b/ByteDance/LarkCLI/1.0.100/ByteDance.LarkCLI.installer.yaml",
       "title": "winget manifest 1.0.100: lark-cli-1.0.100-windows-arm64.zip",
       "type": "release",
-      "checked": "2026-11-16"
+      "checked": "2026-12-04"
     }
   ],
   "addedAt": "2026-11-16",
-  "verifiedAt": "2026-11-16"
+  "verifiedAt": "2026-12-04"
 }

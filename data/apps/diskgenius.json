@@ -1,0 +1,36 @@
+{
+  "id": "diskgenius",
+  "name": "DiskGenius",
+  "vendor": "Eassos (秦皇岛易之数)",
+  "category": "utility",
+  "status": "prism",
+  "scope": "windows-on-arm",
+  "maturity": "stable",
+  "confidence": "medium",
+  "version": "x64 5.6.1.158",
+  "homepage": "https://www.diskgenius.cn",
+  "summary": {
+    "en": "Chinese disk partition and data recovery tool. Linaro records it as running through emulation.",
+    "zh-TW": "中國的磁碟分割與資料救援工具。Linaro 記錄為透過模擬執行。"
+  },
+  "caveats": [
+    {
+      "en": "Source covers Windows on Arm in general; RTX Spark was not tested.",
+      "zh-TW": "來源涵蓋一般 Windows on Arm，未針對 RTX Spark 測試。"
+    },
+    {
+      "en": "Disk tools use low-level drivers; partition or recovery features on a physical disk were not tested here.",
+      "zh-TW": "磁碟工具會用到低階驅動程式；此處未測試實體磁碟的分割與救援功能。"
+    }
+  ],
+  "evidence": [
+    {
+      "url": "https://raw.githubusercontent.com/Linaro/works-on-woa/staging/src/data/content/projects.json",
+      "title": "Linaro Works on WoA record: DiskGenius 5.6.1.158, emulation",
+      "type": "aggregator",
+      "checked": "2026-12-04"
+    }
+  ],
+  "addedAt": "2026-12-04",
+  "verifiedAt": "2026-12-04"
+}

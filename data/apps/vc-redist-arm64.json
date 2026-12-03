@@ -24,9 +24,9 @@
       "url": "https://raw.githubusercontent.com/microsoft/winget-pkgs/master/manifests/m/Microsoft/VCRedist/2015+/arm64/14.52.37029.0/Microsoft.VCRedist.2015+.arm64.installer.yaml",
       "title": "winget manifest 14.52.37029.0: VC_redist.arm64.exe",
       "type": "release",
-      "checked": "2026-11-16"
+      "checked": "2026-12-04"
     }
   ],
   "addedAt": "2026-11-16",
-  "verifiedAt": "2026-11-16"
+  "verifiedAt": "2026-12-04"
 }

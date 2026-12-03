@@ -1,0 +1,32 @@
+{
+  "id": "qodana-cli",
+  "name": "Qodana CLI",
+  "vendor": "JetBrains",
+  "category": "developer",
+  "status": "native",
+  "scope": "windows-on-arm",
+  "maturity": "stable",
+  "confidence": "medium",
+  "version": "2026.3.2",
+  "homepage": "https://github.com/JetBrains/qodana-cli",
+  "summary": {
+    "en": "JetBrains code-quality command line tool. The release ships qodana_windows_arm64.zip.",
+    "zh-TW": "JetBrains 程式碼品質檢查命令列工具。官方釋出提供 qodana_windows_arm64.zip。"
+  },
+  "caveats": [
+    {
+      "en": "Source covers Windows on Arm in general; RTX Spark was not tested.",
+      "zh-TW": "來源涵蓋一般 Windows on Arm，未針對 RTX Spark 測試。"
+    }
+  ],
+  "evidence": [
+    {
+      "url": "https://raw.githubusercontent.com/microsoft/winget-pkgs/master/manifests/j/JetBrains/QodanaCLI/2026.3.2/JetBrains.QodanaCLI.installer.yaml",
+      "title": "winget manifest 2026.3.2: qodana_windows_arm64.zip",
+      "type": "release",
+      "checked": "2026-12-04"
+    }
+  ],
+  "addedAt": "2026-12-04",
+  "verifiedAt": "2026-12-04"
+}

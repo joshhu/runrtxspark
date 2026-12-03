@@ -1,0 +1,32 @@
+{
+  "id": "xmake",
+  "name": "Xmake",
+  "vendor": "Xmake",
+  "category": "developer",
+  "status": "native",
+  "scope": "windows-on-arm",
+  "maturity": "stable",
+  "confidence": "medium",
+  "version": "3.1.3",
+  "homepage": "https://xmake.io",
+  "summary": {
+    "en": "Cross-platform C/C++ build tool. The release ships an arm64 installer and portable bundle.",
+    "zh-TW": "跨平台 C/C++ 建置工具。官方釋出提供 arm64 安裝程式與可攜版。"
+  },
+  "caveats": [
+    {
+      "en": "Source covers Windows on Arm in general; RTX Spark was not tested.",
+      "zh-TW": "來源涵蓋一般 Windows on Arm，未針對 RTX Spark 測試。"
+    }
+  ],
+  "evidence": [
+    {
+      "url": "https://raw.githubusercontent.com/microsoft/winget-pkgs/master/manifests/x/Xmake-io/Xmake/3.1.3+20261202/Xmake-io.Xmake.installer.yaml",
+      "title": "winget manifest 3.1.3: xmake-v3.1.3.arm64.exe and arm64 bundle",
+      "type": "release",
+      "checked": "2026-12-04"
+    }
+  ],
+  "addedAt": "2026-12-04",
+  "verifiedAt": "2026-12-04"
+}

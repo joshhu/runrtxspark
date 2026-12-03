@@ -1,0 +1,32 @@
+{
+  "id": "gopass",
+  "name": "Gopass",
+  "vendor": "Gopass contributors",
+  "category": "utility",
+  "status": "native",
+  "scope": "windows-on-arm",
+  "maturity": "stable",
+  "confidence": "medium",
+  "version": "1.17.5",
+  "homepage": "https://github.com/gopasspw/gopass",
+  "summary": {
+    "en": "Command line password manager. The release ships gopass-1.17.5-windows-arm64.zip.",
+    "zh-TW": "命令列密碼管理工具。官方釋出提供 gopass-1.17.5-windows-arm64.zip。"
+  },
+  "caveats": [
+    {
+      "en": "Source covers Windows on Arm in general; RTX Spark was not tested.",
+      "zh-TW": "來源涵蓋一般 Windows on Arm，未針對 RTX Spark 測試。"
+    }
+  ],
+  "evidence": [
+    {
+      "url": "https://raw.githubusercontent.com/microsoft/winget-pkgs/master/manifests/g/gopass/gopass/1.17.5/gopass.gopass.installer.yaml",
+      "title": "winget manifest 1.17.5: windows-arm64.zip (the MSI is x64 only)",
+      "type": "release",
+      "checked": "2026-12-04"
+    }
+  ],
+  "addedAt": "2026-12-04",
+  "verifiedAt": "2026-12-04"
+}

@@ -1,0 +1,36 @@
+{
+  "id": "freedom-scientific-fusion",
+  "name": "Fusion (Freedom Scientific)",
+  "vendor": "Freedom Scientific",
+  "category": "utility",
+  "status": "native",
+  "scope": "windows-on-arm",
+  "maturity": "stable",
+  "confidence": "medium",
+  "version": "2026.2609.14.400",
+  "homepage": "https://www.freedomscientific.com",
+  "summary": {
+    "en": "Screen reader and magnifier bundle for low-vision users. The 2026 build has an Arm64 offline installer.",
+    "zh-TW": "為低視能使用者設計的讀屏與放大工具組。2026 版提供 Arm64 離線安裝程式。"
+  },
+  "caveats": [
+    {
+      "en": "Source covers Windows on Arm in general; RTX Spark was not tested.",
+      "zh-TW": "來源涵蓋一般 Windows on Arm，未針對 RTX Spark 測試。"
+    },
+    {
+      "en": "Assistive software relies on drivers and system hooks; test with your own hardware before relying on it.",
+      "zh-TW": "輔助技術軟體依賴驅動程式與系統掛鉤，請先以自己的裝置實測再依賴。"
+    }
+  ],
+  "evidence": [
+    {
+      "url": "https://raw.githubusercontent.com/microsoft/winget-pkgs/master/manifests/f/FreedomScientific/Fusion/2026/2026.2609.14.400/FreedomScientific.Fusion.2026.installer.yaml",
+      "title": "winget manifest 2026.2609.14.400: Offline-arm64.exe",
+      "type": "release",
+      "checked": "2026-12-04"
+    }
+  ],
+  "addedAt": "2026-12-04",
+  "verifiedAt": "2026-12-04"
+}
