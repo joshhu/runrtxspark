@@ -1,0 +1,31 @@
+{
+  "id": "mkvtoolnix-win-arm64",
+  "name": "MKVToolNix (unofficial Arm64 build)",
+  "vendor": "tordona",
+  "category": "creative",
+  "status": "native",
+  "scope": "windows-on-arm",
+  "maturity": "community",
+  "confidence": "low",
+  "homepage": "https://github.com/tordona/mkvtoolnix-win-arm64",
+  "summary": {
+    "en": "Unofficial automated Windows on Arm builds of MKVToolNix. The README lists Snapdragon and RTX Spark N1X among the target devices, with GitHub build provenance attestations.",
+    "zh-TW": "非官方的 MKVToolNix Windows on Arm 自動建置版本。README 將 Snapdragon 與 RTX Spark N1X 列為目標裝置，並附 GitHub 建置來源證明。"
+  },
+  "caveats": [
+    {
+      "en": "Unofficial and unsigned. The README names RTX Spark as a target but gives no test result, so the scope stays Windows on Arm.",
+      "zh-TW": "非官方且未簽章。README 將 RTX Spark 列為目標裝置，但未提供測試結果，因此範圍維持 Windows on Arm。"
+    }
+  ],
+  "evidence": [
+    {
+      "url": "https://raw.githubusercontent.com/tordona/mkvtoolnix-win-arm64/main/README.md",
+      "title": "README: unofficial MKVToolNix builds for Windows on ARM",
+      "type": "community",
+      "checked": "2026-12-05"
+    }
+  ],
+  "addedAt": "2026-12-05",
+  "verifiedAt": "2026-12-05"
+}

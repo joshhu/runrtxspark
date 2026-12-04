@@ -5,17 +5,17 @@
   "category": "adobe",
   "status": "native",
   "scope": "windows-on-arm",
-  "maturity": "beta",
-  "confidence": "medium",
-  "version": "22.0 beta+",
+  "maturity": "stable",
+  "confidence": "high",
+  "version": "22.0+",
   "homepage": "https://www.adobe.com/products/indesign.html",
   "aliases": [
     "ID"
   ],
   "caveats": [
     {
-      "en": "Beta only. Adobe's stated minimum requirements name Snapdragon only.",
-      "zh-TW": "僅限 Beta 版，Adobe 的最低需求只列 Snapdragon。"
+      "en": "Adobe's stated minimum requirements name Snapdragon X only, not RTX Spark.",
+      "zh-TW": "Adobe 的最低需求只列 Snapdragon X，未提及 RTX Spark。"
     }
   ],
   "evidence": [
@@ -23,9 +23,9 @@
       "url": "https://helpx.adobe.com/indesign/desktop/get-started/system-and-product-info/support-for-windows-arm.html",
       "title": "Adobe: InDesign support for Windows on Arm",
       "type": "vendor",
-      "checked": "2026-10-31"
+      "checked": "2026-12-05"
     }
   ],
   "addedAt": "2026-10-31",
-  "verifiedAt": "2026-10-31"
+  "verifiedAt": "2026-12-05"
 }

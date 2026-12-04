@@ -1,0 +1,36 @@
+{
+  "id": "bandicam",
+  "name": "Bandicam",
+  "vendor": "Bandisoft",
+  "category": "creative",
+  "status": "prism",
+  "scope": "windows-on-arm",
+  "maturity": "stable",
+  "confidence": "medium",
+  "version": "x64 7.0.1.2132",
+  "homepage": "https://www.bandicam.com/",
+  "summary": {
+    "en": "Korean screen recorder. Linaro records it as running through emulation, with Qualcomm and NVIDIA validation.",
+    "zh-TW": "南韓的螢幕錄影軟體。Linaro 記錄為透過模擬執行，並列有 Qualcomm 與 NVIDIA 驗證標記。"
+  },
+  "caveats": [
+    {
+      "en": "Source covers Windows on Arm in general; RTX Spark was not tested.",
+      "zh-TW": "來源涵蓋一般 Windows on Arm，未針對 RTX Spark 測試。"
+    },
+    {
+      "en": "Screen capture and game recording rely on graphics hooks; behaviour on RTX Spark was not confirmed.",
+      "zh-TW": "螢幕與遊戲錄影依賴圖形掛鉤，在 RTX Spark 上的表現未經確認。"
+    }
+  ],
+  "evidence": [
+    {
+      "url": "https://raw.githubusercontent.com/Linaro/works-on-woa/staging/src/data/content/projects.json",
+      "title": "Linaro Works on WoA record: Bandicam 7.0.1.2132, emulation",
+      "type": "aggregator",
+      "checked": "2026-12-05"
+    }
+  ],
+  "addedAt": "2026-12-05",
+  "verifiedAt": "2026-12-05"
+}

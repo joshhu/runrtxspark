@@ -1,0 +1,32 @@
+{
+  "id": "mumu-player",
+  "name": "MuMu Emulator",
+  "vendor": "NetEase",
+  "category": "utility",
+  "status": "native",
+  "scope": "windows-on-arm",
+  "maturity": "stable",
+  "confidence": "medium",
+  "version": "1.6.16.0",
+  "homepage": "https://mumu.163.com",
+  "summary": {
+    "en": "NetEase's Android emulator. Linaro records an Arm64-native build, 1.6.16.0, validated on Qualcomm.",
+    "zh-TW": "網易的 Android 模擬器。Linaro 記錄為原生 Arm64 版本 1.6.16.0，驗證平台為 Qualcomm。"
+  },
+  "caveats": [
+    {
+      "en": "Source covers Windows on Arm in general; RTX Spark was not tested.",
+      "zh-TW": "來源涵蓋一般 Windows on Arm，未針對 RTX Spark 測試。"
+    }
+  ],
+  "evidence": [
+    {
+      "url": "https://raw.githubusercontent.com/Linaro/works-on-woa/staging/src/data/content/projects.json",
+      "title": "Linaro Works on WoA record: MuMu Emulator 1.6.16.0, native",
+      "type": "aggregator",
+      "checked": "2026-12-05"
+    }
+  ],
+  "addedAt": "2026-12-05",
+  "verifiedAt": "2026-12-05"
+}

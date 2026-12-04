@@ -14,12 +14,12 @@
   ],
   "evidence": [
     {
-      "url": "https://raw.githubusercontent.com/microsoft/winget-pkgs/master/manifests/g/Google/Chrome/157.0.8103.79/Google.Chrome.installer.yaml",
-      "title": "winget manifest 157.0.8103.39: googlechromestandaloneenterprise_arm64.msi",
+      "url": "https://raw.githubusercontent.com/microsoft/winget-pkgs/master/manifests/g/Google/Chrome/158.0.8127.108/Google.Chrome.installer.yaml",
+      "title": "winget manifest 158.0.8127.108: googlechromestandaloneenterprise_arm64.msi",
       "type": "release",
-      "checked": "2026-11-30"
+      "checked": "2026-12-05"
     }
   ],
   "addedAt": "2026-10-31",
-  "verifiedAt": "2026-11-30"
+  "verifiedAt": "2026-12-05"
 }

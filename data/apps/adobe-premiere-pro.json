@@ -15,12 +15,12 @@
   ],
   "caveats": [
     {
-      "en": "RTX Spark support is in the beta release.",
-      "zh-TW": "RTX Spark 支援在 Beta 版。"
+      "en": "Native on RTX Spark from 27.0 (Adobe), earlier builds were beta. x64 plug-ins do not load.",
+      "zh-TW": "Adobe 表示 27.0 起原生支援 RTX Spark（先前為 Beta），x64 外掛無法載入。"
     },
     {
-      "en": "x64 plug-ins do not load. MKV and several RAW video formats are still missing.",
-      "zh-TW": "x64 外掛無法載入，MKV 和多種 RAW 影片格式仍未支援。"
+      "en": "Apple ProRes RAW is not supported on RTX Spark, and a few features such as AVID EUCON control and Sony X-OCN import are missing.",
+      "zh-TW": "RTX Spark 不支援 Apple ProRes RAW，AVID EUCON 控制與 Sony X-OCN 匯入等功能也尚未提供。"
     }
   ],
   "evidence": [
@@ -34,7 +34,7 @@
       "url": "https://helpx.adobe.com/x-productkb/multi/windows-arm-support.html",
       "title": "Adobe: Windows on Arm support",
       "type": "vendor",
-      "checked": "2026-10-31"
+      "checked": "2026-12-05"
     },
     {
       "url": "https://nvidianews.nvidia.com/news/nvidia-rtx-spark-pcs-available-today-a-new-beginning-for-windows-pcs",
@@ -44,5 +44,5 @@
     }
   ],
   "addedAt": "2026-10-31",
-  "verifiedAt": "2026-11-17"
+  "verifiedAt": "2026-12-05"
 }

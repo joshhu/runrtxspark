@@ -1,0 +1,31 @@
+{
+  "id": "surface-ultra-local-ai",
+  "name": "Surface Ultra Local AI",
+  "vendor": "kingjones30",
+  "category": "ai",
+  "status": "native",
+  "scope": "rtx-spark",
+  "maturity": "community",
+  "confidence": "low",
+  "homepage": "https://github.com/kingjones30/surface-ultra-local-ai",
+  "summary": {
+    "en": "Community local-AI app and model recipes for the Surface Laptop Ultra (RTX Spark N1X). Its README offers nightly Windows on Arm64 installers and reports measurements from that machine.",
+    "zh-TW": "社群製作的本機 AI 應用程式與模型設定，針對 Surface Laptop Ultra（RTX Spark N1X）。README 提供 Windows on Arm64 夜間版安裝程式，並回報該機器上的實測數據。"
+  },
+  "caveats": [
+    {
+      "en": "Nightly installers are not code-signed, so SmartScreen warns on first run. Measurements are self-reported; only the README was read.",
+      "zh-TW": "夜間版安裝程式未簽章，首次執行時 SmartScreen 會警告。數據由作者自行回報，且僅讀取 README。"
+    }
+  ],
+  "evidence": [
+    {
+      "url": "https://raw.githubusercontent.com/kingjones30/surface-ultra-local-ai/main/README.md",
+      "title": "README: Windows on Arm64 nightly installers, measured on Windows 11 Pro ARM64 build 28000",
+      "type": "community",
+      "checked": "2026-12-05"
+    }
+  ],
+  "addedAt": "2026-12-05",
+  "verifiedAt": "2026-12-05"
+}

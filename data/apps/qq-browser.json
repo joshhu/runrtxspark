@@ -1,0 +1,32 @@
+{
+  "id": "qq-browser",
+  "name": "QQ Browser",
+  "vendor": "Tencent",
+  "category": "browser",
+  "status": "prism",
+  "scope": "windows-on-arm",
+  "maturity": "stable",
+  "confidence": "medium",
+  "version": "x64 13.6.6321.400",
+  "homepage": "https://browser.qq.com/",
+  "summary": {
+    "en": "Tencent's Chinese browser. Linaro records it as running through emulation, and lists an NVIDIA validation.",
+    "zh-TW": "騰訊的中國瀏覽器。Linaro 記錄為透過模擬執行，並列有 NVIDIA 驗證標記。"
+  },
+  "caveats": [
+    {
+      "en": "Source covers Windows on Arm in general; RTX Spark was not tested.",
+      "zh-TW": "來源涵蓋一般 Windows on Arm，未針對 RTX Spark 測試。"
+    }
+  ],
+  "evidence": [
+    {
+      "url": "https://raw.githubusercontent.com/Linaro/works-on-woa/staging/src/data/content/projects.json",
+      "title": "Linaro Works on WoA record: QQ Browser 13.6.6321.400, emulation",
+      "type": "aggregator",
+      "checked": "2026-12-05"
+    }
+  ],
+  "addedAt": "2026-12-05",
+  "verifiedAt": "2026-12-05"
+}

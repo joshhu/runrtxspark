@@ -1,0 +1,32 @@
+{
+  "id": "openai-codex-cli",
+  "name": "OpenAI Codex CLI",
+  "vendor": "OpenAI",
+  "category": "ai",
+  "status": "native",
+  "scope": "windows-on-arm",
+  "maturity": "stable",
+  "confidence": "medium",
+  "version": "0.173.0",
+  "homepage": "https://github.com/openai/codex",
+  "summary": {
+    "en": "Coding agent for the terminal. The winget manifest 0.173.0 (2026-12-02) lists codex-aarch64-pc-windows-msvc.exe for arm64.",
+    "zh-TW": "終端機上的程式開發代理工具。winget 清單 0.173.0（2026-12-02）的 arm64 項目提供 codex-aarch64-pc-windows-msvc.exe。"
+  },
+  "caveats": [
+    {
+      "en": "Source covers Windows on Arm in general; RTX Spark was not tested.",
+      "zh-TW": "來源涵蓋一般 Windows on Arm，未針對 RTX Spark 測試。"
+    }
+  ],
+  "evidence": [
+    {
+      "url": "https://raw.githubusercontent.com/microsoft/winget-pkgs/master/manifests/o/OpenAI/Codex/0.173.0/OpenAI.Codex.installer.yaml",
+      "title": "winget manifest 0.173.0: arm64 codex-aarch64-pc-windows-msvc.exe",
+      "type": "release",
+      "checked": "2026-12-05"
+    }
+  ],
+  "addedAt": "2026-12-05",
+  "verifiedAt": "2026-12-05"
+}

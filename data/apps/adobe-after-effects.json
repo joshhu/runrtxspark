@@ -4,7 +4,7 @@
   "vendor": "Adobe",
   "category": "adobe",
   "status": "native",
-  "scope": "windows-on-arm",
+  "scope": "rtx-spark",
   "maturity": "stable",
   "confidence": "high",
   "version": "26.0+",
@@ -14,8 +14,12 @@
   ],
   "caveats": [
     {
-      "en": "x64 plug-ins do not load. MKV import and some hardware-accelerated exports are still missing.",
-      "zh-TW": "x64 外掛無法載入，MKV 匯入和部分硬體加速匯出仍未支援。"
+      "en": "Native on Snapdragon X from 26.0. Native support on NVIDIA RTX Spark arrived with 27.0.",
+      "zh-TW": "26.0 起原生支援 Snapdragon X，NVIDIA RTX Spark 的原生支援則從 27.0 開始。"
+    },
+    {
+      "en": "x64 plug-ins do not load, and hardware-accelerated export for some formats is still missing.",
+      "zh-TW": "x64 外掛無法載入，部分格式的硬體加速匯出仍未支援。"
     }
   ],
   "evidence": [
@@ -23,9 +27,9 @@
       "url": "https://helpx.adobe.com/x-productkb/multi/windows-arm-support.html",
       "title": "Adobe: Windows on Arm support",
       "type": "vendor",
-      "checked": "2026-10-31"
+      "checked": "2026-12-05"
     }
   ],
   "addedAt": "2026-10-31",
-  "verifiedAt": "2026-10-31"
+  "verifiedAt": "2026-12-05"
 }

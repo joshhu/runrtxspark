@@ -1,0 +1,31 @@
+{
+  "id": "tf-qwen4-35b-dflash2-rtx-spark",
+  "name": "Qwen4-35B NVFP4 + DFlash2 on RTX Spark (TensorFold)",
+  "vendor": "hhackbarth",
+  "category": "ai",
+  "status": "native",
+  "scope": "rtx-spark",
+  "maturity": "community",
+  "confidence": "low",
+  "homepage": "https://github.com/hhackbarth/TF-Qwen4-35B-NVFP4-DFlash2-RTX-Spark",
+  "summary": {
+    "en": "Community Windows port that serves Qwen4-35B-A3B with the native TensorFold CUDA engine on RTX Spark under Windows 11 on Arm. The author reports measurements from an MSI RTX Spark on 2026-12-04.",
+    "zh-TW": "社群製作的 Windows 移植版，在 Windows 11 on Arm 的 RTX Spark 上以原生 TensorFold CUDA 引擎提供 Qwen4-35B-A3B。作者回報於 2026-12-04 在 MSI RTX Spark 上的實測數據。"
+  },
+  "caveats": [
+    {
+      "en": "Measurements are self-reported by the author; no independent verification. Only the README was read.",
+      "zh-TW": "效能數據由作者自行回報，未經獨立驗證，且僅讀取 README。"
+    }
+  ],
+  "evidence": [
+    {
+      "url": "https://raw.githubusercontent.com/hhackbarth/TF-Qwen4-35B-NVFP4-DFlash2-RTX-Spark/main/README.md",
+      "title": "README: native Windows build measured on an MSI RTX Spark N1X, 2026-12-04",
+      "type": "community",
+      "checked": "2026-12-05"
+    }
+  ],
+  "addedAt": "2026-12-05",
+  "verifiedAt": "2026-12-05"
+}
