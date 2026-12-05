@@ -1,0 +1,32 @@
+{
+  "id": "ngrok",
+  "name": "ngrok",
+  "vendor": "ngrok, Inc.",
+  "category": "developer",
+  "status": "native",
+  "scope": "windows-on-arm",
+  "maturity": "stable",
+  "confidence": "medium",
+  "version": "3.39.13",
+  "homepage": "https://ngrok.com",
+  "summary": {
+    "en": "Tunnel and reverse-proxy agent. The winget manifest lists a Windows arm64 build.",
+    "zh-TW": "通道與反向代理工具，winget 清單提供 Windows arm64 版。"
+  },
+  "caveats": [
+    {
+      "en": "Source covers Windows on Arm in general; RTX Spark was not tested.",
+      "zh-TW": "來源涵蓋一般 Windows on Arm，未針對 RTX Spark 測試。"
+    }
+  ],
+  "evidence": [
+    {
+      "url": "https://raw.githubusercontent.com/microsoft/winget-pkgs/master/manifests/n/Ngrok/Ngrok/3.39.13/Ngrok.Ngrok.installer.yaml",
+      "title": "winget manifest 3.39.13: ngrok-v3-3.39.13-windows-arm64.zip",
+      "type": "release",
+      "checked": "2026-12-06"
+    }
+  ],
+  "addedAt": "2026-12-06",
+  "verifiedAt": "2026-12-06"
+}

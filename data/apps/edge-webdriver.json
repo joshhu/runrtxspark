@@ -1,0 +1,32 @@
+{
+  "id": "edge-webdriver",
+  "name": "Microsoft Edge WebDriver",
+  "vendor": "Microsoft",
+  "category": "developer",
+  "status": "native",
+  "scope": "windows-on-arm",
+  "maturity": "stable",
+  "confidence": "medium",
+  "version": "158.0.4370.61",
+  "homepage": "https://developer.microsoft.com/microsoft-edge/tools/webdriver/",
+  "summary": {
+    "en": "WebDriver for browser automation with Edge. The winget manifest lists edgedriver_arm64.zip.",
+    "zh-TW": "Edge 瀏覽器自動化用的 WebDriver，winget 清單提供 edgedriver_arm64.zip。"
+  },
+  "caveats": [
+    {
+      "en": "Source covers Windows on Arm in general; RTX Spark was not tested.",
+      "zh-TW": "來源涵蓋一般 Windows on Arm，未針對 RTX Spark 測試。"
+    }
+  ],
+  "evidence": [
+    {
+      "url": "https://raw.githubusercontent.com/microsoft/winget-pkgs/master/manifests/m/Microsoft/EdgeDriver/158.0.4370.61/Microsoft.EdgeDriver.installer.yaml",
+      "title": "winget manifest 158.0.4370.61: edgedriver_arm64.zip",
+      "type": "release",
+      "checked": "2026-12-06"
+    }
+  ],
+  "addedAt": "2026-12-06",
+  "verifiedAt": "2026-12-06"
+}

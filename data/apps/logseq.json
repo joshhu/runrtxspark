@@ -7,11 +7,11 @@
   "scope": "windows-on-arm",
   "maturity": "stable",
   "confidence": "high",
-  "version": "2.0.2",
+  "version": "2.0.4",
   "homepage": "https://logseq.com",
   "summary": {
-    "en": "Outliner and knowledge-base app. The official release ships Logseq-win-arm64-2.0.2-nsis.exe.",
-    "zh-TW": "大綱式知識庫筆記軟體。官方釋出提供 Logseq-win-arm64-2.0.2-nsis.exe。"
+    "en": "Outliner and knowledge-base app. The official release ships Logseq-win-arm64-2.0.4-nsis.exe.",
+    "zh-TW": "大綱式知識庫筆記軟體。官方釋出提供 Logseq-win-arm64-2.0.4-nsis.exe。"
   },
   "caveats": [
     {
@@ -21,12 +21,12 @@
   ],
   "evidence": [
     {
-      "url": "https://raw.githubusercontent.com/microsoft/winget-pkgs/master/manifests/l/Logseq/Logseq/2.0.2/Logseq.Logseq.installer.yaml",
-      "title": "winget manifest 2.0.2: Logseq-win-arm64-2.0.2-nsis.exe",
+      "url": "https://raw.githubusercontent.com/microsoft/winget-pkgs/master/manifests/l/Logseq/Logseq/2.0.4/Logseq.Logseq.installer.yaml",
+      "title": "winget manifest 2.0.4: Logseq-win-arm64-2.0.4-nsis.exe",
       "type": "release",
-      "checked": "2026-11-17"
+      "checked": "2026-12-06"
     }
   ],
   "addedAt": "2026-11-07",
-  "verifiedAt": "2026-11-17"
+  "verifiedAt": "2026-12-06"
 }

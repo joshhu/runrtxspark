@@ -1,0 +1,36 @@
+{
+  "id": "sharex",
+  "name": "ShareX",
+  "vendor": "ShareX Team",
+  "category": "utility",
+  "status": "native",
+  "scope": "windows-on-arm",
+  "maturity": "stable",
+  "confidence": "low",
+  "version": "17+",
+  "homepage": "https://getsharex.com",
+  "summary": {
+    "en": "Screen capture and recording tool. Linaro's catalog lists a native Arm64 build, validated on both Qualcomm and NVIDIA devices.",
+    "zh-TW": "螢幕擷取與錄影工具。Linaro 資料庫列為原生 Arm64，並標示經高通與 NVIDIA 裝置驗證。"
+  },
+  "caveats": [
+    {
+      "en": "Source covers Windows on Arm in general; RTX Spark was not tested.",
+      "zh-TW": "來源涵蓋一般 Windows on Arm，未針對 RTX Spark 測試。"
+    },
+    {
+      "en": "Only Linaro's catalog was read; its record does not name the NVIDIA device or give a vendor statement.",
+      "zh-TW": "只讀到 Linaro 資料庫，其紀錄未指明 NVIDIA 裝置，也沒有原廠說明。"
+    }
+  ],
+  "evidence": [
+    {
+      "url": "https://raw.githubusercontent.com/Linaro/works-on-woa/staging/src/data/content/projects.json",
+      "title": "Linaro Works on WoA catalog: sharex (native, v17, updated 2026-09-29)",
+      "type": "aggregator",
+      "checked": "2026-12-06"
+    }
+  ],
+  "addedAt": "2026-12-06",
+  "verifiedAt": "2026-12-06"
+}

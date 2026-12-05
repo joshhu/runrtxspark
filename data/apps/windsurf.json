@@ -1,0 +1,32 @@
+{
+  "id": "windsurf",
+  "name": "Windsurf",
+  "vendor": "Codeium",
+  "category": "developer",
+  "status": "native",
+  "scope": "windows-on-arm",
+  "maturity": "stable",
+  "confidence": "medium",
+  "version": "3.16.16",
+  "homepage": "https://windsurf.com",
+  "summary": {
+    "en": "AI code editor. The winget manifest lists arm64 installers (user and system) for the stable channel.",
+    "zh-TW": "AI 程式碼編輯器，winget 清單的穩定版提供 arm64 安裝程式（使用者與系統）。"
+  },
+  "caveats": [
+    {
+      "en": "Source covers Windows on Arm in general; RTX Spark was not tested.",
+      "zh-TW": "來源涵蓋一般 Windows on Arm，未針對 RTX Spark 測試。"
+    }
+  ],
+  "evidence": [
+    {
+      "url": "https://raw.githubusercontent.com/microsoft/winget-pkgs/master/manifests/c/Codeium/Windsurf/3.16.16/Codeium.Windsurf.installer.yaml",
+      "title": "winget manifest 3.16.16: DevinSetup-arm64 and DevinUserSetup-arm64",
+      "type": "release",
+      "checked": "2026-12-06"
+    }
+  ],
+  "addedAt": "2026-12-06",
+  "verifiedAt": "2026-12-06"
+}

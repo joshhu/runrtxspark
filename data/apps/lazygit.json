@@ -7,10 +7,10 @@
   "scope": "windows-on-arm",
   "maturity": "stable",
   "confidence": "medium",
-  "version": "0.66.1",
+  "version": "0.66.3",
   "homepage": "https://github.com/jesseduffield/lazygit",
   "summary": {
-    "en": "Terminal UI for Git. The winget manifest lists lazygit_0.66.1_Windows_arm64.zip.",
+    "en": "Terminal UI for Git. The winget manifest lists lazygit_0.66.3_Windows_arm64.zip.",
     "zh-TW": "Git 終端機介面工具，winget 清單提供 Windows_arm64 壓縮檔。"
   },
   "caveats": [
@@ -21,12 +21,12 @@
   ],
   "evidence": [
     {
-      "url": "https://raw.githubusercontent.com/microsoft/winget-pkgs/master/manifests/j/JesseDuffield/lazygit/0.66.1/JesseDuffield.lazygit.installer.yaml",
-      "title": "winget manifest 0.66.1: lazygit_0.66.1_Windows_arm64.zip",
+      "url": "https://raw.githubusercontent.com/microsoft/winget-pkgs/master/manifests/j/JesseDuffield/lazygit/0.66.3/JesseDuffield.lazygit.installer.yaml",
+      "title": "winget manifest 0.66.3: lazygit_0.66.3_Windows_arm64.zip",
       "type": "release",
-      "checked": "2026-11-17"
+      "checked": "2026-12-06"
     }
   ],
   "addedAt": "2026-11-17",
-  "verifiedAt": "2026-11-17"
+  "verifiedAt": "2026-12-06"
 }

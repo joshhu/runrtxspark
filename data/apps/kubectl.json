@@ -7,7 +7,7 @@
   "scope": "windows-on-arm",
   "maturity": "stable",
   "confidence": "medium",
-  "version": "1.37.2",
+  "version": "1.37.3",
   "homepage": "https://kubernetes.io/docs/reference/kubectl/",
   "summary": {
     "en": "Kubernetes command-line tool. The winget manifest lists a Windows arm64 kubectl.exe.",
@@ -21,12 +21,12 @@
   ],
   "evidence": [
     {
-      "url": "https://raw.githubusercontent.com/microsoft/winget-pkgs/master/manifests/k/Kubernetes/kubectl/1.37.2/Kubernetes.kubectl.installer.yaml",
-      "title": "winget manifest 1.37.2: windows/arm64/kubectl.exe",
+      "url": "https://raw.githubusercontent.com/microsoft/winget-pkgs/master/manifests/k/Kubernetes/kubectl/1.37.3/Kubernetes.kubectl.installer.yaml",
+      "title": "winget manifest 1.37.3: windows/arm64/kubectl.exe",
       "type": "release",
-      "checked": "2026-11-17"
+      "checked": "2026-12-06"
     }
   ],
   "addedAt": "2026-11-17",
-  "verifiedAt": "2026-11-17"
+  "verifiedAt": "2026-12-06"
 }
