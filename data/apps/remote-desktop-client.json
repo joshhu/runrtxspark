@@ -1,0 +1,32 @@
+{
+  "id": "remote-desktop-client",
+  "name": "Remote Desktop (Windows client)",
+  "vendor": "Microsoft Corporation",
+  "category": "utility",
+  "status": "native",
+  "scope": "windows-on-arm",
+  "maturity": "stable",
+  "confidence": "medium",
+  "version": "1.2.7430.0",
+  "homepage": "https://learn.microsoft.com/azure/virtual-desktop/users/connect-windows",
+  "summary": {
+    "en": "Microsoft's Windows client for Azure Virtual Desktop and Remote Desktop; 1.2.7430 ships an ARM64 MSI.",
+    "zh-TW": "Microsoft 的 Windows 版遠端桌面用戶端（Azure Virtual Desktop）；1.2.7430 版提供 ARM64 MSI。"
+  },
+  "caveats": [
+    {
+      "en": "Source is the winget manifest, which lists an Arm64 installer; not tested on RTX Spark.",
+      "zh-TW": "來源為 winget 資訊清單，其中列有 Arm64 安裝程式；未在 RTX Spark 上測試。"
+    }
+  ],
+  "evidence": [
+    {
+      "url": "https://github.com/microsoft/winget-pkgs/tree/master/manifests/m/Microsoft/RemoteDesktopClient/1.2.7430.0",
+      "title": "winget Microsoft.RemoteDesktopClient 1.2.7430.0: RemoteDesktop_1.2.7430.0_ARM64.msi",
+      "type": "aggregator",
+      "checked": "2026-12-07"
+    }
+  ],
+  "addedAt": "2026-12-07",
+  "verifiedAt": "2026-12-07"
+}

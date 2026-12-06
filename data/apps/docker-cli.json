@@ -24,9 +24,9 @@
       "url": "https://raw.githubusercontent.com/microsoft/winget-pkgs/master/manifests/d/Docker/DockerCLI/29.10.0/Docker.DockerCLI.installer.yaml",
       "title": "winget manifest 29.10.0: arm64 docker-29.10.0.zip (aarch64)",
       "type": "release",
-      "checked": "2026-11-18"
+      "checked": "2026-12-07"
     }
   ],
   "addedAt": "2026-11-18",
-  "verifiedAt": "2026-11-18"
+  "verifiedAt": "2026-12-07"
 }

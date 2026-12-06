@@ -1,0 +1,32 @@
+{
+  "id": "ichitaro",
+  "name": "Ichitaro",
+  "vendor": "JustSystems",
+  "category": "productivity",
+  "status": "prism",
+  "scope": "windows-on-arm",
+  "maturity": "stable",
+  "confidence": "medium",
+  "version": "x64 0.3.3511",
+  "homepage": "https://www.justsystems.com/jp/download/trial/ichitaro/",
+  "summary": {
+    "en": "Japanese word processor from JustSystems. Linaro records it as running through emulation.",
+    "zh-TW": "JustSystems 的日文文書處理軟體。Linaro 記錄為透過模擬執行。"
+  },
+  "caveats": [
+    {
+      "en": "Source covers Windows on Arm in general; RTX Spark was not tested.",
+      "zh-TW": "來源涵蓋一般 Windows on Arm，未針對 RTX Spark 測試。"
+    }
+  ],
+  "evidence": [
+    {
+      "url": "https://raw.githubusercontent.com/Linaro/works-on-woa/staging/src/data/content/projects.json",
+      "title": "Linaro Works on WoA record: Ichitaro 0.3.3511, emulation",
+      "type": "aggregator",
+      "checked": "2026-12-07"
+    }
+  ],
+  "addedAt": "2026-12-07",
+  "verifiedAt": "2026-12-07"
+}

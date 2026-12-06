@@ -1,0 +1,31 @@
+{
+  "id": "meari",
+  "name": "Meari",
+  "vendor": "ajh1004ajh00",
+  "category": "ai",
+  "status": "native",
+  "scope": "rtx-spark",
+  "maturity": "community",
+  "confidence": "low",
+  "homepage": "https://github.com/ajh1004ajh00/meari",
+  "summary": {
+    "en": "Community lecture and meeting recorder with on-device transcription; the README says every binary is ARM64 with no WSL or x64 emulation, on an RTX Spark laptop.",
+    "zh-TW": "社群的課堂與會議錄音工具，在裝置上轉錄；README 表示所有執行檔皆為 ARM64，不使用 WSL 或 x64 模擬，於 RTX Spark 筆電執行。"
+  },
+  "caveats": [
+    {
+      "en": "Build from source, no release. The repository description mentions vLLM/WSL2, which conflicts with the README's no-WSL claim. Tested only on the author's machine.",
+      "zh-TW": "需從原始碼建置，沒有發行版。儲存庫說明提到 vLLM/WSL2，與 README 宣稱不使用 WSL 互相矛盾。僅在作者的機器上測試。"
+    }
+  ],
+  "evidence": [
+    {
+      "url": "https://github.com/ajh1004ajh00/meari",
+      "title": "README: Windows ARM64-native lecture and meeting recorder with on-device transcription, author's RTX Spark laptop",
+      "type": "community",
+      "checked": "2026-12-07"
+    }
+  ],
+  "addedAt": "2026-12-07",
+  "verifiedAt": "2026-12-07"
+}

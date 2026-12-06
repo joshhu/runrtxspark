@@ -1,0 +1,31 @@
+{
+  "id": "qwen-asr-med-courses",
+  "name": "Qwen-ASR for medical courses",
+  "vendor": "eavictor",
+  "category": "ai",
+  "status": "native",
+  "scope": "rtx-spark",
+  "maturity": "community",
+  "confidence": "low",
+  "homepage": "https://github.com/eavictor/Qwen-ASR-for-med-courses",
+  "summary": {
+    "en": "Community tool that turns course videos into Traditional Chinese .srt subtitles with Qwen3-ASR, run on native ARM64 Python with CUDA on an RTX Spark laptop.",
+    "zh-TW": "社群工具，以 Qwen3-ASR 將課程影片轉成繁體中文 .srt 字幕，在 RTX Spark 筆電上用原生 ARM64 Python 與 CUDA 執行。"
+  },
+  "caveats": [
+    {
+      "en": "Runs from source with native ARM64 Python and needs workarounds for packages without Windows ARM64 wheels; tested only on an ASUS ProArt P16; no release.",
+      "zh-TW": "需從原始碼執行，部分套件沒有 Windows ARM64 版本，要自行處理；僅在 ASUS ProArt P16 測試，沒有發行版。"
+    }
+  ],
+  "evidence": [
+    {
+      "url": "https://github.com/eavictor/Qwen-ASR-for-med-courses",
+      "title": "README: batch subtitle tool using native ARM64 Python on ASUS ProArt P16 RTX Spark",
+      "type": "community",
+      "checked": "2026-12-07"
+    }
+  ],
+  "addedAt": "2026-12-07",
+  "verifiedAt": "2026-12-07"
+}

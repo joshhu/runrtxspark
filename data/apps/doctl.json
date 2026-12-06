@@ -1,0 +1,32 @@
+{
+  "id": "doctl",
+  "name": "doctl",
+  "vendor": "DigitalOcean",
+  "category": "developer",
+  "status": "native",
+  "scope": "windows-on-arm",
+  "maturity": "stable",
+  "confidence": "medium",
+  "version": "2.14.0",
+  "homepage": "https://github.com/digitalocean/doctl",
+  "summary": {
+    "en": "Official DigitalOcean command line tool; version 2.14.0 publishes a Windows arm64 zip.",
+    "zh-TW": "DigitalOcean 官方命令列工具；2.14.0 版提供 Windows arm64 壓縮檔。"
+  },
+  "caveats": [
+    {
+      "en": "Source is the winget manifest, which lists an Arm64 installer; not tested on RTX Spark.",
+      "zh-TW": "來源為 winget 資訊清單，其中列有 Arm64 安裝程式；未在 RTX Spark 上測試。"
+    }
+  ],
+  "evidence": [
+    {
+      "url": "https://github.com/microsoft/winget-pkgs/tree/master/manifests/d/DigitalOcean/Doctl/2.14.0",
+      "title": "winget DigitalOcean.Doctl 2.14.0: doctl-2.14.0-windows-arm64.zip",
+      "type": "aggregator",
+      "checked": "2026-12-07"
+    }
+  ],
+  "addedAt": "2026-12-07",
+  "verifiedAt": "2026-12-07"
+}

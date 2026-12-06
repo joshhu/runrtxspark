@@ -1,0 +1,31 @@
+{
+  "id": "vllm-rtx-spark-custom",
+  "name": "vLLM for RTX Spark (custom build)",
+  "vendor": "edisonchan",
+  "category": "ai",
+  "status": "native",
+  "scope": "rtx-spark",
+  "maturity": "community",
+  "confidence": "low",
+  "homepage": "https://github.com/edisonchan/vllm-for-rtx-spark-custom",
+  "summary": {
+    "en": "Community build of vLLM for native Windows ARM64 on RTX Spark N1X (sm_121), with an installer and a desktop monitor.",
+    "zh-TW": "社群製作的 vLLM 版本，在 RTX Spark N1X（sm_121）上以原生 Windows ARM64 執行，附安裝程式與桌面監控工具。"
+  },
+  "caveats": [
+    {
+      "en": "Unofficial overlay on devjeonghwan's vLLM release. Benchmarks are the author's own, on an ASUS ProArt GR1X; no release tag.",
+      "zh-TW": "非官方，建立在 devjeonghwan 的 vLLM 發行版之上。效能數字為作者自測（ASUS ProArt GR1X），沒有發行標籤。"
+    }
+  ],
+  "evidence": [
+    {
+      "url": "https://github.com/edisonchan/vllm-for-rtx-spark-custom",
+      "title": "README: native Windows ARM64 vLLM for RTX Spark N1X, benchmarked on ASUS ProArt GR1X",
+      "type": "community",
+      "checked": "2026-12-07"
+    }
+  ],
+  "addedAt": "2026-12-07",
+  "verifiedAt": "2026-12-07"
+}

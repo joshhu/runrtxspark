@@ -24,9 +24,9 @@
       "url": "https://raw.githubusercontent.com/microsoft/winget-pkgs/master/manifests/y/yt-dlp/yt-dlp/2026.10.26/yt-dlp.yt-dlp.installer.yaml",
       "title": "winget manifest 2026.10.26: yt-dlp_arm64.exe",
       "type": "release",
-      "checked": "2026-11-17"
+      "checked": "2026-12-07"
     }
   ],
   "addedAt": "2026-11-17",
-  "verifiedAt": "2026-11-17"
+  "verifiedAt": "2026-12-07"
 }

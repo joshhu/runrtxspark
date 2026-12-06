@@ -1,0 +1,32 @@
+{
+  "id": "tensorfold-win-arm64",
+  "name": "TensorFold for Windows ARM64",
+  "vendor": "TheJeff",
+  "category": "ai",
+  "status": "native",
+  "scope": "rtx-spark",
+  "maturity": "community",
+  "confidence": "low",
+  "version": "engine 1.2.7",
+  "homepage": "https://github.com/TheJeff/tensorfold-win-arm64",
+  "summary": {
+    "en": "Community port of the TensorFold inference engine to native Windows ARM64 (no WSL or Docker), with a Win32 control GUI, measured on an RTX Spark N1X laptop.",
+    "zh-TW": "社群將 TensorFold 推論引擎移植為原生 Windows ARM64（不需 WSL 或 Docker），附 Win32 控制介面，並在 RTX Spark N1X 筆電上實測。"
+  },
+  "caveats": [
+    {
+      "en": "Source-build project, not an installer. Only sm_121 is validated, on one machine; FFmpeg video is not built yet.",
+      "zh-TW": "需自行從原始碼建置，沒有安裝程式。只在一台機器上驗證 sm_121；尚未支援 FFmpeg 影片。"
+    }
+  ],
+  "evidence": [
+    {
+      "url": "https://github.com/TheJeff/tensorfold-win-arm64",
+      "title": "README: native Windows ARM64 TensorFold engine 1.2.7 and Win32 GUI, validated on one RTX Spark N1X laptop (sm_121)",
+      "type": "community",
+      "checked": "2026-12-07"
+    }
+  ],
+  "addedAt": "2026-12-07",
+  "verifiedAt": "2026-12-07"
+}

@@ -1,0 +1,31 @@
+{
+  "id": "bilibili-live-studio",
+  "name": "Bilibili Live Studio",
+  "vendor": "Bilibili",
+  "category": "utility",
+  "status": "native",
+  "scope": "windows-on-arm",
+  "maturity": "stable",
+  "confidence": "medium",
+  "homepage": "https://live.bilibili.com/",
+  "summary": {
+    "en": "Bilibili's live-streaming tool. Linaro records a native Arm64 build.",
+    "zh-TW": "Bilibili 的直播工具。Linaro 記錄為原生 Arm64 版本。"
+  },
+  "caveats": [
+    {
+      "en": "Source covers Windows on Arm in general; RTX Spark was not tested.",
+      "zh-TW": "來源涵蓋一般 Windows on Arm，未針對 RTX Spark 測試。"
+    }
+  ],
+  "evidence": [
+    {
+      "url": "https://raw.githubusercontent.com/Linaro/works-on-woa/staging/src/data/content/projects.json",
+      "title": "Linaro Works on WoA record: Bilibili Live Studio, native",
+      "type": "aggregator",
+      "checked": "2026-12-07"
+    }
+  ],
+  "addedAt": "2026-12-07",
+  "verifiedAt": "2026-12-07"
+}

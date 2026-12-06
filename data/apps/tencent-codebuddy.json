@@ -1,0 +1,32 @@
+{
+  "id": "tencent-codebuddy",
+  "name": "Tencent CodeBuddy",
+  "vendor": "Tencent",
+  "category": "developer",
+  "status": "prism",
+  "scope": "windows-on-arm",
+  "maturity": "stable",
+  "confidence": "medium",
+  "version": "x64 4.6.1",
+  "homepage": "https://www.codebuddy.cn/ide/",
+  "summary": {
+    "en": "Tencent's AI coding IDE. Linaro records it as running through emulation.",
+    "zh-TW": "騰訊的 AI 程式開發 IDE。Linaro 記錄為透過模擬執行。"
+  },
+  "caveats": [
+    {
+      "en": "Source covers Windows on Arm in general; RTX Spark was not tested.",
+      "zh-TW": "來源涵蓋一般 Windows on Arm，未針對 RTX Spark 測試。"
+    }
+  ],
+  "evidence": [
+    {
+      "url": "https://raw.githubusercontent.com/Linaro/works-on-woa/staging/src/data/content/projects.json",
+      "title": "Linaro Works on WoA record: Tencent CodeBuddy 4.6.1, emulation",
+      "type": "aggregator",
+      "checked": "2026-12-07"
+    }
+  ],
+  "addedAt": "2026-12-07",
+  "verifiedAt": "2026-12-07"
+}

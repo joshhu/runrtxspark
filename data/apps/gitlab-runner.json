@@ -1,0 +1,32 @@
+{
+  "id": "gitlab-runner",
+  "name": "GitLab Runner",
+  "vendor": "GitLab Inc.",
+  "category": "developer",
+  "status": "native",
+  "scope": "windows-on-arm",
+  "maturity": "stable",
+  "confidence": "medium",
+  "version": "19.6.0",
+  "homepage": "https://gitlab.com/gitlab-org/gitlab-runner",
+  "summary": {
+    "en": "Agent that runs GitLab CI/CD jobs; version 19.6.0 publishes a Windows arm64 binary.",
+    "zh-TW": "執行 GitLab CI/CD 工作的代理程式；19.6.0 版提供 Windows arm64 執行檔。"
+  },
+  "caveats": [
+    {
+      "en": "Source is the winget manifest, which lists an Arm64 installer; not tested on RTX Spark.",
+      "zh-TW": "來源為 winget 資訊清單，其中列有 Arm64 安裝程式；未在 RTX Spark 上測試。"
+    }
+  ],
+  "evidence": [
+    {
+      "url": "https://github.com/microsoft/winget-pkgs/tree/master/manifests/g/Gitlab/Runner/19.6.0",
+      "title": "winget Gitlab.Runner 19.6.0: gitlab-runner-windows-arm64.exe",
+      "type": "aggregator",
+      "checked": "2026-12-07"
+    }
+  ],
+  "addedAt": "2026-12-07",
+  "verifiedAt": "2026-12-07"
+}
