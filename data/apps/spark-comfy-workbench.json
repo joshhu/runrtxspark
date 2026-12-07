@@ -1,0 +1,32 @@
+{
+  "id": "spark-comfy-workbench",
+  "name": "Spark Comfy Workbench",
+  "vendor": "LexZeon",
+  "category": "ai",
+  "status": "native",
+  "scope": "rtx-spark",
+  "maturity": "community",
+  "confidence": "low",
+  "version": "ComfyUI 0.42",
+  "homepage": "https://github.com/LexZeon/spark-comfy-workbench",
+  "summary": {
+    "en": "Community source archive of scripts, custom nodes and Chinese workflows for running ComfyUI on a Windows ARM64 RTX Spark, using native ARM64 Python 3.13 and PyTorch 2.14.",
+    "zh-TW": "社群原始碼封存，內含在 Windows ARM64 的 RTX Spark 上執行 ComfyUI 的腳本、自訂節點與中文工作流程，使用原生 ARM64 Python 3.13 與 PyTorch 2.14。"
+  },
+  "caveats": [
+    {
+      "en": "Source archive, not an installer; model weights are not included and one deployment is described.",
+      "zh-TW": "僅為原始碼封存而非安裝程式，不含模型權重，且只描述一套部署。"
+    }
+  ],
+  "evidence": [
+    {
+      "url": "https://github.com/LexZeon/spark-comfy-workbench",
+      "title": "README: Windows ARM64 / RTX Spark ComfyUI workbench on native ARM64 Python 3.13 and PyTorch 2.14",
+      "type": "community",
+      "checked": "2026-12-08"
+    }
+  ],
+  "addedAt": "2026-12-08",
+  "verifiedAt": "2026-12-08"
+}

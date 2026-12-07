@@ -24,9 +24,9 @@
       "url": "https://raw.githubusercontent.com/microsoft/winget-pkgs/master/manifests/i/ImageMagick/ImageMagick/7.1.2.36/ImageMagick.ImageMagick.installer.yaml",
       "title": "winget manifest 7.1.2.36: ImageMagick-7.1.2-36-Q16-HDRI-arm64-dll.exe",
       "type": "release",
-      "checked": "2026-11-30"
+      "checked": "2026-12-08"
     }
   ],
   "addedAt": "2026-11-30",
-  "verifiedAt": "2026-11-30"
+  "verifiedAt": "2026-12-08"
 }

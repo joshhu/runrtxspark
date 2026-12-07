@@ -1,0 +1,32 @@
+{
+  "id": "rust-analyzer",
+  "name": "rust-analyzer",
+  "vendor": "Rust Project",
+  "category": "developer",
+  "status": "native",
+  "scope": "windows-on-arm",
+  "maturity": "stable",
+  "confidence": "medium",
+  "version": "2026-11-30",
+  "homepage": "https://rust-analyzer.github.io/",
+  "summary": {
+    "en": "Rust language server used by editors. The winget manifest lists rust-analyzer-aarch64-pc-windows-msvc.zip.",
+    "zh-TW": "編輯器使用的 Rust 語言伺服器。winget 資訊清單列有 rust-analyzer-aarch64-pc-windows-msvc.zip。"
+  },
+  "caveats": [
+    {
+      "en": "Source covers Windows on Arm in general; RTX Spark was not tested.",
+      "zh-TW": "來源涵蓋一般 Windows on Arm，未針對 RTX Spark 測試。"
+    }
+  ],
+  "evidence": [
+    {
+      "url": "https://raw.githubusercontent.com/microsoft/winget-pkgs/master/manifests/r/Rustlang/rust-analyzer/2026-11-30/Rustlang.rust-analyzer.installer.yaml",
+      "title": "winget manifest 2026-11-30: arm64 installer",
+      "type": "release",
+      "checked": "2026-12-08"
+    }
+  ],
+  "addedAt": "2026-12-08",
+  "verifiedAt": "2026-12-08"
+}

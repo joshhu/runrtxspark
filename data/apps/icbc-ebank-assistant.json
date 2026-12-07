@@ -1,0 +1,36 @@
+{
+  "id": "icbc-ebank-assistant",
+  "name": "ICBC Online Banking Assistant (工商银行网银助手)",
+  "vendor": "ICBC",
+  "category": "utility",
+  "status": "prism",
+  "scope": "windows-on-arm",
+  "maturity": "stable",
+  "confidence": "low",
+  "version": "x64 2.5.3.0",
+  "homepage": "https://www.icbc.com.cn/page/721854527606390826.html",
+  "summary": {
+    "en": "Security component for ICBC online banking, widely used in China. Linaro's Works on WoA data lists it as working under emulation.",
+    "zh-TW": "中國工商銀行網路銀行使用的安全元件，在中國廣泛使用。Linaro 的 Works on WoA 資料列為以轉譯執行可運作。"
+  },
+  "caveats": [
+    {
+      "en": "Source covers Windows on Arm in general; RTX Spark was not tested.",
+      "zh-TW": "來源涵蓋一般 Windows on Arm，未針對 RTX Spark 測試。"
+    },
+    {
+      "en": "Banking components often include browser plug-ins or drivers; check with the bank before relying on it.",
+      "zh-TW": "銀行元件常含瀏覽器外掛或驅動程式，使用前請向銀行確認。"
+    }
+  ],
+  "evidence": [
+    {
+      "url": "https://raw.githubusercontent.com/Linaro/works-on-woa/staging/src/data/content/projects.json",
+      "title": "Linaro Works on WoA catalog: icbconlinebankingassistant (emulation, 2.5.3.0)",
+      "type": "aggregator",
+      "checked": "2026-12-08"
+    }
+  ],
+  "addedAt": "2026-12-08",
+  "verifiedAt": "2026-12-08"
+}

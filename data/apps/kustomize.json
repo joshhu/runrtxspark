@@ -24,9 +24,9 @@
       "url": "https://raw.githubusercontent.com/microsoft/winget-pkgs/master/manifests/k/Kubernetes/kustomize/5.8.3/Kubernetes.kustomize.installer.yaml",
       "title": "winget manifest 5.8.3: kustomize_v5.8.3_windows_arm64.zip",
       "type": "release",
-      "checked": "2026-11-18"
+      "checked": "2026-12-08"
     }
   ],
   "addedAt": "2026-11-18",
-  "verifiedAt": "2026-11-18"
+  "verifiedAt": "2026-12-08"
 }

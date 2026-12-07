@@ -24,9 +24,9 @@
       "url": "https://raw.githubusercontent.com/microsoft/winget-pkgs/master/manifests/m/Microsoft/WindowsApp/2.0.1485.0/Microsoft.WindowsApp.installer.yaml",
       "title": "winget manifest 2.0.1485.0: WindowsApp_arm64_Release msix",
       "type": "release",
-      "checked": "2026-11-18"
+      "checked": "2026-12-08"
     }
   ],
   "addedAt": "2026-11-18",
-  "verifiedAt": "2026-11-18"
+  "verifiedAt": "2026-12-08"
 }

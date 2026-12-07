@@ -1,0 +1,32 @@
+{
+  "id": "intellij-idea",
+  "name": "IntelliJ IDEA",
+  "vendor": "JetBrains",
+  "category": "developer",
+  "status": "native",
+  "scope": "windows-on-arm",
+  "maturity": "stable",
+  "confidence": "medium",
+  "version": "2026.3.1",
+  "homepage": "https://www.jetbrains.com/idea/",
+  "summary": {
+    "en": "Java and Kotlin IDE. The winget manifest lists idea-2026.3.1-aarch64.exe.",
+    "zh-TW": "Java 與 Kotlin 整合開發環境。winget 資訊清單列有 idea-2026.3.1-aarch64.exe。"
+  },
+  "caveats": [
+    {
+      "en": "Source covers Windows on Arm in general; RTX Spark was not tested.",
+      "zh-TW": "來源涵蓋一般 Windows on Arm，未針對 RTX Spark 測試。"
+    }
+  ],
+  "evidence": [
+    {
+      "url": "https://raw.githubusercontent.com/microsoft/winget-pkgs/master/manifests/j/JetBrains/IntelliJIDEA/2026.3.1/JetBrains.IntelliJIDEA.installer.yaml",
+      "title": "winget manifest 2026.3.1: arm64 installer",
+      "type": "release",
+      "checked": "2026-12-08"
+    }
+  ],
+  "addedAt": "2026-12-08",
+  "verifiedAt": "2026-12-08"
+}

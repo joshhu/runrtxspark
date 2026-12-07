@@ -1,0 +1,32 @@
+{
+  "id": "k9s",
+  "name": "k9s",
+  "vendor": "Derailed",
+  "category": "developer",
+  "status": "native",
+  "scope": "windows-on-arm",
+  "maturity": "stable",
+  "confidence": "medium",
+  "version": "0.60.0",
+  "homepage": "https://k9scli.io/",
+  "summary": {
+    "en": "Terminal UI for Kubernetes clusters. The winget manifest lists k9s_Windows_arm64.zip.",
+    "zh-TW": "Kubernetes 叢集的終端機介面。winget 資訊清單列有 k9s_Windows_arm64.zip。"
+  },
+  "caveats": [
+    {
+      "en": "Source covers Windows on Arm in general; RTX Spark was not tested.",
+      "zh-TW": "來源涵蓋一般 Windows on Arm，未針對 RTX Spark 測試。"
+    }
+  ],
+  "evidence": [
+    {
+      "url": "https://raw.githubusercontent.com/microsoft/winget-pkgs/master/manifests/d/Derailed/k9s/0.60.0/Derailed.k9s.installer.yaml",
+      "title": "winget manifest 0.60.0: arm64 installer",
+      "type": "release",
+      "checked": "2026-12-08"
+    }
+  ],
+  "addedAt": "2026-12-08",
+  "verifiedAt": "2026-12-08"
+}

@@ -24,9 +24,9 @@
       "url": "https://raw.githubusercontent.com/microsoft/winget-pkgs/master/manifests/k/Kubernetes/kubectl/1.37.3/Kubernetes.kubectl.installer.yaml",
       "title": "winget manifest 1.37.3: windows/arm64/kubectl.exe",
       "type": "release",
-      "checked": "2026-12-06"
+      "checked": "2026-12-08"
     }
   ],
   "addedAt": "2026-11-17",
-  "verifiedAt": "2026-12-06"
+  "verifiedAt": "2026-12-08"
 }

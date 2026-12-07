@@ -24,9 +24,9 @@
       "url": "https://raw.githubusercontent.com/microsoft/winget-pkgs/master/manifests/a/Amazon/Kiro/1.4.154/Amazon.Kiro.installer.yaml",
       "title": "winget manifest 1.4.154: kiro-ide win32-arm64 installers",
       "type": "release",
-      "checked": "2026-11-18"
+      "checked": "2026-12-08"
     }
   ],
   "addedAt": "2026-11-18",
-  "verifiedAt": "2026-11-18"
+  "verifiedAt": "2026-12-08"
 }

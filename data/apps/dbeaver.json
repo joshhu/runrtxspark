@@ -7,11 +7,11 @@
   "scope": "windows-on-arm",
   "maturity": "stable",
   "confidence": "medium",
-  "version": "26.2.3",
+  "version": "26.2.5.2",
   "homepage": "https://dbeaver.io",
   "summary": {
-    "en": "Database client with a Windows Arm64 (aarch64) installer in the 26.2.3 release.",
-    "zh-TW": "資料庫用戶端，26.2.3 版提供 Windows Arm64（aarch64）安裝程式。"
+    "en": "Database client with a Windows Arm64 (aarch64) installer in the 26.2.5.2 release.",
+    "zh-TW": "資料庫用戶端，26.2.5.2 版提供 Windows Arm64（aarch64）安裝程式。"
   },
   "caveats": [
     {
@@ -25,12 +25,12 @@
   ],
   "evidence": [
     {
-      "url": "https://raw.githubusercontent.com/microsoft/winget-pkgs/master/manifests/d/DBeaver/DBeaver/Community/26.2.3/DBeaver.DBeaver.Community.installer.yaml",
-      "title": "winget manifest: DBeaver Community 26.2.3 (arm64 aarch64 installer)",
+      "url": "https://raw.githubusercontent.com/microsoft/winget-pkgs/master/manifests/d/DBeaver/DBeaver/Community/26.2.5.2/DBeaver.DBeaver.Community.installer.yaml",
+      "title": "winget manifest: DBeaver Community 26.2.5.2 (arm64 aarch64 installer)",
       "type": "aggregator",
-      "checked": "2026-11-30"
+      "checked": "2026-12-08"
     }
   ],
   "addedAt": "2026-11-15",
-  "verifiedAt": "2026-11-30"
+  "verifiedAt": "2026-12-08"
 }

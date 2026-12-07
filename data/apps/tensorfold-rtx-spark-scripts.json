@@ -1,0 +1,32 @@
+{
+  "id": "tensorfold-rtx-spark-scripts",
+  "name": "TensorFold RTX Spark Scripts",
+  "vendor": "eavictor",
+  "category": "ai",
+  "status": "native",
+  "scope": "rtx-spark",
+  "maturity": "community",
+  "confidence": "low",
+  "version": "v1.3.10",
+  "homepage": "https://github.com/eavictor/TensorFold-RTX-Spark-Scripts",
+  "summary": {
+    "en": "Community setup scripts that build and run the TensorFold inference engine natively on an RTX Spark under Windows on Arm (Traditional Chinese guide).",
+    "zh-TW": "社群提供的設定腳本，可在 Windows on Arm 的 RTX Spark 上原生編譯並執行 TensorFold 推論引擎（繁體中文說明）。"
+  },
+  "caveats": [
+    {
+      "en": "Builds from source with Visual Studio, CUDA 13 and Zig and downloads a model of about 113 GB; multi-machine runs are Linux-only.",
+      "zh-TW": "需用 Visual Studio、CUDA 13 與 Zig 從原始碼編譯，並下載約 113 GB 的模型；多機分散執行僅支援 Linux。"
+    }
+  ],
+  "evidence": [
+    {
+      "url": "https://github.com/eavictor/TensorFold-RTX-Spark-Scripts",
+      "title": "README: setup, build, pull and run scripts for TensorFold v1.3.10 on RTX Spark (Windows on Arm)",
+      "type": "community",
+      "checked": "2026-12-08"
+    }
+  ],
+  "addedAt": "2026-12-08",
+  "verifiedAt": "2026-12-08"
+}

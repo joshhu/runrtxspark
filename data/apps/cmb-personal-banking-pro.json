@@ -1,0 +1,36 @@
+{
+  "id": "cmb-personal-banking-pro",
+  "name": "China Merchants Bank Personal Online Banking Pro (招商银行个人网银专业版)",
+  "vendor": "China Merchants Bank",
+  "category": "utility",
+  "status": "prism",
+  "scope": "windows-on-arm",
+  "maturity": "stable",
+  "confidence": "low",
+  "version": "x64 7.8.0.1",
+  "homepage": "https://www.cmbchina.com/pbankwebNew/downloadPage.aspx",
+  "summary": {
+    "en": "Desktop client for China Merchants Bank online banking. Linaro's Works on WoA data lists it as working under emulation.",
+    "zh-TW": "招商銀行個人網路銀行桌面版用戶端。Linaro 的 Works on WoA 資料列為以轉譯執行可運作。"
+  },
+  "caveats": [
+    {
+      "en": "Source covers Windows on Arm in general; RTX Spark was not tested.",
+      "zh-TW": "來源涵蓋一般 Windows on Arm，未針對 RTX Spark 測試。"
+    },
+    {
+      "en": "Banking components often include browser plug-ins or drivers; check with the bank before relying on it.",
+      "zh-TW": "銀行元件常含瀏覽器外掛或驅動程式，使用前請向銀行確認。"
+    }
+  ],
+  "evidence": [
+    {
+      "url": "https://raw.githubusercontent.com/Linaro/works-on-woa/staging/src/data/content/projects.json",
+      "title": "Linaro Works on WoA catalog: chinamerchantsbankpersonalonlinebankingpro (emulation, 7.8.0.1)",
+      "type": "aggregator",
+      "checked": "2026-12-08"
+    }
+  ],
+  "addedAt": "2026-12-08",
+  "verifiedAt": "2026-12-08"
+}
