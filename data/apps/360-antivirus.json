@@ -1,0 +1,36 @@
+{
+  "id": "360-antivirus",
+  "name": "360 Antivirus",
+  "vendor": "360 Security Technology",
+  "category": "utility",
+  "status": "prism",
+  "scope": "windows-on-arm",
+  "maturity": "stable",
+  "confidence": "low",
+  "version": "x64 7.0.0.106",
+  "homepage": "https://sd.360.cn/",
+  "summary": {
+    "en": "Chinese-market antivirus; the Linaro catalog lists the x64 build as working under emulation.",
+    "zh-TW": "中國市場防毒軟體；Linaro 目錄列為 x64 版可在模擬下運作。"
+  },
+  "caveats": [
+    {
+      "en": "Source covers Windows on Arm in general; RTX Spark was not tested.",
+      "zh-TW": "來源涵蓋一般 Windows on Arm，未針對 RTX Spark 測試。"
+    },
+    {
+      "en": "Vendor page could not be read from this environment; the result rests on the Linaro catalog alone.",
+      "zh-TW": "此環境無法讀取原廠頁面，結果僅依據 Linaro 目錄。"
+    }
+  ],
+  "evidence": [
+    {
+      "url": "https://raw.githubusercontent.com/Linaro/works-on-woa/staging/src/data/content/projects.json",
+      "title": "Linaro Works on WoA catalog: 360360antivirus (emulation, 7.0.0.106, last updated 2026-03-02)",
+      "type": "aggregator",
+      "checked": "2026-12-09"
+    }
+  ],
+  "addedAt": "2026-12-09",
+  "verifiedAt": "2026-12-09"
+}

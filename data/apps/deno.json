@@ -24,9 +24,15 @@
       "url": "https://github.com/denoland/deno/releases/tag/v2.9.8",
       "title": "Deno v2.9.8 release (deno-aarch64-pc-windows-msvc.zip)",
       "type": "release",
-      "checked": "2026-11-19"
+      "checked": "2026-12-09"
+    },
+    {
+      "url": "https://raw.githubusercontent.com/microsoft/winget-pkgs/master/manifests/d/DenoLand/Deno/2.9.8/DenoLand.Deno.installer.yaml",
+      "title": "winget manifest 2.9.8: arm64 installer",
+      "type": "release",
+      "checked": "2026-12-09"
     }
   ],
   "addedAt": "2026-11-07",
-  "verifiedAt": "2026-11-19"
+  "verifiedAt": "2026-12-09"
 }

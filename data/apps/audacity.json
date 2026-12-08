@@ -28,15 +28,15 @@
       "url": "https://www.audacityteam.org/download/windows/",
       "title": "Audacity download page: ARM64 MSI and portable, version 4.0.2",
       "type": "vendor",
-      "checked": "2026-11-20"
+      "checked": "2026-12-09"
     },
     {
       "url": "https://raw.githubusercontent.com/microsoft/winget-pkgs/master/manifests/a/Audacity/Audacity/4.0.2.263060742/Audacity.Audacity.installer.yaml",
       "title": "winget manifest: audacity-win-4.0.2-arm64.msi",
       "type": "release",
-      "checked": "2026-11-11"
+      "checked": "2026-12-09"
     }
   ],
   "addedAt": "2026-11-04",
-  "verifiedAt": "2026-11-20"
+  "verifiedAt": "2026-12-09"
 }

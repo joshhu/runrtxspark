@@ -31,15 +31,15 @@
       "url": "https://github.com/sumatrapdfreader/sumatrapdf/releases/tag/3.5rel",
       "title": "SumatraPDF 3.5 release notes: Arm 64-bit builds",
       "type": "release",
-      "checked": "2026-11-19"
+      "checked": "2026-12-09"
     },
     {
       "url": "https://raw.githubusercontent.com/Linaro/works-on-woa/staging/src/data/content/projects.json",
       "title": "Linaro Works on WoA catalog: sumatrapdf (native, 3.5.2)",
       "type": "aggregator",
-      "checked": "2026-11-19"
+      "checked": "2026-12-09"
     }
   ],
   "addedAt": "2026-11-19",
-  "verifiedAt": "2026-11-19"
+  "verifiedAt": "2026-12-09"
 }

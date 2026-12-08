@@ -1,0 +1,32 @@
+{
+  "id": "phpstorm",
+  "name": "PhpStorm",
+  "vendor": "JetBrains",
+  "category": "developer",
+  "status": "native",
+  "scope": "windows-on-arm",
+  "maturity": "stable",
+  "confidence": "medium",
+  "version": "2026.3.1",
+  "homepage": "https://www.jetbrains.com/phpstorm/",
+  "summary": {
+    "en": "PHP IDE. The winget manifest lists an aarch64 installer (aarch64 .exe).",
+    "zh-TW": "PHP 整合開發環境。winget 資訊清單列有 aarch64 安裝程式。"
+  },
+  "caveats": [
+    {
+      "en": "Source covers Windows on Arm in general; RTX Spark was not tested.",
+      "zh-TW": "來源涵蓋一般 Windows on Arm，未針對 RTX Spark 測試。"
+    }
+  ],
+  "evidence": [
+    {
+      "url": "https://raw.githubusercontent.com/microsoft/winget-pkgs/master/manifests/j/JetBrains/PhpStorm/2026.3.1/JetBrains.PhpStorm.installer.yaml",
+      "title": "winget manifest 2026.3.1: arm64 installer",
+      "type": "release",
+      "checked": "2026-12-09"
+    }
+  ],
+  "addedAt": "2026-12-09",
+  "verifiedAt": "2026-12-09"
+}
