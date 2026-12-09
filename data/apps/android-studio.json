@@ -24,7 +24,7 @@
       "url": "https://developer.android.com/studio",
       "title": "Android Studio downloads: Windows 64-bit installers only, no Arm64 (2026.2.2)",
       "type": "vendor",
-      "checked": "2026-11-20"
+      "checked": "2026-12-10"
     },
     {
       "url": "https://raw.githubusercontent.com/Linaro/works-on-woa/staging/src/data/content/projects.json",
@@ -34,5 +34,5 @@
     }
   ],
   "addedAt": "2026-11-20",
-  "verifiedAt": "2026-11-20"
+  "verifiedAt": "2026-12-10"
 }

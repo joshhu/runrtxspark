@@ -1,0 +1,32 @@
+{
+  "id": "dotnet-aspnet-core-runtime",
+  "name": "Microsoft ASP.NET Core Runtime",
+  "vendor": "Microsoft",
+  "category": "developer",
+  "status": "native",
+  "scope": "windows-on-arm",
+  "maturity": "stable",
+  "confidence": "medium",
+  "version": "10.0.15",
+  "homepage": "https://dotnet.microsoft.com",
+  "summary": {
+    "en": "The ASP.NET Core 10 runtime ships a win-arm64 installer.",
+    "zh-TW": "ASP.NET Core 10 Runtime 提供 win-arm64 安裝程式。"
+  },
+  "caveats": [
+    {
+      "en": "Source covers Windows on Arm in general; RTX Spark was not tested.",
+      "zh-TW": "來源涵蓋一般 Windows on Arm，未針對 RTX Spark 測試。"
+    }
+  ],
+  "evidence": [
+    {
+      "url": "https://raw.githubusercontent.com/microsoft/winget-pkgs/master/manifests/m/Microsoft/DotNet/AspNetCore/10/10.0.15/Microsoft.DotNet.AspNetCore.10.installer.yaml",
+      "title": "winget manifest 10.0.15: aspnetcore-runtime-10.0.15-win-arm64.exe",
+      "type": "release",
+      "checked": "2026-12-10"
+    }
+  ],
+  "addedAt": "2026-12-10",
+  "verifiedAt": "2026-12-10"
+}

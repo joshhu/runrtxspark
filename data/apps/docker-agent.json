@@ -1,0 +1,32 @@
+{
+  "id": "docker-agent",
+  "name": "Docker Agent",
+  "vendor": "Docker",
+  "category": "developer",
+  "status": "native",
+  "scope": "windows-on-arm",
+  "maturity": "stable",
+  "confidence": "medium",
+  "version": "1.168.0",
+  "homepage": "https://github.com/docker/docker-agent",
+  "summary": {
+    "en": "Docker Agent publishes a windows-arm64 binary.",
+    "zh-TW": "Docker Agent 發佈 windows-arm64 執行檔。"
+  },
+  "caveats": [
+    {
+      "en": "Source covers Windows on Arm in general; RTX Spark was not tested.",
+      "zh-TW": "來源涵蓋一般 Windows on Arm，未針對 RTX Spark 測試。"
+    }
+  ],
+  "evidence": [
+    {
+      "url": "https://raw.githubusercontent.com/microsoft/winget-pkgs/master/manifests/d/Docker/Agent/v1.168.0/Docker.Agent.installer.yaml",
+      "title": "winget manifest v1.168.0: docker-agent-windows-arm64.exe",
+      "type": "release",
+      "checked": "2026-12-10"
+    }
+  ],
+  "addedAt": "2026-12-10",
+  "verifiedAt": "2026-12-10"
+}

@@ -1,0 +1,36 @@
+{
+  "id": "acer-sense",
+  "name": "AcerSense",
+  "vendor": "Acer",
+  "category": "utility",
+  "status": "native",
+  "scope": "windows-on-arm",
+  "maturity": "stable",
+  "confidence": "medium",
+  "version": "5.0.2068",
+  "homepage": "https://www.acer.com",
+  "aliases": [
+    "Acer Sense",
+    "宏碁"
+  ],
+  "summary": {
+    "en": "Acer's system-care app ships a separate Windows 11 ARM64 package.",
+    "zh-TW": "宏碁的系統維護軟體提供獨立的 Windows 11 ARM64 安裝包。"
+  },
+  "caveats": [
+    {
+      "en": "Source covers Windows on Arm in general; RTX Spark was not tested.",
+      "zh-TW": "來源涵蓋一般 Windows on Arm，未針對 RTX Spark 測試。"
+    }
+  ],
+  "evidence": [
+    {
+      "url": "https://raw.githubusercontent.com/microsoft/winget-pkgs/master/manifests/a/Acer/AcerSense/ARM64/5.0.2068/Acer.AcerSense.ARM64.installer.yaml",
+      "title": "winget manifest 5.0.2068: AcerSense_Acer_5.0.2068_W11ARM64 package (MSIX)",
+      "type": "release",
+      "checked": "2026-12-10"
+    }
+  ],
+  "addedAt": "2026-12-10",
+  "verifiedAt": "2026-12-10"
+}

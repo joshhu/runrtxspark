@@ -1,0 +1,40 @@
+{
+  "id": "tuba-tools",
+  "name": "Tuba Tools (图吧工具箱 WinUI 3)",
+  "vendor": "luolangaga (community)",
+  "category": "utility",
+  "status": "native",
+  "scope": "windows-on-arm",
+  "maturity": "community",
+  "confidence": "medium",
+  "version": "1.9.1",
+  "homepage": "https://github.com/luolangaga/tubatools",
+  "aliases": [
+    "图吧工具箱",
+    "圖吧工具箱"
+  ],
+  "summary": {
+    "en": "A community WinUI 3 rebuild of the popular Chinese 图吧工具箱 hardware toolkit, with an arm64 installer.",
+    "zh-TW": "廣受中國使用者喜愛的「图吧工具箱」硬體工具箱之社群 WinUI 3 重製版，提供 arm64 安裝程式。"
+  },
+  "caveats": [
+    {
+      "en": "Source covers Windows on Arm in general; RTX Spark was not tested.",
+      "zh-TW": "來源涵蓋一般 Windows on Arm，未針對 RTX Spark 測試。"
+    },
+    {
+      "en": "Unofficial rebuild by a community author, not the original toolbox.",
+      "zh-TW": "為社群作者的非官方重製版，並非原版工具箱。"
+    }
+  ],
+  "evidence": [
+    {
+      "url": "https://raw.githubusercontent.com/microsoft/winget-pkgs/master/manifests/l/luolangaga/tubatools/1.9.1/luolangaga.tubatools.installer.yaml",
+      "title": "winget manifest 1.9.1: TubaWinUi3_Setup_1.9.1_arm64.exe",
+      "type": "release",
+      "checked": "2026-12-10"
+    }
+  ],
+  "addedAt": "2026-12-10",
+  "verifiedAt": "2026-12-10"
+}

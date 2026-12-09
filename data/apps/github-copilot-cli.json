@@ -7,7 +7,7 @@
   "scope": "windows-on-arm",
   "maturity": "stable",
   "confidence": "high",
-  "version": "1.0.107",
+  "version": "1.0.124",
   "homepage": "https://github.com/features/copilot/cli",
   "summary": {
     "en": "Terminal AI coding agent with Windows Arm64 zip and MSI packages.",
@@ -21,12 +21,12 @@
   ],
   "evidence": [
     {
-      "url": "https://github.com/github/copilot-cli/releases/tag/v1.0.107",
-      "title": "GitHub Copilot CLI v1.0.107 release (copilot-win32-arm64.zip, copilot-arm64.msi)",
+      "url": "https://github.com/github/copilot-cli/releases/expanded_assets/v1.0.124",
+      "title": "Copilot CLI 1.0.124 release assets: copilot-win32-arm64.zip, copilot-arm64.msi",
       "type": "release",
-      "checked": "2026-11-19"
+      "checked": "2026-12-10"
     }
   ],
   "addedAt": "2026-11-07",
-  "verifiedAt": "2026-11-19"
+  "verifiedAt": "2026-12-10"
 }

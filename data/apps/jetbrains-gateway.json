@@ -1,0 +1,32 @@
+{
+  "id": "jetbrains-gateway",
+  "name": "JetBrains Gateway",
+  "vendor": "JetBrains",
+  "category": "developer",
+  "status": "native",
+  "scope": "windows-on-arm",
+  "maturity": "stable",
+  "confidence": "medium",
+  "version": "2026.3.1",
+  "homepage": "https://www.jetbrains.com/remote-development/gateway/",
+  "summary": {
+    "en": "JetBrains Gateway ships an aarch64 Windows installer.",
+    "zh-TW": "JetBrains Gateway 提供 aarch64 的 Windows 安裝程式。"
+  },
+  "caveats": [
+    {
+      "en": "Source covers Windows on Arm in general; RTX Spark was not tested.",
+      "zh-TW": "來源涵蓋一般 Windows on Arm，未針對 RTX Spark 測試。"
+    }
+  ],
+  "evidence": [
+    {
+      "url": "https://raw.githubusercontent.com/microsoft/winget-pkgs/master/manifests/j/JetBrains/Gateway/2026.3.1/JetBrains.Gateway.installer.yaml",
+      "title": "winget manifest 2026.3.1: JetBrainsGateway-2026.3.1-aarch64.exe",
+      "type": "release",
+      "checked": "2026-12-10"
+    }
+  ],
+  "addedAt": "2026-12-10",
+  "verifiedAt": "2026-12-10"
+}
