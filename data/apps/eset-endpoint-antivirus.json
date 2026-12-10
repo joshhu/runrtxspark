@@ -28,9 +28,9 @@
       "url": "https://raw.githubusercontent.com/microsoft/winget-pkgs/master/manifests/e/ESET/EndpointAntivirus/13.1.2036.0/ESET.EndpointAntivirus.installer.yaml",
       "title": "winget manifest: ESET.EndpointAntivirus (arm64 installer eea_arm64.msi)",
       "type": "release",
-      "checked": "2026-11-21"
+      "checked": "2026-12-11"
     }
   ],
   "addedAt": "2026-11-21",
-  "verifiedAt": "2026-11-21"
+  "verifiedAt": "2026-12-11"
 }

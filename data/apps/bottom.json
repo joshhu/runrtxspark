@@ -1,0 +1,39 @@
+{
+  "id": "bottom",
+  "name": "bottom",
+  "vendor": "Clement Tsang",
+  "category": "developer",
+  "status": "native",
+  "scope": "windows-on-arm",
+  "maturity": "stable",
+  "confidence": "medium",
+  "version": "0.15.0+",
+  "homepage": "https://github.com/ClementTsang/bottom",
+  "aliases": [
+    "btm"
+  ],
+  "summary": {
+    "en": "Terminal system monitor; the 0.15.0 winget manifest lists an aarch64 MSI installer.",
+    "zh-TW": "終端機系統監控工具；0.15.0 版 winget 資訊清單列有 aarch64 MSI 安裝檔。"
+  },
+  "caveats": [
+    {
+      "en": "Source covers Windows on Arm in general; RTX Spark was not tested.",
+      "zh-TW": "來源涵蓋一般 Windows on Arm，未針對 RTX Spark 測試。"
+    },
+    {
+      "en": "Only the installer architecture in the winget manifest was confirmed; runtime behavior is untested.",
+      "zh-TW": "只確認了 winget 資訊清單中的安裝檔架構，執行行為尚未驗證。"
+    }
+  ],
+  "evidence": [
+    {
+      "url": "https://raw.githubusercontent.com/microsoft/winget-pkgs/master/manifests/c/Clement/bottom/0.15.0/Clement.bottom.installer.yaml",
+      "title": "winget manifest 0.15.0: bottom_aarch64_installer.msi",
+      "type": "release",
+      "checked": "2026-12-11"
+    }
+  ],
+  "addedAt": "2026-12-11",
+  "verifiedAt": "2026-12-11"
+}

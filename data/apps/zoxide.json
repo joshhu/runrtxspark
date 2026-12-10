@@ -1,0 +1,36 @@
+{
+  "id": "zoxide",
+  "name": "zoxide",
+  "vendor": "Ajeet D'Souza",
+  "category": "developer",
+  "status": "native",
+  "scope": "windows-on-arm",
+  "maturity": "stable",
+  "confidence": "medium",
+  "version": "0.11.0+",
+  "homepage": "https://github.com/ajeetdsouza/zoxide",
+  "summary": {
+    "en": "Smarter cd command; the 0.11.0 winget manifest lists an aarch64-pc-windows-msvc zip.",
+    "zh-TW": "更聰明的 cd 指令；0.11.0 版 winget 資訊清單列有 aarch64-pc-windows-msvc 壓縮檔。"
+  },
+  "caveats": [
+    {
+      "en": "Source covers Windows on Arm in general; RTX Spark was not tested.",
+      "zh-TW": "來源涵蓋一般 Windows on Arm，未針對 RTX Spark 測試。"
+    },
+    {
+      "en": "Only the installer architecture in the winget manifest was confirmed; runtime behavior is untested.",
+      "zh-TW": "只確認了 winget 資訊清單中的安裝檔架構，執行行為尚未驗證。"
+    }
+  ],
+  "evidence": [
+    {
+      "url": "https://raw.githubusercontent.com/microsoft/winget-pkgs/master/manifests/a/ajeetdsouza/zoxide/0.11.0/ajeetdsouza.zoxide.installer.yaml",
+      "title": "winget manifest 0.11.0: zoxide-0.11.0-aarch64-pc-windows-msvc.zip",
+      "type": "release",
+      "checked": "2026-12-11"
+    }
+  ],
+  "addedAt": "2026-12-11",
+  "verifiedAt": "2026-12-11"
+}

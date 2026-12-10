@@ -1,0 +1,43 @@
+{
+  "id": "kugou-music",
+  "name": "Kugou Music (酷狗音樂)",
+  "vendor": "Kugou",
+  "category": "utility",
+  "status": "native",
+  "scope": "windows-on-arm",
+  "maturity": "stable",
+  "confidence": "low",
+  "version": "10.1.93.254+",
+  "homepage": "https://www.kugou.com",
+  "aliases": [
+    "酷狗音乐"
+  ],
+  "summary": {
+    "en": "Chinese music streaming client. Linaro lists a separate ARM64 build (10.1.93.254) as native, validated on Qualcomm hardware.",
+    "zh-TW": "中國的音樂串流用戶端。Linaro 列有獨立的 ARM64 版本（10.1.93.254）為原生，於 Qualcomm 裝置驗證。"
+  },
+  "caveats": [
+    {
+      "en": "Source covers Windows on Arm in general; RTX Spark was not tested.",
+      "zh-TW": "來源涵蓋一般 Windows on Arm，未針對 RTX Spark 測試。"
+    },
+    {
+      "en": "Vendor page could not be read from this environment; the result rests on the Linaro catalog alone.",
+      "zh-TW": "此環境無法讀取原廠頁面，結果僅依據 Linaro 目錄。"
+    },
+    {
+      "en": "The x64 build (20.0.31.270) is listed separately as emulated.",
+      "zh-TW": "x64 版本（20.0.31.270）另列為模擬執行。"
+    }
+  ],
+  "evidence": [
+    {
+      "url": "https://raw.githubusercontent.com/Linaro/works-on-woa/staging/src/data/content/projects.json",
+      "title": "Linaro Works on WoA catalog: Kugou Music (ARM64) (native)",
+      "type": "aggregator",
+      "checked": "2026-12-11"
+    }
+  ],
+  "addedAt": "2026-12-11",
+  "verifiedAt": "2026-12-11"
+}

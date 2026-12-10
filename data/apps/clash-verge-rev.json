@@ -28,9 +28,9 @@
       "url": "https://raw.githubusercontent.com/microsoft/winget-pkgs/master/manifests/c/ClashVergeRev/ClashVergeRev/2.5.10/ClashVergeRev.ClashVergeRev.installer.yaml",
       "title": "winget manifest: ClashVergeRev.ClashVergeRev (arm64 installer Clash.Verge_2.5.10_arm64-setup.exe)",
       "type": "release",
-      "checked": "2026-11-21"
+      "checked": "2026-12-11"
     }
   ],
   "addedAt": "2026-11-21",
-  "verifiedAt": "2026-11-21"
+  "verifiedAt": "2026-12-11"
 }
