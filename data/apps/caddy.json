@@ -1,0 +1,32 @@
+{
+  "id": "caddy",
+  "name": "Caddy",
+  "vendor": "Caddy",
+  "category": "developer",
+  "status": "native",
+  "scope": "windows-on-arm",
+  "maturity": "stable",
+  "confidence": "medium",
+  "version": "2.11.9",
+  "homepage": "https://caddyserver.com",
+  "summary": {
+    "en": "Web server with automatic HTTPS.",
+    "zh-TW": "具自動 HTTPS 的網頁伺服器。"
+  },
+  "caveats": [
+    {
+      "en": "Result comes from the winget manifest's Arm64 installer, not a test on RTX Spark.",
+      "zh-TW": "結果來自 winget 資訊清單中的 Arm64 安裝程式，並非在 RTX Spark 上實測。"
+    }
+  ],
+  "evidence": [
+    {
+      "url": "https://raw.githubusercontent.com/microsoft/winget-pkgs/master/manifests/c/CaddyServer/Caddy/2.11.9/CaddyServer.Caddy.installer.yaml",
+      "title": "winget manifest 2.11.9: arm64 installer caddy_2.11.9_windows_arm64.zip",
+      "type": "release",
+      "checked": "2026-12-12"
+    }
+  ],
+  "addedAt": "2026-12-12",
+  "verifiedAt": "2026-12-12"
+}

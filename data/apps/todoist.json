@@ -1,0 +1,32 @@
+{
+  "id": "todoist",
+  "name": "Todoist",
+  "vendor": "Doist",
+  "category": "productivity",
+  "status": "native",
+  "scope": "windows-on-arm",
+  "maturity": "stable",
+  "confidence": "medium",
+  "version": "9.37.0",
+  "homepage": "https://todoist.com",
+  "summary": {
+    "en": "Task manager desktop app.",
+    "zh-TW": "待辦事項管理桌面應用程式。"
+  },
+  "caveats": [
+    {
+      "en": "Result comes from the winget manifest's Arm64 installer, not a test on RTX Spark.",
+      "zh-TW": "結果來自 winget 資訊清單中的 Arm64 安裝程式，並非在 RTX Spark 上實測。"
+    }
+  ],
+  "evidence": [
+    {
+      "url": "https://raw.githubusercontent.com/microsoft/winget-pkgs/master/manifests/d/Doist/Todoist/9.37.0/Doist.Todoist.installer.yaml",
+      "title": "winget manifest 9.37.0: arm64 installer Todoist-win32-9.37.0-arm64-latest.exe",
+      "type": "release",
+      "checked": "2026-12-12"
+    }
+  ],
+  "addedAt": "2026-12-12",
+  "verifiedAt": "2026-12-12"
+}

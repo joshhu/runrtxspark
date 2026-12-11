@@ -23,15 +23,15 @@
       "url": "https://www.wowhead.com/news/windows-10-arm64-support-on-the-patch-9-1-ptr-322303",
       "title": "Wowhead: Arm64 support in the patch 9.1 PTR",
       "type": "community",
-      "checked": "2026-10-31"
+      "checked": "2026-11-17"
     },
     {
       "url": "https://nvidianews.nvidia.com/news/nvidia-rtx-spark-pcs-available-today-a-new-beginning-for-windows-pcs",
       "title": "NVIDIA: RTX Spark PCs available today",
       "type": "vendor",
-      "checked": "2026-11-17"
+      "checked": "2026-12-12"
     }
   ],
   "addedAt": "2026-10-31",
-  "verifiedAt": "2026-11-17"
+  "verifiedAt": "2026-12-12"
 }

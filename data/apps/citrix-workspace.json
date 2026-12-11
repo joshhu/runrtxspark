@@ -1,0 +1,32 @@
+{
+  "id": "citrix-workspace",
+  "name": "Citrix Workspace app",
+  "vendor": "Citrix",
+  "category": "productivity",
+  "status": "native",
+  "scope": "windows-on-arm",
+  "maturity": "stable",
+  "confidence": "medium",
+  "version": "26.7.1.4",
+  "homepage": "https://www.citrix.com/downloads/workspace-app/",
+  "summary": {
+    "en": "Client for Citrix virtual apps and desktops (LTSR release).",
+    "zh-TW": "Citrix 虛擬應用程式與桌面的用戶端（LTSR 版）。"
+  },
+  "caveats": [
+    {
+      "en": "Result comes from the winget manifest's Arm64 installer, not a test on RTX Spark.",
+      "zh-TW": "結果來自 winget 資訊清單中的 Arm64 安裝程式，並非在 RTX Spark 上實測。"
+    }
+  ],
+  "evidence": [
+    {
+      "url": "https://raw.githubusercontent.com/microsoft/winget-pkgs/master/manifests/c/Citrix/Workspace/LTSR/26.7.1.4/Citrix.Workspace.LTSR.installer.yaml",
+      "title": "winget manifest 26.7.1.4: arm64 installer CitrixWorkspaceApp_arm64_26.7.1.4.exe",
+      "type": "release",
+      "checked": "2026-12-12"
+    }
+  ],
+  "addedAt": "2026-12-12",
+  "verifiedAt": "2026-12-12"
+}

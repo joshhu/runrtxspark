@@ -1,0 +1,32 @@
+{
+  "id": "curl",
+  "name": "cURL",
+  "vendor": "cURL",
+  "category": "developer",
+  "status": "native",
+  "scope": "windows-on-arm",
+  "maturity": "stable",
+  "confidence": "medium",
+  "version": "8.24.0.1",
+  "homepage": "https://curl.se/windows/",
+  "summary": {
+    "en": "Command-line tool for transferring data over URLs.",
+    "zh-TW": "以網址傳輸資料的命令列工具。"
+  },
+  "caveats": [
+    {
+      "en": "Result comes from the winget manifest's Arm64 installer, not a test on RTX Spark.",
+      "zh-TW": "結果來自 winget 資訊清單中的 Arm64 安裝程式，並非在 RTX Spark 上實測。"
+    }
+  ],
+  "evidence": [
+    {
+      "url": "https://raw.githubusercontent.com/microsoft/winget-pkgs/master/manifests/c/cURL/cURL/8.24.0.1/cURL.cURL.installer.yaml",
+      "title": "winget manifest 8.24.0.1: arm64 installer curl-8.24.0_1-win64a-mingw.zip",
+      "type": "release",
+      "checked": "2026-12-12"
+    }
+  ],
+  "addedAt": "2026-12-12",
+  "verifiedAt": "2026-12-12"
+}

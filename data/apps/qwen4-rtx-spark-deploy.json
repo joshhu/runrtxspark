@@ -1,0 +1,32 @@
+{
+  "id": "qwen4-rtx-spark-deploy",
+  "name": "Qwen4-35B-A3B RTX Spark deploy kit",
+  "vendor": "feb212",
+  "category": "ai",
+  "status": "prism",
+  "scope": "rtx-spark",
+  "maturity": "community",
+  "confidence": "low",
+  "version": "x64 Strata",
+  "homepage": "https://github.com/feb212/qwen4-rtx-spark-deploy",
+  "summary": {
+    "en": "Community PowerShell kit for serving Qwen4-35B-A3B on a 64GB RTX Spark laptop; the default Strata base is an x64 build run under emulation, with a native CUDA Arm64 llama.cpp fallback.",
+    "zh-TW": "社群的 PowerShell 部署套件，在 64GB RTX Spark 筆電上提供 Qwen4-35B-A3B；預設的 Strata 底座是以模擬方式執行的 x64 版本，備用方案為原生 CUDA Arm64 的 llama.cpp。"
+  },
+  "caveats": [
+    {
+      "en": "The README promises no throughput figures and lists unverified items; the LoRA fine-tuning scripts are experimental.",
+      "zh-TW": "README 不保證任何吞吐量數字並列出未核實項目；LoRA 微調腳本屬實驗性質。"
+    }
+  ],
+  "evidence": [
+    {
+      "url": "https://github.com/feb212/qwen4-rtx-spark-deploy",
+      "title": "README: default Strata x64 base runs under emulation on Windows 11 on Arm64 RTX Spark; llama.cpp CUDA Arm64 fallback",
+      "type": "community",
+      "checked": "2026-12-12"
+    }
+  ],
+  "addedAt": "2026-12-12",
+  "verifiedAt": "2026-12-12"
+}

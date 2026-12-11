@@ -1,0 +1,32 @@
+{
+  "id": "surface-offline-coding",
+  "name": "Surface RTX Spark offline coding kit",
+  "vendor": "shanselman",
+  "category": "ai",
+  "status": "native",
+  "scope": "rtx-spark",
+  "maturity": "community",
+  "confidence": "low",
+  "version": "llama.cpp b13146",
+  "homepage": "https://github.com/shanselman/surface-offline-coding",
+  "summary": {
+    "en": "Community setup scripts that restore a Windows ARM64 CUDA llama.cpp stack, four local models, a browser chat and OpenCode on a Surface RTX Spark PC.",
+    "zh-TW": "社群安裝腳本，在 Surface RTX Spark 電腦上還原 Windows ARM64 CUDA 版 llama.cpp、四個本機模型、瀏覽器聊天介面與 OpenCode。"
+  },
+  "caveats": [
+    {
+      "en": "Tested on one machine (driver 621.24, 128 GiB memory). Needs about 215 GiB of free disk for all four models.",
+      "zh-TW": "只在一台機器（驅動程式 621.24、128 GiB 記憶體）上測試；完整還原四個模型需約 215 GiB 可用空間。"
+    }
+  ],
+  "evidence": [
+    {
+      "url": "https://github.com/shanselman/surface-offline-coding",
+      "title": "README: Windows ARM64 CUDA stack tested on an RTX Spark Surface (llama.cpp b13146, OpenCode 1.19.6)",
+      "type": "community",
+      "checked": "2026-12-12"
+    }
+  ],
+  "addedAt": "2026-12-12",
+  "verifiedAt": "2026-12-12"
+}

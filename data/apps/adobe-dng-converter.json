@@ -1,0 +1,32 @@
+{
+  "id": "adobe-dng-converter",
+  "name": "Adobe DNG Converter",
+  "vendor": "Adobe",
+  "category": "adobe",
+  "status": "native",
+  "scope": "windows-on-arm",
+  "maturity": "stable",
+  "confidence": "medium",
+  "version": "19.0",
+  "homepage": "https://helpx.adobe.com/camera-raw/using/adobe-dng-converter.html",
+  "summary": {
+    "en": "Converts camera raw files to DNG.",
+    "zh-TW": "將相機 RAW 檔轉換為 DNG。"
+  },
+  "caveats": [
+    {
+      "en": "Result comes from the winget manifest's Arm64 installer, not a test on RTX Spark.",
+      "zh-TW": "結果來自 winget 資訊清單中的 Arm64 安裝程式，並非在 RTX Spark 上實測。"
+    }
+  ],
+  "evidence": [
+    {
+      "url": "https://raw.githubusercontent.com/microsoft/winget-pkgs/master/manifests/a/Adobe/DNGConverter/19.0/Adobe.DNGConverter.installer.yaml",
+      "title": "winget manifest 19.0: arm64 installer AdobeDNGConverter_arm64_19_0.exe",
+      "type": "release",
+      "checked": "2026-12-12"
+    }
+  ],
+  "addedAt": "2026-12-12",
+  "verifiedAt": "2026-12-12"
+}
