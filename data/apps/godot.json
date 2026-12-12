@@ -6,12 +6,12 @@
   "status": "native",
   "scope": "windows-on-arm",
   "maturity": "stable",
-  "confidence": "low",
-  "version": "4.3+",
+  "confidence": "medium",
+  "version": "4.8",
   "homepage": "https://godotengine.org",
   "summary": {
-    "en": "Game engine. Linaro lists it as native Arm64 (checked 2026-03-02).",
-    "zh-TW": "遊戲引擎。Linaro 列為原生 Arm64（2026-03-02 檢查）。"
+    "en": "Game engine. The 4.8 winget manifest lists a windows_arm64 build; Linaro also lists it as native Arm64.",
+    "zh-TW": "遊戲引擎。4.8 版 winget 資訊清單列有 windows_arm64 版本；Linaro 也列為原生 Arm64。"
   },
   "caveats": [
     {
@@ -19,18 +19,24 @@
       "zh-TW": "來源涵蓋一般 Windows on Arm，未針對 RTX Spark 測試。"
     },
     {
-      "en": "Vendor page could not be read from this environment; the result rests on the Linaro catalog alone.",
-      "zh-TW": "此環境無法讀取原廠頁面，結果僅依據 Linaro 目錄。"
+      "en": "Only the installer architecture in the winget manifest was confirmed; runtime behavior is untested.",
+      "zh-TW": "只確認了 winget 資訊清單中的安裝檔架構，執行行為尚未驗證。"
     }
   ],
   "evidence": [
     {
+      "url": "https://raw.githubusercontent.com/microsoft/winget-pkgs/master/manifests/g/GodotEngine/GodotEngine/4.8/GodotEngine.GodotEngine.installer.yaml",
+      "title": "winget manifest 4.8: Godot_v4.8-stable_windows_arm64.exe.zip",
+      "type": "release",
+      "checked": "2026-12-13"
+    },
+    {
       "url": "https://raw.githubusercontent.com/Linaro/works-on-woa/staging/src/data/content/projects.json",
       "title": "Linaro Works on WoA catalog: godot (native)",
       "type": "aggregator",
-      "checked": "2026-11-20"
+      "checked": "2026-12-13"
     }
   ],
   "addedAt": "2026-11-20",
-  "verifiedAt": "2026-11-20"
+  "verifiedAt": "2026-12-13"
 }

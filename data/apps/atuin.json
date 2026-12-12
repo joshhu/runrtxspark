@@ -1,0 +1,36 @@
+{
+  "id": "atuin",
+  "name": "Atuin",
+  "vendor": "Atuin",
+  "category": "developer",
+  "status": "native",
+  "scope": "windows-on-arm",
+  "maturity": "stable",
+  "confidence": "medium",
+  "version": "18.27.0+",
+  "homepage": "https://github.com/atuinsh/atuin",
+  "summary": {
+    "en": "Shell history sync and search tool; the 18.27.0 winget manifest lists an aarch64-pc-windows-msvc zip.",
+    "zh-TW": "終端機歷史紀錄同步與搜尋工具；18.27.0 版 winget 資訊清單列有 aarch64-pc-windows-msvc 壓縮檔。"
+  },
+  "caveats": [
+    {
+      "en": "Source covers Windows on Arm in general; RTX Spark was not tested.",
+      "zh-TW": "來源涵蓋一般 Windows on Arm，未針對 RTX Spark 測試。"
+    },
+    {
+      "en": "Only the installer architecture in the winget manifest was confirmed; runtime behavior is untested.",
+      "zh-TW": "只確認了 winget 資訊清單中的安裝檔架構，執行行為尚未驗證。"
+    }
+  ],
+  "evidence": [
+    {
+      "url": "https://raw.githubusercontent.com/microsoft/winget-pkgs/master/manifests/a/Atuinsh/Atuin/18.27.0/Atuinsh.Atuin.installer.yaml",
+      "title": "winget manifest 18.27.0: atuin-aarch64-pc-windows-msvc.zip",
+      "type": "release",
+      "checked": "2026-12-13"
+    }
+  ],
+  "addedAt": "2026-12-13",
+  "verifiedAt": "2026-12-13"
+}

@@ -1,0 +1,36 @@
+{
+  "id": "another-redis-desktop-manager",
+  "name": "Another Redis Desktop Manager",
+  "vendor": "qishibo",
+  "category": "developer",
+  "status": "native",
+  "scope": "windows-on-arm",
+  "maturity": "stable",
+  "confidence": "medium",
+  "version": "1.7.6",
+  "homepage": "https://github.com/qishibo/AnotherRedisDesktopManager",
+  "summary": {
+    "en": "Redis GUI client; the 1.7.6 winget manifest lists a separate win-1.7.6-arm64.exe installer.",
+    "zh-TW": "Redis 圖形化用戶端；1.7.6 版 winget 資訊清單列有獨立的 win-1.7.6-arm64.exe 安裝檔。"
+  },
+  "caveats": [
+    {
+      "en": "Source covers Windows on Arm in general; RTX Spark was not tested.",
+      "zh-TW": "來源涵蓋一般 Windows on Arm，未針對 RTX Spark 測試。"
+    },
+    {
+      "en": "Only the installer architecture in the winget manifest was confirmed; runtime behavior is untested.",
+      "zh-TW": "只確認了 winget 資訊清單中的安裝檔架構，執行行為尚未驗證。"
+    }
+  ],
+  "evidence": [
+    {
+      "url": "https://raw.githubusercontent.com/microsoft/winget-pkgs/master/manifests/q/qishibo/AnotherRedisDesktopManager/1.7.6/qishibo.AnotherRedisDesktopManager.installer.yaml",
+      "title": "winget manifest 1.7.6: Another-Redis-Desktop-Manager-win-1.7.6-arm64.exe",
+      "type": "release",
+      "checked": "2026-12-13"
+    }
+  ],
+  "addedAt": "2026-12-13",
+  "verifiedAt": "2026-12-13"
+}

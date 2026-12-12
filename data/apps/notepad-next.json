@@ -1,0 +1,36 @@
+{
+  "id": "notepad-next",
+  "name": "Notepad Next",
+  "vendor": "Notepad Next contributors",
+  "category": "productivity",
+  "status": "native",
+  "scope": "windows-on-arm",
+  "maturity": "stable",
+  "confidence": "medium",
+  "version": "0.15",
+  "homepage": "https://github.com/dail8859/NotepadNext",
+  "summary": {
+    "en": "Cross-platform Notepad++-style editor; the 0.15 winget manifest lists a NotepadNext-v0.15-Installer-arm64.exe installer.",
+    "zh-TW": "跨平台、類似 Notepad++ 的文字編輯器；0.15 版 winget 資訊清單列有 NotepadNext-v0.15-Installer-arm64.exe 安裝檔。"
+  },
+  "caveats": [
+    {
+      "en": "Source covers Windows on Arm in general; RTX Spark was not tested.",
+      "zh-TW": "來源涵蓋一般 Windows on Arm，未針對 RTX Spark 測試。"
+    },
+    {
+      "en": "Only the installer architecture in the winget manifest was confirmed; runtime behavior is untested.",
+      "zh-TW": "只確認了 winget 資訊清單中的安裝檔架構，執行行為尚未驗證。"
+    }
+  ],
+  "evidence": [
+    {
+      "url": "https://raw.githubusercontent.com/microsoft/winget-pkgs/master/manifests/d/dail8859/NotepadNext/0.15/dail8859.NotepadNext.installer.yaml",
+      "title": "winget manifest 0.15: NotepadNext-v0.15-Installer-arm64.exe",
+      "type": "release",
+      "checked": "2026-12-13"
+    }
+  ],
+  "addedAt": "2026-12-13",
+  "verifiedAt": "2026-12-13"
+}
