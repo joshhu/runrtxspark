@@ -28,9 +28,9 @@
       "url": "https://raw.githubusercontent.com/microsoft/winget-pkgs/master/manifests/j/JLC/LCEDA/Pro/3.2.186/JLC.LCEDA.Pro.installer.yaml",
       "title": "winget manifest 3.2.186: arm64 installer lceda-pro-windows-arm64-3.2.186.exe",
       "type": "release",
-      "checked": "2026-11-22"
+      "checked": "2026-12-14"
     }
   ],
   "addedAt": "2026-11-22",
-  "verifiedAt": "2026-11-22"
+  "verifiedAt": "2026-12-14"
 }

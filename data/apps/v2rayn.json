@@ -28,9 +28,9 @@
       "url": "https://raw.githubusercontent.com/microsoft/winget-pkgs/master/manifests/2/2dust/v2rayN/7.25.6/2dust.v2rayN.installer.yaml",
       "title": "winget manifest: 2dust.v2rayN (arm64 installer v2rayN-windows-arm64.zip)",
       "type": "release",
-      "checked": "2026-11-21"
+      "checked": "2026-12-14"
     }
   ],
   "addedAt": "2026-11-21",
-  "verifiedAt": "2026-11-21"
+  "verifiedAt": "2026-12-14"
 }

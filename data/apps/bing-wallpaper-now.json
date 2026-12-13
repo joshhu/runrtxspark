@@ -28,9 +28,9 @@
       "url": "https://raw.githubusercontent.com/microsoft/winget-pkgs/master/manifests/q/Qiyuey/BingWallpaperNow/1.6.2/Qiyuey.BingWallpaperNow.installer.yaml",
       "title": "winget manifest: Qiyuey.BingWallpaperNow (arm64 installer Bing.Wallpaper.Now_1.6.2_arm64_zh-CN.msi)",
       "type": "release",
-      "checked": "2026-11-21"
+      "checked": "2026-12-14"
     }
   ],
   "addedAt": "2026-11-21",
-  "verifiedAt": "2026-11-21"
+  "verifiedAt": "2026-12-14"
 }

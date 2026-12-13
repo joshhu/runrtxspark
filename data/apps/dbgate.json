@@ -28,9 +28,9 @@
       "url": "https://raw.githubusercontent.com/microsoft/winget-pkgs/master/manifests/j/JanProchazka/dbgate/7.3.6/JanProchazka.dbgate.installer.yaml",
       "title": "winget manifest: JanProchazka.dbgate (arm64 installer dbgate-7.3.6-win_arm64.exe)",
       "type": "release",
-      "checked": "2026-11-21"
+      "checked": "2026-12-14"
     }
   ],
   "addedAt": "2026-11-21",
-  "verifiedAt": "2026-11-21"
+  "verifiedAt": "2026-12-14"
 }

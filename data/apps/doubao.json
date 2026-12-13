@@ -28,11 +28,11 @@
       "url": "https://raw.githubusercontent.com/microsoft/winget-pkgs/master/manifests/b/ByteDance/Doubao/2.36.10/ByteDance.Doubao.installer.yaml",
       "title": "winget manifest 2.36.10: arm64 installer Doubao_Arm64_installer_2.36.10.exe",
       "type": "release",
-      "checked": "2026-11-22"
+      "checked": "2026-12-14"
     }
   ],
   "addedAt": "2026-11-22",
-  "verifiedAt": "2026-11-22",
+  "verifiedAt": "2026-12-14",
   "aliases": [
     "Doubao",
     "豆包"
