@@ -1,0 +1,36 @@
+{
+  "id": "sparkdroid",
+  "name": "SPARKDROID",
+  "vendor": "derrickyau9",
+  "category": "utility",
+  "status": "native",
+  "scope": "rtx-spark",
+  "maturity": "preview",
+  "confidence": "low",
+  "version": "0.1.0",
+  "homepage": "https://github.com/derrickyau9/SPARKDROID",
+  "summary": {
+    "en": "Experimental Android compatibility tooling for Windows ARM64 on RTX Spark: an ARM64 launcher plus WSA and QEMU/WHPX with Redroid backends.",
+    "zh-TW": "實驗性的 Android 相容工具，適用於 RTX Spark 的 Windows ARM64：含 ARM64 啟動器，以及 WSA 與 QEMU/WHPX 搭配 Redroid 兩種後端。"
+  },
+  "caveats": [
+    {
+      "en": "Experimental and not a one-click installer; no published release. Android graphics use software rendering on the QEMU path, and the VirGL path produced black frames.",
+      "zh-TW": "屬實驗性質，並非一鍵安裝，也沒有正式發行版。QEMU 路徑的 Android 圖形採軟體算繪，VirGL 路徑出現黑畫面。"
+    },
+    {
+      "en": "The author lists unfinished parts: microphone, camera, location, native notifications and broad Chinese app compatibility. Results are self-reported.",
+      "zh-TW": "作者列出尚未完成的部分：麥克風、相機、定位、原生通知與廣泛的中文 App 相容性。結果為作者自行回報。"
+    }
+  ],
+  "evidence": [
+    {
+      "url": "https://github.com/derrickyau9/SPARKDROID",
+      "title": "README: built and tested on Windows ARM64 RTX Spark N1X; measured results and limitations",
+      "type": "community",
+      "checked": "2026-12-15"
+    }
+  ],
+  "addedAt": "2026-12-15",
+  "verifiedAt": "2026-12-15"
+}

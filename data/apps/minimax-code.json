@@ -28,9 +28,9 @@
       "url": "https://raw.githubusercontent.com/microsoft/winget-pkgs/master/manifests/m/MiniMax/MiniMaxCode/3.1.17/MiniMax.MiniMaxCode.installer.yaml",
       "title": "winget manifest 3.1.17: arm64 installer MiniMax Code Setup 3.1.17-arm64.exe",
       "type": "release",
-      "checked": "2026-11-22"
+      "checked": "2026-12-15"
     }
   ],
   "addedAt": "2026-11-22",
-  "verifiedAt": "2026-11-22"
+  "verifiedAt": "2026-12-15"
 }

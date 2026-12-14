@@ -1,0 +1,40 @@
+{
+  "id": "cpu-z",
+  "name": "CPU-Z",
+  "vendor": "CPUID",
+  "category": "utility",
+  "status": "native",
+  "scope": "windows-on-arm",
+  "maturity": "stable",
+  "confidence": "low",
+  "version": "2.08.0+",
+  "homepage": "https://www.cpuid.com/softwares/cpu-z.html",
+  "summary": {
+    "en": "Hardware information utility. Linaro's catalog lists an Arm64 native build.",
+    "zh-TW": "硬體資訊檢測工具。Linaro 目錄列有原生 Arm64 版本。"
+  },
+  "caveats": [
+    {
+      "en": "Source covers Windows on Arm in general; RTX Spark was not tested.",
+      "zh-TW": "來源涵蓋一般 Windows on Arm，未針對 RTX Spark 測試。"
+    },
+    {
+      "en": "Result rests on the Linaro catalog record alone; the vendor page could not be read from this environment.",
+      "zh-TW": "結果僅依據 Linaro 目錄紀錄；此環境無法讀取原廠頁面。"
+    },
+    {
+      "en": "Linaro's catalog also lists an NVIDIA validation for this program.",
+      "zh-TW": "Linaro 目錄同時列有此程式的 NVIDIA 驗證。"
+    }
+  ],
+  "evidence": [
+    {
+      "url": "https://raw.githubusercontent.com/Linaro/works-on-woa/staging/src/data/content/projects.json",
+      "title": "Linaro Works on WoA catalog: cpuz (native)",
+      "type": "aggregator",
+      "checked": "2026-12-15"
+    }
+  ],
+  "addedAt": "2026-12-15",
+  "verifiedAt": "2026-12-15"
+}

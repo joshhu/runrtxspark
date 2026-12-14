@@ -1,0 +1,36 @@
+{
+  "id": "basalt-qwen4-n1x-recipe",
+  "name": "Basalt Qwen4 recipe for RTX Spark N1X",
+  "vendor": "Albin0903",
+  "category": "ai",
+  "status": "native",
+  "scope": "rtx-spark",
+  "maturity": "community",
+  "confidence": "low",
+  "version": "engine build 2256142468",
+  "homepage": "https://github.com/Albin0903/rtx-spark-n1x-qwen4-basalt",
+  "summary": {
+    "en": "Community recipe and scripts for running Qwen4-35B-A3B natively on Windows 11 ARM64 with CUDA on an RTX Spark N1X laptop, with benchmark and test results from the author.",
+    "zh-TW": "社群提供的食譜與腳本，可在 RTX Spark N1X 筆電的 Windows 11 ARM64 上以 CUDA 原生執行 Qwen4-35B-A3B，附作者實測的效能與測試結果。"
+  },
+  "caveats": [
+    {
+      "en": "Self-reported by the author on one machine; the README calls it a recipe for that host, not a promise for another driver or build. Cold runs varied noticeably.",
+      "zh-TW": "結果由作者在單一機器上自行回報；說明文件稱其僅適用於該主機，不保證其他驅動或版本。冷啟動結果差異明顯。"
+    },
+    {
+      "en": "No prebuilt binary: you build the engine yourself with an ARM64 MSVC toolchain and bring your own model weights.",
+      "zh-TW": "未提供預先編譯的檔案：須自行以 ARM64 MSVC 工具鏈建置引擎，並自備模型權重。"
+    }
+  ],
+  "evidence": [
+    {
+      "url": "https://github.com/Albin0903/rtx-spark-n1x-qwen4-basalt",
+      "title": "README: native Windows 11 ARM64, CUDA 13.5, decode and prefill results, 16/16 ctest suites pass (build dated 2026-12-11)",
+      "type": "community",
+      "checked": "2026-12-15"
+    }
+  ],
+  "addedAt": "2026-12-15",
+  "verifiedAt": "2026-12-15"
+}

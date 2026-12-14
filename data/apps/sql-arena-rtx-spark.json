@@ -1,0 +1,36 @@
+{
+  "id": "sql-arena-rtx-spark",
+  "name": "SQL Arena (Phi-4 NL2SQL fine-tuning)",
+  "vendor": "robkerr",
+  "category": "ai",
+  "status": "native",
+  "scope": "rtx-spark",
+  "maturity": "community",
+  "confidence": "low",
+  "version": "source",
+  "homepage": "https://github.com/robkerr/rtx-spark-sql-fine-tuning",
+  "summary": {
+    "en": "Open-source project that fine-tunes Phi-4-mini for NL2SQL with LoRA, training, evaluating and serving locally on Windows 11 on Arm with an RTX Spark laptop.",
+    "zh-TW": "開源專案，以 LoRA 微調 Phi-4-mini 做 NL2SQL，在搭載 RTX Spark 的 Windows 11 on Arm 筆電上於本機訓練、評估與服務。"
+  },
+  "caveats": [
+    {
+      "en": "The README says native ARM64 builds of Python and Node are required, because x64 builds under emulation do not work with the CUDA PyTorch build.",
+      "zh-TW": "說明文件指出必須使用原生 ARM64 版的 Python 與 Node，因為模擬的 x64 版無法搭配 CUDA 版 PyTorch。"
+    },
+    {
+      "en": "Source only, no installer. The reported accuracy figures are the author's own.",
+      "zh-TW": "僅提供原始碼，無安裝檔。回報的準確率為作者自行測得。"
+    }
+  ],
+  "evidence": [
+    {
+      "url": "https://github.com/robkerr/rtx-spark-sql-fine-tuning",
+      "title": "README: Windows 11 on Arm, RTX Spark laptop, native ARM64 Python and Node, CUDA PyTorch",
+      "type": "community",
+      "checked": "2026-12-15"
+    }
+  ],
+  "addedAt": "2026-12-15",
+  "verifiedAt": "2026-12-15"
+}

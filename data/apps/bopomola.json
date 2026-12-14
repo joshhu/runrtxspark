@@ -1,0 +1,46 @@
+{
+  "id": "bopomola",
+  "name": "BopoMola 善解輸入法",
+  "vendor": "Nanako0129",
+  "category": "utility",
+  "status": "native",
+  "scope": "windows-on-arm",
+  "maturity": "community",
+  "confidence": "medium",
+  "version": "1.2.2",
+  "homepage": "https://github.com/Nanako0129/BopoMola",
+  "aliases": [
+    "善解輸入法",
+    "BopoMola"
+  ],
+  "summary": {
+    "en": "Open-source Traditional Chinese input method (Zhuyin, Shuangpin, Hanyu Pinyin) with separate Windows x64 and ARM64 installers.",
+    "zh-TW": "開源繁體中文輸入法（注音、雙拼、漢語拼音），Windows 版分別提供 x64 與 ARM64 安裝檔。"
+  },
+  "caveats": [
+    {
+      "en": "Source covers Windows on Arm in general; RTX Spark was not tested. The project's own page states the support; I did not install it.",
+      "zh-TW": "來源涵蓋一般 Windows on Arm，未針對 RTX Spark 測試。支援情形為專案頁面所述，未實際安裝。"
+    },
+    {
+      "en": "The README gives no Windows ARM64 test results; its benchmarks ran on Apple Silicon Macs. The release page lists an ARM64 setup.exe and MSI for v1.2.2.",
+      "zh-TW": "說明文件未提供 Windows ARM64 測試結果，其效能測試在 Apple Silicon Mac 上進行。v1.2.2 發行頁列有 ARM64 的 setup.exe 與 MSI。"
+    }
+  ],
+  "evidence": [
+    {
+      "url": "https://github.com/Nanako0129/BopoMola",
+      "title": "BopoMola README: Windows 10 22H2/11 x64 and ARM64 installers",
+      "type": "community",
+      "checked": "2026-12-15"
+    },
+    {
+      "url": "https://github.com/Nanako0129/BopoMola/releases",
+      "title": "Release v1.2.2 (2026-12-13): bopomola-1.2.2-arm64-setup.exe and arm64.msi",
+      "type": "release",
+      "checked": "2026-12-15"
+    }
+  ],
+  "addedAt": "2026-12-15",
+  "verifiedAt": "2026-12-15"
+}

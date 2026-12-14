@@ -1,0 +1,40 @@
+{
+  "id": "cloudflare-warp",
+  "name": "Cloudflare WARP",
+  "vendor": "Cloudflare",
+  "category": "utility",
+  "status": "native",
+  "scope": "windows-on-arm",
+  "maturity": "stable",
+  "confidence": "low",
+  "version": "24.3.409.0+",
+  "homepage": "https://one.one.one.one/",
+  "summary": {
+    "en": "VPN-style DNS and network client. Linaro's catalog lists it as native Arm64.",
+    "zh-TW": "VPN 式 DNS 與網路用戶端。Linaro 目錄列為原生 Arm64。"
+  },
+  "caveats": [
+    {
+      "en": "Source covers Windows on Arm in general; RTX Spark was not tested.",
+      "zh-TW": "來源涵蓋一般 Windows on Arm，未針對 RTX Spark 測試。"
+    },
+    {
+      "en": "Result rests on the Linaro catalog record alone; the vendor page could not be read from this environment.",
+      "zh-TW": "結果僅依據 Linaro 目錄紀錄；此環境無法讀取原廠頁面。"
+    },
+    {
+      "en": "Linaro's catalog also lists an NVIDIA validation for this program.",
+      "zh-TW": "Linaro 目錄同時列有此程式的 NVIDIA 驗證。"
+    }
+  ],
+  "evidence": [
+    {
+      "url": "https://raw.githubusercontent.com/Linaro/works-on-woa/staging/src/data/content/projects.json",
+      "title": "Linaro Works on WoA catalog: cloudflarewarp (native)",
+      "type": "aggregator",
+      "checked": "2026-12-15"
+    }
+  ],
+  "addedAt": "2026-12-15",
+  "verifiedAt": "2026-12-15"
+}

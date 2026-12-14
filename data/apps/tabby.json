@@ -28,9 +28,9 @@
       "url": "https://raw.githubusercontent.com/microsoft/winget-pkgs/master/manifests/e/Eugeny/Tabby/1.0.238/Eugeny.Tabby.installer.yaml",
       "title": "winget manifest 1.0.238: arm64 installer tabby-1.0.238-setup-arm64.exe",
       "type": "release",
-      "checked": "2026-11-22"
+      "checked": "2026-12-15"
     }
   ],
   "addedAt": "2026-11-22",
-  "verifiedAt": "2026-11-22"
+  "verifiedAt": "2026-12-15"
 }

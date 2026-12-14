@@ -28,9 +28,9 @@
       "url": "https://raw.githubusercontent.com/microsoft/winget-pkgs/master/manifests/s/shader-slang/slang/2026.21/shader-slang.slang.installer.yaml",
       "title": "winget manifest 2026.21: arm64 installer slang-2026.21-windows-aarch64.zip",
       "type": "release",
-      "checked": "2026-11-22"
+      "checked": "2026-12-15"
     }
   ],
   "addedAt": "2026-11-22",
-  "verifiedAt": "2026-11-22"
+  "verifiedAt": "2026-12-15"
 }

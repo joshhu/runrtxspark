@@ -1,0 +1,47 @@
+{
+  "id": "dime",
+  "name": "DIME",
+  "vendor": "jrywu",
+  "category": "utility",
+  "status": "native",
+  "scope": "windows-on-arm",
+  "maturity": "community",
+  "confidence": "medium",
+  "version": "1.3.644",
+  "homepage": "https://github.com/jrywu/DIME",
+  "aliases": [
+    "DIME 輸入法",
+    "大易輸入法",
+    "行列輸入法"
+  ],
+  "summary": {
+    "en": "Open-source Traditional Chinese input method (Dayi, Array, Traditional Zhuyin, custom .cin) whose README states x86, x64 and ARM64 support.",
+    "zh-TW": "開源繁體中文輸入法（大易、行列、傳統注音、自建 .cin），專案說明載明支援 x86、x64 與 ARM64。"
+  },
+  "caveats": [
+    {
+      "en": "Source covers Windows on Arm in general; RTX Spark was not tested. The project's own page states the support; I did not install it.",
+      "zh-TW": "來源涵蓋一般 Windows on Arm，未針對 RTX Spark 測試。支援情形為專案頁面所述，未實際安裝。"
+    },
+    {
+      "en": "The core is built as ARM64EC, so it works with both ARM64-native and x64 (emulated) apps. Latest stable is v1.3.644 (2026-05-08); a newer development build exists.",
+      "zh-TW": "輸入法核心為 ARM64EC，可同時支援 ARM64 原生與 x64（模擬）程式。最新穩定版為 v1.3.644（2026-05-08），另有較新的開發版。"
+    }
+  ],
+  "evidence": [
+    {
+      "url": "https://github.com/jrywu/DIME",
+      "title": "DIME README: one codebase for Windows x86/x64/ARM64; ARM64EC input method core",
+      "type": "community",
+      "checked": "2026-12-15"
+    },
+    {
+      "url": "https://github.com/jrywu/DIME/releases",
+      "title": "DIME releases: v1.3.644, DIME-Universal.exe and 64-bit MSI for x64/ARM64",
+      "type": "release",
+      "checked": "2026-12-15"
+    }
+  ],
+  "addedAt": "2026-12-15",
+  "verifiedAt": "2026-12-15"
+}
