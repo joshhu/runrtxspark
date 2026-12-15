@@ -1,0 +1,36 @@
+{
+  "id": "prometheus",
+  "name": "Prometheus",
+  "vendor": "Prometheus",
+  "category": "developer",
+  "status": "native",
+  "scope": "windows-on-arm",
+  "maturity": "stable",
+  "confidence": "medium",
+  "version": "3.16.0",
+  "homepage": "https://prometheus.io",
+  "summary": {
+    "en": "Monitoring system and time-series database. The 3.16.0 release ships a Windows Arm64 build.",
+    "zh-TW": "監控系統與時間序列資料庫。3.16.0 版提供 Windows Arm64 版本。"
+  },
+  "caveats": [
+    {
+      "en": "Source covers Windows on Arm in general; RTX Spark was not tested.",
+      "zh-TW": "來源涵蓋一般 Windows on Arm，未針對 RTX Spark 測試。"
+    },
+    {
+      "en": "Result rests on the winget manifest, which lists an Arm64 installer; I did not run the build.",
+      "zh-TW": "結果依據 winget 資訊清單所列的 Arm64 安裝檔；未實際執行該版本。"
+    }
+  ],
+  "evidence": [
+    {
+      "url": "https://raw.githubusercontent.com/microsoft/winget-pkgs/master/manifests/p/Prometheus/Prometheus/3.16.0/Prometheus.Prometheus.installer.yaml",
+      "title": "winget manifest 3.16.0: arm64 installer prometheus-3.16.0.windows-arm64.zip",
+      "type": "release",
+      "checked": "2026-12-16"
+    }
+  ],
+  "addedAt": "2026-12-16",
+  "verifiedAt": "2026-12-16"
+}

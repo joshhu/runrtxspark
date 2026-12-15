@@ -28,9 +28,9 @@
       "url": "https://raw.githubusercontent.com/microsoft/winget-pkgs/master/manifests/p/prefix-dev/pixi/0.84.2/prefix-dev.pixi.installer.yaml",
       "title": "winget manifest 0.84.2: arm64 installer pixi-aarch64-pc-windows-msvc.msi",
       "type": "release",
-      "checked": "2026-11-23"
+      "checked": "2026-12-16"
     }
   ],
   "addedAt": "2026-11-23",
-  "verifiedAt": "2026-11-23"
+  "verifiedAt": "2026-12-16"
 }

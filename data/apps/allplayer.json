@@ -1,0 +1,36 @@
+{
+  "id": "allplayer",
+  "name": "ALLPlayer",
+  "vendor": "ALLPlayer",
+  "category": "utility",
+  "status": "native",
+  "scope": "windows-on-arm",
+  "maturity": "stable",
+  "confidence": "medium",
+  "version": "10.0",
+  "homepage": "https://allplayer.com",
+  "summary": {
+    "en": "Media player with subtitle search. Version 10.0 has an Arm64 installer.",
+    "zh-TW": "具字幕搜尋功能的媒體播放器。10.0 版有 Arm64 安裝檔。"
+  },
+  "caveats": [
+    {
+      "en": "Source covers Windows on Arm in general; RTX Spark was not tested.",
+      "zh-TW": "來源涵蓋一般 Windows on Arm，未針對 RTX Spark 測試。"
+    },
+    {
+      "en": "Result rests on the winget manifest, which lists an Arm64 installer; I did not run the build.",
+      "zh-TW": "結果依據 winget 資訊清單所列的 Arm64 安裝檔；未實際執行該版本。"
+    }
+  ],
+  "evidence": [
+    {
+      "url": "https://raw.githubusercontent.com/microsoft/winget-pkgs/master/manifests/a/ALLPlayer/ALLPlayer/10.0/ALLPlayer.ALLPlayer.installer.yaml",
+      "title": "winget manifest 10.0: arm64 installer ALLPlayerX-ARM64.exe",
+      "type": "release",
+      "checked": "2026-12-16"
+    }
+  ],
+  "addedAt": "2026-12-16",
+  "verifiedAt": "2026-12-16"
+}

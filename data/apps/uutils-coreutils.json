@@ -28,9 +28,9 @@
       "url": "https://raw.githubusercontent.com/microsoft/winget-pkgs/master/manifests/u/uutils/coreutils/0.13.0/uutils.coreutils.installer.yaml",
       "title": "winget manifest 0.13.0: arm64 archive coreutils-0.13.0-aarch64-pc-windows-msvc.zip",
       "type": "release",
-      "checked": "2026-11-23"
+      "checked": "2026-12-16"
     }
   ],
   "addedAt": "2026-11-23",
-  "verifiedAt": "2026-11-23"
+  "verifiedAt": "2026-12-16"
 }

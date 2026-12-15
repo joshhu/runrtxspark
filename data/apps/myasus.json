@@ -1,0 +1,40 @@
+{
+  "id": "myasus",
+  "name": "MyASUS",
+  "vendor": "ASUS",
+  "category": "utility",
+  "status": "native",
+  "scope": "windows-on-arm",
+  "maturity": "stable",
+  "confidence": "low",
+  "version": "4.2.43.0+",
+  "homepage": "https://apps.microsoft.com/detail/9n7r5s6b0zzh",
+  "aliases": [
+    "华硕管家",
+    "華碩管家"
+  ],
+  "summary": {
+    "en": "ASUS device support and settings app. Linaro lists it as native Arm64, validated on Qualcomm hardware.",
+    "zh-TW": "華碩的裝置支援與設定軟體。Linaro 列為原生 Arm64，並在 Qualcomm 硬體上驗證。"
+  },
+  "caveats": [
+    {
+      "en": "Source covers Windows on Arm in general; RTX Spark was not tested.",
+      "zh-TW": "來源涵蓋一般 Windows on Arm，未針對 RTX Spark 測試。"
+    },
+    {
+      "en": "Vendor page could not be read from this environment; the result rests on the Linaro catalog alone.",
+      "zh-TW": "此環境無法讀取原廠頁面，結果僅依據 Linaro 目錄。"
+    }
+  ],
+  "evidence": [
+    {
+      "url": "https://raw.githubusercontent.com/Linaro/works-on-woa/staging/src/data/content/projects.json",
+      "title": "Linaro Works on WoA catalog: myasus (native, validated by Qualcomm; record updated 2026-03-02)",
+      "type": "aggregator",
+      "checked": "2026-12-16"
+    }
+  ],
+  "addedAt": "2026-12-16",
+  "verifiedAt": "2026-12-16"
+}

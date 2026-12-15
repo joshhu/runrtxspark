@@ -28,9 +28,9 @@
       "url": "https://raw.githubusercontent.com/microsoft/winget-pkgs/master/manifests/p/pnpm/pnpm/12.21.0/pnpm.pnpm.installer.yaml",
       "title": "winget manifest 12.21.0: arm64 installer pnpm-win32-arm64.zip",
       "type": "release",
-      "checked": "2026-11-23"
+      "checked": "2026-12-16"
     }
   ],
   "addedAt": "2026-11-23",
-  "verifiedAt": "2026-11-23"
+  "verifiedAt": "2026-12-16"
 }
