@@ -1,0 +1,32 @@
+{
+  "id": "bambu-studio",
+  "name": "Bambu Studio",
+  "vendor": "Bambu Lab",
+  "category": "creative",
+  "status": "prism",
+  "scope": "windows-on-arm",
+  "maturity": "stable",
+  "confidence": "low",
+  "version": "x64 02.09.02.65",
+  "homepage": "https://bambulab.com/en/download/studio",
+  "summary": {
+    "en": "3D-printing slicer that ships only an x64 Windows installer, so it runs under Prism.",
+    "zh-TW": "3D 列印切片軟體，官方僅提供 x64 的 Windows 安裝檔，因此透過 Prism 執行。"
+  },
+  "caveats": [
+    {
+      "en": "No Arm64 asset in the release; the Prism result comes from the Linaro index record and was not tested on RTX Spark.",
+      "zh-TW": "發行頁沒有 Arm64 檔案；Prism 結果來自 Linaro 索引紀錄，未在 RTX Spark 測試。"
+    }
+  ],
+  "evidence": [
+    {
+      "url": "https://github.com/bambulab/BambuStudio/releases/tag/v02.09.02.65",
+      "title": "Bambu Studio 02.09.02.65 release: Windows .exe and .zip only, no Arm64 asset",
+      "type": "release",
+      "checked": "2026-12-17"
+    }
+  ],
+  "addedAt": "2026-12-17",
+  "verifiedAt": "2026-12-17"
+}

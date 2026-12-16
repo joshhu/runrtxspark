@@ -1,0 +1,32 @@
+{
+  "id": "bazel",
+  "name": "Bazel",
+  "vendor": "Bazel Authors",
+  "category": "developer",
+  "status": "native",
+  "scope": "windows-on-arm",
+  "maturity": "stable",
+  "confidence": "high",
+  "version": "9.3.3",
+  "homepage": "https://bazel.build",
+  "summary": {
+    "en": "Build system whose release ships native Windows arm64 binaries.",
+    "zh-TW": "建置工具，發行版提供原生 Windows arm64 執行檔。"
+  },
+  "caveats": [
+    {
+      "en": "Source covers Windows on Arm in general; RTX Spark was not tested.",
+      "zh-TW": "來源涵蓋一般 Windows on Arm，未針對 RTX Spark 測試。"
+    }
+  ],
+  "evidence": [
+    {
+      "url": "https://github.com/bazelbuild/bazel/releases/tag/9.3.3",
+      "title": "Bazel 9.3.3 release assets: bazel-9.3.3-windows-arm64.exe and .zip",
+      "type": "release",
+      "checked": "2026-12-17"
+    }
+  ],
+  "addedAt": "2026-12-17",
+  "verifiedAt": "2026-12-17"
+}

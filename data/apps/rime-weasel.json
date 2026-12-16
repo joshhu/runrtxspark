@@ -1,0 +1,32 @@
+{
+  "id": "rime-weasel",
+  "name": "Rime Weasel (小狼毫)",
+  "vendor": "RIME contributors",
+  "category": "utility",
+  "status": "prism",
+  "scope": "windows-on-arm",
+  "maturity": "stable",
+  "confidence": "low",
+  "version": "x64 0.17.4",
+  "homepage": "https://rime.im",
+  "summary": {
+    "en": "Open-source Chinese input method (supports Zhuyin and Cangjie schemas) that ships a single x86 Windows installer.",
+    "zh-TW": "開源中文輸入法（可用注音、倉頡等方案），只提供單一 x86 Windows 安裝檔。"
+  },
+  "caveats": [
+    {
+      "en": "No Arm64 asset in the release; as an input method it loads into other apps, so check that it works in Arm64 apps. Not tested on RTX Spark.",
+      "zh-TW": "發行頁沒有 Arm64 檔案；輸入法會載入其他程式，需確認在 Arm64 原生程式中是否可用。未在 RTX Spark 測試。"
+    }
+  ],
+  "evidence": [
+    {
+      "url": "https://github.com/rime/weasel/releases/tag/0.17.4",
+      "title": "Rime Weasel 0.17.4 release: weasel-0.17.4.0-installer.exe only, no Arm64 asset",
+      "type": "release",
+      "checked": "2026-12-17"
+    }
+  ],
+  "addedAt": "2026-12-17",
+  "verifiedAt": "2026-12-17"
+}

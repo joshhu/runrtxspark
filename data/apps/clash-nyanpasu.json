@@ -1,0 +1,32 @@
+{
+  "id": "clash-nyanpasu",
+  "name": "Clash Nyanpasu",
+  "vendor": "libnyanpasu",
+  "category": "utility",
+  "status": "native",
+  "scope": "windows-on-arm",
+  "maturity": "stable",
+  "confidence": "high",
+  "version": "2.0.1",
+  "homepage": "https://github.com/libnyanpasu/clash-nyanpasu",
+  "summary": {
+    "en": "Chinese-community proxy client with native Windows Arm64 installers.",
+    "zh-TW": "中文社群開發的代理用戶端，提供原生 Windows Arm64 安裝檔。"
+  },
+  "caveats": [
+    {
+      "en": "Source covers Windows on Arm in general; RTX Spark was not tested. Network drivers may behave differently.",
+      "zh-TW": "來源涵蓋一般 Windows on Arm，未針對 RTX Spark 測試；網路驅動程式的行為可能不同。"
+    }
+  ],
+  "evidence": [
+    {
+      "url": "https://github.com/libnyanpasu/clash-nyanpasu/releases/tag/v2.0.1",
+      "title": "Clash Nyanpasu v2.0.1 release: Clash.Nyanpasu_2.0.1_arm64-setup.exe",
+      "type": "release",
+      "checked": "2026-12-17"
+    }
+  ],
+  "addedAt": "2026-12-17",
+  "verifiedAt": "2026-12-17"
+}

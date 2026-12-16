@@ -1,0 +1,32 @@
+{
+  "id": "siyuan",
+  "name": "SiYuan",
+  "vendor": "SiYuan (思源筆記)",
+  "category": "productivity",
+  "status": "native",
+  "scope": "windows-on-arm",
+  "maturity": "stable",
+  "confidence": "high",
+  "version": "3.9.0",
+  "homepage": "https://b3log.org/siyuan/",
+  "summary": {
+    "en": "Chinese-developed note-taking and knowledge-base app with a native Windows Arm64 installer.",
+    "zh-TW": "中國團隊開發的筆記與知識庫應用程式，提供原生 Windows Arm64 安裝檔。"
+  },
+  "caveats": [
+    {
+      "en": "Source covers Windows on Arm in general; RTX Spark was not tested.",
+      "zh-TW": "來源涵蓋一般 Windows on Arm，未針對 RTX Spark 測試。"
+    }
+  ],
+  "evidence": [
+    {
+      "url": "https://github.com/siyuan-note/siyuan/releases/tag/v3.9.0",
+      "title": "SiYuan v3.9.0 release: siyuan-3.9.0-win-arm64.exe",
+      "type": "release",
+      "checked": "2026-12-17"
+    }
+  ],
+  "addedAt": "2026-12-17",
+  "verifiedAt": "2026-12-17"
+}

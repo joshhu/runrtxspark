@@ -1,0 +1,32 @@
+{
+  "id": "alacritty",
+  "name": "Alacritty",
+  "vendor": "Alacritty contributors",
+  "category": "developer",
+  "status": "prism",
+  "scope": "windows-on-arm",
+  "maturity": "stable",
+  "confidence": "low",
+  "version": "x64 0.17.0",
+  "homepage": "https://alacritty.org",
+  "summary": {
+    "en": "GPU-accelerated terminal whose Windows release has no Arm64 asset, so it runs under Prism.",
+    "zh-TW": "GPU 加速終端機，Windows 發行版沒有 Arm64 檔案，因此透過 Prism 執行。"
+  },
+  "caveats": [
+    {
+      "en": "No Arm64 asset in the release; the Prism result comes from the Linaro index record and was not tested on RTX Spark.",
+      "zh-TW": "發行頁沒有 Arm64 檔案；Prism 結果來自 Linaro 索引紀錄，未在 RTX Spark 測試。"
+    }
+  ],
+  "evidence": [
+    {
+      "url": "https://github.com/alacritty/alacritty/releases/tag/v0.17.0",
+      "title": "Alacritty v0.17.0 release: Windows MSI and portable exe, no Arm64 asset",
+      "type": "release",
+      "checked": "2026-12-17"
+    }
+  ],
+  "addedAt": "2026-12-17",
+  "verifiedAt": "2026-12-17"
+}

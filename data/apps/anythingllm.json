@@ -1,0 +1,32 @@
+{
+  "id": "anythingllm",
+  "name": "AnythingLLM",
+  "vendor": "Mintplex Labs",
+  "category": "ai",
+  "status": "native",
+  "scope": "windows-on-arm",
+  "maturity": "stable",
+  "confidence": "high",
+  "version": "1.21.0",
+  "homepage": "https://anythingllm.com",
+  "summary": {
+    "en": "Desktop app for chatting with local and hosted LLMs; the release ships a Windows Arm64 installer.",
+    "zh-TW": "桌面版 LLM 對話與知識庫應用程式，發行版提供 Windows Arm64 安裝檔。"
+  },
+  "caveats": [
+    {
+      "en": "The release lists the Arm64 installer by filename; GPU use on RTX Spark was not tested.",
+      "zh-TW": "發行頁以檔名列出 Arm64 安裝檔；尚未測試 RTX Spark 的 GPU 加速。"
+    }
+  ],
+  "evidence": [
+    {
+      "url": "https://github.com/Mintplex-Labs/anything-llm/releases/tag/v1.21.0",
+      "title": "AnythingLLM Desktop v1.21.0 release: AnythingLLMDesktop-Arm64.exe asset",
+      "type": "release",
+      "checked": "2026-12-17"
+    }
+  ],
+  "addedAt": "2026-12-17",
+  "verifiedAt": "2026-12-17"
+}

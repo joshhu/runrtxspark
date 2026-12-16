@@ -1,0 +1,32 @@
+{
+  "id": "arduino-ide",
+  "name": "Arduino IDE",
+  "vendor": "Arduino",
+  "category": "developer",
+  "status": "prism",
+  "scope": "windows-on-arm",
+  "maturity": "stable",
+  "confidence": "low",
+  "version": "x64 2.3.11",
+  "homepage": "https://www.arduino.cc/en/software",
+  "summary": {
+    "en": "Arduino IDE ships only 64-bit x86 Windows builds, so it runs under Prism.",
+    "zh-TW": "Arduino IDE 只提供 x86 64 位元的 Windows 版本，因此透過 Prism 執行。"
+  },
+  "caveats": [
+    {
+      "en": "No Arm64 asset in the release; the Prism result comes from the Linaro index record. USB board drivers were not checked.",
+      "zh-TW": "發行頁沒有 Arm64 檔案；Prism 結果來自 Linaro 索引紀錄，未檢查 USB 開發板驅動程式。"
+    }
+  ],
+  "evidence": [
+    {
+      "url": "https://github.com/arduino/arduino-ide/releases/tag/2.3.11",
+      "title": "Arduino IDE 2.3.11 release: Windows 64bit .exe/.msi/.zip only, no Arm64 asset",
+      "type": "release",
+      "checked": "2026-12-17"
+    }
+  ],
+  "addedAt": "2026-12-17",
+  "verifiedAt": "2026-12-17"
+}
