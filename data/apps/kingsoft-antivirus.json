@@ -1,0 +1,38 @@
+{
+  "id": "kingsoft-antivirus",
+  "name": "金山毒霸 (Kingsoft Antivirus)",
+  "vendor": "金山网络 (Kingsoft)",
+  "category": "utility",
+  "status": "prism",
+  "scope": "windows-on-arm",
+  "maturity": "stable",
+  "confidence": "low",
+  "version": "x64 15.2025",
+  "homepage": "https://www.ijinshan.com/",
+  "aliases": [
+    "金山毒霸",
+    "金山毒霸 (Kingsoft Antivirus)",
+    "Kingsoft Antivirus",
+    "Duba"
+  ],
+  "summary": {
+    "en": "Linaro's Works on WoA record lists Kingsoft Antivirus (15.2025.1.0.030600.150) as working under emulation on Windows on Arm.",
+    "zh-TW": "Linaro 的 Works on WoA 紀錄指出，金山毒霸（15.2025.1.0.030600.150）在 Windows on Arm 上以模擬方式可以運作。"
+  },
+  "caveats": [
+    {
+      "en": "One aggregator record only; the vendor page could not be read from this network. Security software that uses kernel drivers may not work fully under emulation, and no native Arm64 build is documented.",
+      "zh-TW": "僅依單一彙整紀錄，這次無法讀取原廠頁面。使用核心驅動程式的防毒軟體在模擬下可能無法完整運作，也沒有文件說明有原生 Arm64 版。"
+    }
+  ],
+  "evidence": [
+    {
+      "url": "https://raw.githubusercontent.com/Linaro/works-on-woa/staging/src/data/content/projects.json",
+      "type": "aggregator",
+      "checked": "2026-12-18",
+      "title": "Linaro Works on WoA：金山毒霸 15.2025.1.0.030600.150 emulation，compatibility yes（Qualcomm 驗證）"
+    }
+  ],
+  "addedAt": "2026-12-18",
+  "verifiedAt": "2026-12-18"
+}

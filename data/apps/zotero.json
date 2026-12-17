@@ -7,7 +7,7 @@
   "scope": "windows-on-arm",
   "maturity": "stable",
   "confidence": "medium",
-  "version": "10.0.7",
+  "version": "10.0.11",
   "homepage": "https://www.zotero.org",
   "summary": {
     "en": "Reference manager with an arm64 Windows installer published on download.zotero.org.",
@@ -21,12 +21,12 @@
   ],
   "evidence": [
     {
-      "url": "https://raw.githubusercontent.com/microsoft/winget-pkgs/master/manifests/d/DigitalScholar/Zotero/10.0.7/DigitalScholar.Zotero.installer.yaml",
-      "title": "winget manifest 10.0.7: Zotero-10.0.7_arm64_setup.exe",
+      "url": "https://raw.githubusercontent.com/microsoft/winget-pkgs/master/manifests/d/DigitalScholar/Zotero/10.0.11/DigitalScholar.Zotero.installer.yaml",
+      "title": "winget manifest 10.0.11: Zotero-10.0.11_arm64_setup.exe",
       "type": "release",
-      "checked": "2026-11-23"
+      "checked": "2026-12-18"
     }
   ],
   "addedAt": "2026-11-04",
-  "verifiedAt": "2026-11-23"
+  "verifiedAt": "2026-12-18"
 }

@@ -7,7 +7,7 @@
   "scope": "rtx-spark",
   "maturity": "community",
   "confidence": "low",
-  "version": "v0.2.0",
+  "version": "v1.0.0",
   "homepage": "https://github.com/BenGoldfeder17/Emerald",
   "summary": {
     "en": "Local LLM inference platform with a prebuilt Windows ARM64 zip, measured by its author on an RTX Spark (N1X) laptop.",
@@ -15,22 +15,22 @@
   },
   "caveats": [
     {
-      "en": "All measurements come from one laptop and are self-reported by the author; no independent verification.",
-      "zh-TW": "所有測量皆來自同一台筆電，由作者自行回報，未經獨立驗證。"
+      "en": "Most measurements come from one laptop and are self-reported by the author; community runs on other N1X laptops are linked but not independently verified.",
+      "zh-TW": "多數測量來自同一台筆電，由作者自行回報；README 連結了其他 N1X 筆電上的社群測試，但未經獨立驗證。"
     },
     {
-      "en": "Executables are not code-signed; some models are unavailable on ARM64.",
-      "zh-TW": "執行檔未經程式碼簽署；部分模型在 ARM64 上無法使用。"
+      "en": "Executables are not code-signed, so Windows may warn; v1.0.0 ships a single model (Qwen4-35B-A3B).",
+      "zh-TW": "執行檔未經程式碼簽署，Windows 可能出現警告；v1.0.0 僅附單一模型（Qwen4-35B-A3B）。"
     }
   ],
   "evidence": [
     {
       "url": "https://github.com/BenGoldfeder17/Emerald",
-      "title": "Emerald README: emerald-v0.2.0-windows-arm64.zip, tested on RTX Spark N1X",
+      "title": "Emerald README: emerald-v1.0.0-windows-arm64.zip, tested on RTX Spark N1X",
       "type": "community",
-      "checked": "2026-11-24"
+      "checked": "2026-12-18"
     }
   ],
   "addedAt": "2026-11-24",
-  "verifiedAt": "2026-11-24"
+  "verifiedAt": "2026-12-18"
 }

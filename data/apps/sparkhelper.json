@@ -1,0 +1,43 @@
+{
+  "id": "sparkhelper",
+  "name": "SparkHelper",
+  "vendor": "SuperDistance (community)",
+  "category": "utility",
+  "status": "native",
+  "scope": "rtx-spark",
+  "maturity": "community",
+  "confidence": "low",
+  "version": "0.3.6",
+  "homepage": "https://github.com/SuperDistance/SparkHelper",
+  "aliases": ["Spark Helper"],
+  "summary": {
+    "en": "Community tray app and CLI for RTX Spark laptops: power profiles, sustained-performance modes and live sensors, shipped as a native Windows Arm64 zip.",
+    "zh-TW": "社群製作的 RTX Spark 筆電系統匣程式與命令列工具：電源設定檔、持續效能模式與即時感測器，以原生 Windows Arm64 壓縮檔發行。"
+  },
+  "caveats": [
+    {
+      "en": "Self-reported by one developer and validated only on the HP OmniBook X 14-ks000; sustained-performance control is experimental and tied to that model's BIOS.",
+      "zh-TW": "僅為單一開發者自述，且只在 HP OmniBook X 14-ks000 上驗證；持續效能控制屬實驗性質，並綁定該機型的 BIOS。"
+    },
+    {
+      "en": "Not code-signed, so Windows may warn on first launch. Distributed as a zip, with no installer.",
+      "zh-TW": "未經程式碼簽章，首次執行時 Windows 可能出現警告。以壓縮檔發行，沒有安裝程式。"
+    }
+  ],
+  "evidence": [
+    {
+      "url": "https://github.com/SuperDistance/SparkHelper",
+      "title": "SparkHelper README: Windows 11 on Arm64 tray app for RTX Spark (N1X) laptops, developed on HP OmniBook X 14-ks000",
+      "type": "community",
+      "checked": "2026-12-18"
+    },
+    {
+      "url": "https://github.com/SuperDistance/SparkHelper/releases",
+      "title": "Release v0.3.6: SparkHelper-0.3.6-win-arm64.zip and -fx.zip",
+      "type": "release",
+      "checked": "2026-12-18"
+    }
+  ],
+  "addedAt": "2026-12-18",
+  "verifiedAt": "2026-12-18"
+}

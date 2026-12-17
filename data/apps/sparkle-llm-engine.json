@@ -24,6 +24,10 @@
     {
       "en": "Early version 0.1.0; the repository states it targets the RTX Spark (GB10, sm_121) GPU only.",
       "zh-TW": "早期版本 0.1.0；儲存庫說明僅針對 RTX Spark（GB10、sm_121）GPU。"
+    },
+    {
+      "en": "The README uses a <version> placeholder in file names and lists no release, so version 0.1.0 is not confirmed by the source.",
+      "zh-TW": "README 的檔名使用 <version> 佔位符且未列出任何發行版本，因此 0.1.0 版本號未獲來源證實。"
     }
   ],
   "evidence": [
@@ -31,9 +35,9 @@
       "url": "https://github.com/thelogicalgate/sparkle",
       "title": "Sparkle README: native win-arm64 Setup and zip, benchmarks measured on RTX Spark N1X",
       "type": "community",
-      "checked": "2026-11-23"
+      "checked": "2026-12-18"
     }
   ],
   "addedAt": "2026-11-23",
-  "verifiedAt": "2026-11-23"
+  "verifiedAt": "2026-12-18"
 }

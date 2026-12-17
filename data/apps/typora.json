@@ -19,18 +19,18 @@
       "zh-TW": "來源涵蓋一般 Windows on Arm，未針對 RTX Spark 測試。"
     },
     {
-      "en": "The manifest's Arm64 file is 1.14.9 while the manifest version is 1.14.15, so the newest Arm64 build is unconfirmed.",
-      "zh-TW": "資訊清單的 Arm64 檔案為 1.14.9，而清單版本為 1.14.15，最新的 Arm64 版本尚未確認。"
+      "en": "The newest manifest (1.14.18) still points its Arm64 file at 1.14.9, so the newest Arm64 build is unconfirmed.",
+      "zh-TW": "最新資訊清單（1.14.18）的 Arm64 檔案仍為 1.14.9，最新的 Arm64 版本尚未確認。"
     }
   ],
   "evidence": [
     {
-      "url": "https://raw.githubusercontent.com/microsoft/winget-pkgs/master/manifests/a/appmakes/Typora/1.14.15/appmakes.Typora.installer.yaml",
-      "title": "winget manifest: appmakes.Typora 1.14.15 (arm64 installer typora-setup-arm64-1.14.9.exe)",
+      "url": "https://raw.githubusercontent.com/microsoft/winget-pkgs/master/manifests/a/appmakes/Typora/1.14.18/appmakes.Typora.installer.yaml",
+      "title": "winget manifest: appmakes.Typora 1.14.18 (arm64 installer typora-setup-arm64-1.14.9.exe)",
       "type": "release",
-      "checked": "2026-11-21"
+      "checked": "2026-12-18"
     }
   ],
   "addedAt": "2026-11-10",
-  "verifiedAt": "2026-11-21"
+  "verifiedAt": "2026-12-18"
 }

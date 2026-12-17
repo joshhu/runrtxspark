@@ -1,0 +1,44 @@
+{
+  "id": "iqiyi",
+  "name": "爱奇艺 (iQIYI)",
+  "vendor": "爱奇艺 (iQIYI)",
+  "category": "utility",
+  "status": "native",
+  "scope": "windows-on-arm",
+  "maturity": "stable",
+  "confidence": "medium",
+  "version": "12.12.5.890+",
+  "homepage": "https://www.iqiyi.com/",
+  "aliases": [
+    "愛奇藝",
+    "爱奇艺",
+    "iQIYI",
+    "爱奇艺UWP"
+  ],
+  "summary": {
+    "en": "Linaro's Works on WoA record lists the iQIYI desktop client (12.12.5.890) as native on Arm, and the Microsoft Store UWP edition ships an arm64 package.",
+    "zh-TW": "Linaro 的 Works on WoA 紀錄把愛奇藝桌面版（12.12.5.890）列為 Arm 原生；微軟商店的 UWP 版也提供 arm64 套件。"
+  },
+  "caveats": [
+    {
+      "en": "The sources do not say it was run on RTX Spark. Streaming of some titles depends on region and account, and the Store manifest only shows that an arm64 package exists, not how well it runs.",
+      "zh-TW": "來源沒有提到在 RTX Spark 上實測。部分片源依地區與帳號而異；商店資訊只能證明有 arm64 套件，不代表執行表現。"
+    }
+  ],
+  "evidence": [
+    {
+      "url": "https://raw.githubusercontent.com/Linaro/works-on-woa/staging/src/data/content/projects.json",
+      "type": "aggregator",
+      "checked": "2026-12-18",
+      "title": "Linaro Works on WoA：爱奇艺 (iQIYI) 12.12.5.890 native；UWP 12.9.1 native"
+    },
+    {
+      "url": "https://apps.microsoft.com/detail/9nblggh5wxnw",
+      "title": "微軟商店 9NBLGGH5WXNW 套件資訊（Installers 含 arm64）",
+      "type": "vendor",
+      "checked": "2026-12-18"
+    }
+  ],
+  "addedAt": "2026-12-18",
+  "verifiedAt": "2026-12-18"
+}

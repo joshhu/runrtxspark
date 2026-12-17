@@ -1,0 +1,38 @@
+{
+  "id": "alipay-security-control",
+  "name": "支付宝安全控件 (Alipay Security Control)",
+  "vendor": "支付宝支付科技有限公司 (Alipay)",
+  "category": "utility",
+  "status": "prism",
+  "scope": "windows-on-arm",
+  "maturity": "stable",
+  "confidence": "low",
+  "version": "x86/x64 5.1.0.375",
+  "homepage": "https://110.alipay.com/sc/aliedit/intro.htm",
+  "aliases": [
+    "支付寶安全控件",
+    "支付宝安全控件",
+    "Alipay Security Control",
+    "aliedit"
+  ],
+  "summary": {
+    "en": "Linaro's Works on WoA record lists the Alipay Security Control (5.1.0.375, the browser password-entry plug-in) as working under emulation on Windows on Arm.",
+    "zh-TW": "Linaro 的 Works on WoA 紀錄指出，支付寶安全控件（5.1.0.375，瀏覽器密碼輸入元件）在 Windows on Arm 上以模擬方式可以運作。"
+  },
+  "caveats": [
+    {
+      "en": "Based on one aggregator record; the vendor page could not be read from this network. It is an x86/x64 build with no Arm64 version, and browser support for the plug-in may vary.",
+      "zh-TW": "僅依單一彙整紀錄，這次無法讀取原廠頁面。它是 x86/x64 版本，沒有 Arm64 版，瀏覽器支援情形可能不同。"
+    }
+  ],
+  "evidence": [
+    {
+      "url": "https://raw.githubusercontent.com/Linaro/works-on-woa/staging/src/data/content/projects.json",
+      "type": "aggregator",
+      "checked": "2026-12-18",
+      "title": "Linaro Works on WoA：支付宝安全控件 5.1.0.375 emulation，compatibility yes（Qualcomm 驗證）"
+    }
+  ],
+  "addedAt": "2026-12-18",
+  "verifiedAt": "2026-12-18"
+}

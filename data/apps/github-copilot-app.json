@@ -1,0 +1,32 @@
+{
+  "id": "github-copilot-app",
+  "name": "GitHub Copilot",
+  "vendor": "GitHub, Inc.",
+  "category": "developer",
+  "status": "native",
+  "scope": "windows-on-arm",
+  "maturity": "stable",
+  "confidence": "medium",
+  "version": "1.8.0",
+  "homepage": "https://github.com/github/app",
+  "summary": {
+    "en": "GitHub Copilot desktop app. The winget manifest lists arm64 setup and MSI installers.",
+    "zh-TW": "GitHub Copilot 桌面應用程式，winget 清單提供 arm64 安裝程式與 MSI。"
+  },
+  "caveats": [
+    {
+      "en": "Source covers Windows on Arm in general; RTX Spark was not tested.",
+      "zh-TW": "來源涵蓋一般 Windows on Arm，未針對 RTX Spark 測試。"
+    }
+  ],
+  "evidence": [
+    {
+      "url": "https://raw.githubusercontent.com/microsoft/winget-pkgs/master/manifests/g/GitHub/CopilotApp/1.8.0/GitHub.CopilotApp.installer.yaml",
+      "title": "winget manifest 1.8.0: GitHub-Copilot-windows-arm64-setup.exe and .msi",
+      "type": "release",
+      "checked": "2026-12-18"
+    }
+  ],
+  "addedAt": "2026-12-18",
+  "verifiedAt": "2026-12-18"
+}

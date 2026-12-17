@@ -24,9 +24,9 @@
       "url": "https://github.com/LGCMcn/pyarrow-windows-arm64-cuda",
       "title": "README: PyArrow 26.0.1 Windows ARM64 CUDA build, tested on RTX Spark N1X",
       "type": "community",
-      "checked": "2026-11-22"
+      "checked": "2026-12-18"
     }
   ],
   "addedAt": "2026-11-22",
-  "verifiedAt": "2026-11-22"
+  "verifiedAt": "2026-12-18"
 }

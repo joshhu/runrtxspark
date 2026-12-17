@@ -1,0 +1,32 @@
+{
+  "id": "vassal",
+  "name": "VASSAL",
+  "vendor": "vassalengine.org",
+  "category": "game",
+  "status": "native",
+  "scope": "windows-on-arm",
+  "maturity": "stable",
+  "confidence": "medium",
+  "version": "3.8.4",
+  "homepage": "https://vassalengine.org",
+  "summary": {
+    "en": "Board game engine. The winget manifest lists a windows-aarch64 installer.",
+    "zh-TW": "桌上遊戲引擎，winget 清單提供 windows-aarch64 安裝程式。"
+  },
+  "caveats": [
+    {
+      "en": "Source covers Windows on Arm in general; RTX Spark was not tested.",
+      "zh-TW": "來源涵蓋一般 Windows on Arm，未針對 RTX Spark 測試。"
+    }
+  ],
+  "evidence": [
+    {
+      "url": "https://raw.githubusercontent.com/microsoft/winget-pkgs/master/manifests/v/vassalengine/VASSAL/3.8.4/vassalengine.VASSAL.installer.yaml",
+      "title": "winget manifest 3.8.4: VASSAL-3.8.4-windows-aarch64.exe",
+      "type": "release",
+      "checked": "2026-12-18"
+    }
+  ],
+  "addedAt": "2026-12-18",
+  "verifiedAt": "2026-12-18"
+}

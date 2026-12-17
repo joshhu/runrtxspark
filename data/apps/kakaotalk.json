@@ -7,7 +7,7 @@
   "scope": "windows-on-arm",
   "maturity": "stable",
   "confidence": "medium",
-  "version": "x64 26.8.1",
+  "version": "x64 26.11.0",
   "homepage": "https://www.kakaocorp.com",
   "aliases": [
     "카카오톡",
@@ -19,7 +19,7 @@
   },
   "caveats": [
     {
-      "en": "No Arm64 build is listed. Linaro's catalog records it as working under emulation, but I did not test it on RTX Spark.",
+      "en": "No Arm64 build is listed in the Store manifest (x64 only). Linaro's catalog records it as working under emulation, but I did not test it on RTX Spark.",
       "zh-TW": "Store 未列出 Arm64 版本。Linaro 目錄記錄為轉譯可運作，但未在 RTX Spark 上實測。"
     },
     {
@@ -30,11 +30,11 @@
   "evidence": [
     {
       "url": "https://storeedgefd.dsx.mp.microsoft.com/v9.0/packageManifests/XP9K178L5G0JQ0?Market=US&Locale=en-US",
-      "title": "Microsoft Store package manifest: 카카오톡 26.8.1.5315 (x64, x86 only)",
+      "title": "Microsoft Store package manifest: 카카오톡 (installers: x64 only, KakaoTalk_Setup.exe 26.11.0)",
       "type": "release",
-      "checked": "2026-11-11"
+      "checked": "2026-12-18"
     }
   ],
   "addedAt": "2026-11-04",
-  "verifiedAt": "2026-11-11"
+  "verifiedAt": "2026-12-18"
 }

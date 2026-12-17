@@ -1,0 +1,36 @@
+{
+  "id": "winscp",
+  "name": "WinSCP",
+  "vendor": "Martin Prikryl",
+  "category": "utility",
+  "status": "prism",
+  "scope": "windows-on-arm",
+  "maturity": "stable",
+  "confidence": "low",
+  "version": "x64 6.1.2",
+  "homepage": "https://winscp.net",
+  "summary": {
+    "en": "SFTP, FTP and SCP client. Linaro's Works on WoA lists it as running under emulation.",
+    "zh-TW": "SFTP、FTP 與 SCP 用戶端，Linaro Works on WoA 記錄為以模擬方式執行。"
+  },
+  "caveats": [
+    {
+      "en": "Source covers Windows on Arm in general; RTX Spark was not tested.",
+      "zh-TW": "來源涵蓋一般 Windows on Arm，未針對 RTX Spark 測試。"
+    },
+    {
+      "en": "Based on one Linaro record from 2026-03-02 for version 6.1.2; newer versions were not checked.",
+      "zh-TW": "僅依 Linaro 於 2026-03-02 對 6.1.2 版的一筆記錄，未確認較新版本。"
+    }
+  ],
+  "evidence": [
+    {
+      "url": "https://worksonwoa.com/en/applications/winscp/",
+      "title": "Works on WoA: WinSCP (6.1.2, emulation)",
+      "type": "aggregator",
+      "checked": "2026-12-18"
+    }
+  ],
+  "addedAt": "2026-12-18",
+  "verifiedAt": "2026-12-18"
+}

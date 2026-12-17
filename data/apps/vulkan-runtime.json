@@ -1,0 +1,36 @@
+{
+  "id": "vulkan-runtime",
+  "name": "Vulkan Runtime",
+  "vendor": "LunarG Inc.",
+  "category": "utility",
+  "status": "native",
+  "scope": "windows-on-arm",
+  "maturity": "stable",
+  "confidence": "medium",
+  "version": "1.4.370.0",
+  "homepage": "https://vulkan.lunarg.com",
+  "summary": {
+    "en": "Vulkan loader runtime for Windows. The winget manifest lists a native Arm64 installer.",
+    "zh-TW": "Windows 版 Vulkan 載入器執行階段，winget 清單提供原生 Arm64 安裝程式。"
+  },
+  "caveats": [
+    {
+      "en": "Source covers Windows on Arm in general; RTX Spark was not tested.",
+      "zh-TW": "來源涵蓋一般 Windows on Arm，未針對 RTX Spark 測試。"
+    },
+    {
+      "en": "Having a Vulkan loader does not mean the installed GPU driver exposes Vulkan; this was not checked on RTX Spark.",
+      "zh-TW": "有 Vulkan 載入器不代表已安裝的 GPU 驅動程式支援 Vulkan，未在 RTX Spark 上確認。"
+    }
+  ],
+  "evidence": [
+    {
+      "url": "https://raw.githubusercontent.com/microsoft/winget-pkgs/master/manifests/k/KhronosGroup/VulkanRT/1.4.370.0/KhronosGroup.VulkanRT.installer.yaml",
+      "title": "winget manifest 1.4.370.0: VulkanRT-ARM64 installer",
+      "type": "release",
+      "checked": "2026-12-18"
+    }
+  ],
+  "addedAt": "2026-12-18",
+  "verifiedAt": "2026-12-18"
+}

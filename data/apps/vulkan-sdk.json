@@ -1,0 +1,38 @@
+{
+  "id": "vulkan-sdk",
+  "name": "Vulkan SDK",
+  "vendor": "LunarG Inc.",
+  "category": "developer",
+  "status": "native",
+  "scope": "windows-on-arm",
+  "maturity": "stable",
+  "confidence": "medium",
+  "version": "1.4.370.0",
+  "homepage": "https://vulkan.lunarg.com/sdk/home#windows",
+  "summary": {
+    "en": "Vulkan development kit. The winget manifest lists a native Arm64 installer, and Linaro records a native build.",
+    "zh-TW": "Vulkan 開發套件，winget 清單提供原生 Arm64 安裝程式，Linaro 也記錄為原生。"
+  },
+  "caveats": [
+    {
+      "en": "Source covers Windows on Arm in general; RTX Spark was not tested.",
+      "zh-TW": "來源涵蓋一般 Windows on Arm，未針對 RTX Spark 測試。"
+    }
+  ],
+  "evidence": [
+    {
+      "url": "https://raw.githubusercontent.com/microsoft/winget-pkgs/master/manifests/k/KhronosGroup/VulkanSDK/1.4.370.0/KhronosGroup.VulkanSDK.installer.yaml",
+      "title": "winget manifest 1.4.370.0: vulkansdk-windows-ARM64 installer",
+      "type": "release",
+      "checked": "2026-12-18"
+    },
+    {
+      "url": "https://worksonwoa.com/en/applications/vulkansdk/",
+      "title": "Works on WoA: Vulkan SDK (1.3.290.0+ native)",
+      "type": "aggregator",
+      "checked": "2026-12-18"
+    }
+  ],
+  "addedAt": "2026-12-18",
+  "verifiedAt": "2026-12-18"
+}

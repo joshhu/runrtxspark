@@ -1,0 +1,38 @@
+{
+  "id": "tencent-foxmail",
+  "name": "Foxmail (腾讯)",
+  "vendor": "腾讯 (Tencent)",
+  "category": "communication",
+  "status": "prism",
+  "scope": "windows-on-arm",
+  "maturity": "stable",
+  "confidence": "medium",
+  "version": "x64 7.2.25.331",
+  "homepage": "https://www.foxmail.com/",
+  "aliases": [
+    "Foxmail",
+    "腾讯火狐",
+    "騰訊 Foxmail",
+    "狐狸郵件"
+  ],
+  "summary": {
+    "en": "Linaro's Works on WoA record lists Foxmail 7.2.25.331 as working under emulation on Windows on Arm, validated by both Qualcomm and NVIDIA.",
+    "zh-TW": "Linaro 的 Works on WoA 紀錄指出 Foxmail 7.2.25.331 在 Windows on Arm 上以模擬方式可以運作，並經 Qualcomm 與 NVIDIA 驗證。"
+  },
+  "caveats": [
+    {
+      "en": "The vendor page could not be read from this network, and no native Arm64 build is documented. The Linaro record does not give test details, so the scope is kept at Windows on Arm.",
+      "zh-TW": "這次無法讀取原廠頁面，也沒有文件說明有原生 Arm64 版。Linaro 紀錄沒有測試細節，因此範圍維持為 Windows on Arm。"
+    }
+  ],
+  "evidence": [
+    {
+      "url": "https://raw.githubusercontent.com/Linaro/works-on-woa/staging/src/data/content/projects.json",
+      "type": "aggregator",
+      "checked": "2026-12-18",
+      "title": "Linaro Works on WoA：Foxmail 7.2.25.331 emulation，compatibility yes（qualcomm, nvidia）"
+    }
+  ],
+  "addedAt": "2026-12-18",
+  "verifiedAt": "2026-12-18"
+}

@@ -1,0 +1,36 @@
+{
+  "id": "notepad4",
+  "name": "Notepad4",
+  "vendor": "Zufu Liu",
+  "category": "utility",
+  "status": "native",
+  "scope": "windows-on-arm",
+  "maturity": "community",
+  "confidence": "medium",
+  "version": "26.12r6496",
+  "homepage": "https://github.com/zufuliu/notepad4",
+  "summary": {
+    "en": "Lightweight, fast Notepad-style text and code editor. The winget manifest lists ARM64 zip builds.",
+    "zh-TW": "輕量快速的記事本風格文字與程式碼編輯器，winget 清單提供 ARM64 zip 版本。"
+  },
+  "caveats": [
+    {
+      "en": "Source covers Windows on Arm in general; RTX Spark was not tested.",
+      "zh-TW": "來源涵蓋一般 Windows on Arm，未針對 RTX Spark 測試。"
+    },
+    {
+      "en": "Community project; the Arm64 zip is a portable build.",
+      "zh-TW": "社群專案；Arm64 為免安裝 zip 版本。"
+    }
+  ],
+  "evidence": [
+    {
+      "url": "https://raw.githubusercontent.com/microsoft/winget-pkgs/master/manifests/z/zufuliu/notepad4/26.12r6496/zufuliu.notepad4.installer.yaml",
+      "title": "winget manifest 26.12r6496: Notepad4_HD_en_ARM64 zip",
+      "type": "release",
+      "checked": "2026-12-18"
+    }
+  ],
+  "addedAt": "2026-12-18",
+  "verifiedAt": "2026-12-18"
+}

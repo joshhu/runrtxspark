@@ -7,7 +7,7 @@
   "scope": "windows-on-arm",
   "maturity": "stable",
   "confidence": "medium",
-  "version": "3.4.0.4650",
+  "version": "3.5.0.5259",
   "homepage": "https://www.elgato.com/s/downloads",
   "summary": {
     "en": "Elgato audio mixing app for streamers with a separate arm64 MSIX package.",
@@ -25,12 +25,12 @@
   ],
   "evidence": [
     {
-      "url": "https://raw.githubusercontent.com/microsoft/winget-pkgs/master/manifests/e/Elgato/WaveLink/3.4.0.4650/Elgato.WaveLink.installer.yaml",
-      "title": "winget manifest 3.4.0.4650: Elgato.WaveLink_3.4.0.4650_arm64.msix",
+      "url": "https://raw.githubusercontent.com/microsoft/winget-pkgs/master/manifests/e/Elgato/WaveLink/3.5.0.5259/Elgato.WaveLink.installer.yaml",
+      "title": "winget manifest 3.5.0.5259: Elgato.WaveLink_3.5.0.5259_arm64.msix",
       "type": "release",
-      "checked": "2026-11-24"
+      "checked": "2026-12-18"
     }
   ],
   "addedAt": "2026-11-12",
-  "verifiedAt": "2026-11-24"
+  "verifiedAt": "2026-12-18"
 }

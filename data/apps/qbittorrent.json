@@ -1,0 +1,36 @@
+{
+  "id": "qbittorrent",
+  "name": "qBittorrent",
+  "vendor": "The qBittorrent project",
+  "category": "utility",
+  "status": "prism",
+  "scope": "windows-on-arm",
+  "maturity": "stable",
+  "confidence": "low",
+  "version": "x64 4.5.2",
+  "homepage": "https://www.qbittorrent.org",
+  "summary": {
+    "en": "BitTorrent client. Linaro's Works on WoA lists it as running under emulation.",
+    "zh-TW": "BitTorrent 用戶端，Linaro Works on WoA 記錄為以模擬方式執行。"
+  },
+  "caveats": [
+    {
+      "en": "Source covers Windows on Arm in general; RTX Spark was not tested.",
+      "zh-TW": "來源涵蓋一般 Windows on Arm，未針對 RTX Spark 測試。"
+    },
+    {
+      "en": "Based on one Linaro record from 2026-03-02 for version 4.5.2; newer versions were not checked.",
+      "zh-TW": "僅依 Linaro 於 2026-03-02 對 4.5.2 版的一筆記錄，未確認較新版本。"
+    }
+  ],
+  "evidence": [
+    {
+      "url": "https://worksonwoa.com/en/applications/qbittorrent/",
+      "title": "Works on WoA: qBittorrent (4.5.2, emulation)",
+      "type": "aggregator",
+      "checked": "2026-12-18"
+    }
+  ],
+  "addedAt": "2026-12-18",
+  "verifiedAt": "2026-12-18"
+}

@@ -12,11 +12,11 @@
   "evidence": [
     {
       "url": "https://github.com/microsoft/winget-pkgs/tree/master/manifests/o/Obsidian/Obsidian",
-      "title": "winget manifest: Obsidian",
+      "title": "winget manifest: Obsidian 1.15.1 (arm64 installer listed)",
       "type": "release",
-      "checked": "2026-11-22"
+      "checked": "2026-12-18"
     }
   ],
   "addedAt": "2026-10-31",
-  "verifiedAt": "2026-11-22"
+  "verifiedAt": "2026-12-18"
 }
