@@ -31,9 +31,9 @@
       "url": "https://raw.githubusercontent.com/microsoft/winget-pkgs/master/manifests/b/BurntSushi/ripgrep/MSVC/16.0.0/BurntSushi.ripgrep.MSVC.installer.yaml",
       "title": "winget manifest 16.0.0: ripgrep-16.0.0-aarch64-pc-windows-msvc.zip",
       "type": "release",
-      "checked": "2026-11-25"
+      "checked": "2026-12-19"
     }
   ],
   "addedAt": "2026-11-25",
-  "verifiedAt": "2026-11-25"
+  "verifiedAt": "2026-12-19"
 }

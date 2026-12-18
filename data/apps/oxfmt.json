@@ -28,9 +28,9 @@
       "url": "https://raw.githubusercontent.com/microsoft/winget-pkgs/master/manifests/o/oxc-project/oxfmt/0.79.0/oxc-project.oxfmt.installer.yaml",
       "title": "winget manifest 0.79.0: oxfmt-aarch64-pc-windows-msvc.zip",
       "type": "release",
-      "checked": "2026-11-25"
+      "checked": "2026-12-19"
     }
   ],
   "addedAt": "2026-11-25",
-  "verifiedAt": "2026-11-25"
+  "verifiedAt": "2026-12-19"
 }

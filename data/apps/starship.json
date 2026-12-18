@@ -28,9 +28,9 @@
       "url": "https://raw.githubusercontent.com/microsoft/winget-pkgs/master/manifests/s/Starship/Starship/1.27.0/Starship.Starship.installer.yaml",
       "title": "winget manifest 1.27.0: arm64 installer starship-aarch64-pc-windows-msvc.msi",
       "type": "release",
-      "checked": "2026-11-24"
+      "checked": "2026-12-19"
     }
   ],
   "addedAt": "2026-11-24",
-  "verifiedAt": "2026-11-24"
+  "verifiedAt": "2026-12-19"
 }

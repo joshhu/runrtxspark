@@ -28,9 +28,9 @@
       "url": "https://raw.githubusercontent.com/microsoft/winget-pkgs/master/manifests/c/Carvel/ytt/0.56.0/Carvel.ytt.installer.yaml",
       "title": "winget manifest 0.56.0: ytt-windows-arm64.exe",
       "type": "release",
-      "checked": "2026-11-25"
+      "checked": "2026-12-19"
     }
   ],
   "addedAt": "2026-11-25",
-  "verifiedAt": "2026-11-25"
+  "verifiedAt": "2026-12-19"
 }

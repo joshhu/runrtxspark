@@ -35,9 +35,9 @@
       "url": "https://raw.githubusercontent.com/microsoft/winget-pkgs/master/manifests/p/PrivateInternetAccess/PrivateInternetAccess/3.8.0+08539/PrivateInternetAccess.PrivateInternetAccess.installer.yaml",
       "title": "winget manifest 3.8.0+08539: pia-windows-arm64-3.8-08539.exe",
       "type": "release",
-      "checked": "2026-11-25"
+      "checked": "2026-12-19"
     }
   ],
   "addedAt": "2026-11-25",
-  "verifiedAt": "2026-11-25"
+  "verifiedAt": "2026-12-19"
 }

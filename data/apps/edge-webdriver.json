@@ -7,7 +7,7 @@
   "scope": "windows-on-arm",
   "maturity": "stable",
   "confidence": "medium",
-  "version": "158.0.4370.61",
+  "version": "159.0.4402.70",
   "homepage": "https://developer.microsoft.com/microsoft-edge/tools/webdriver/",
   "summary": {
     "en": "WebDriver for browser automation with Edge. The winget manifest lists edgedriver_arm64.zip.",
@@ -21,12 +21,12 @@
   ],
   "evidence": [
     {
-      "url": "https://raw.githubusercontent.com/microsoft/winget-pkgs/master/manifests/m/Microsoft/EdgeDriver/158.0.4370.61/Microsoft.EdgeDriver.installer.yaml",
-      "title": "winget manifest 158.0.4370.61: edgedriver_arm64.zip",
+      "url": "https://raw.githubusercontent.com/microsoft/winget-pkgs/master/manifests/m/Microsoft/EdgeDriver/159.0.4402.70/Microsoft.EdgeDriver.installer.yaml",
+      "title": "winget manifest 159.0.4402.70: edgedriver_arm64.zip",
       "type": "release",
-      "checked": "2026-12-06"
+      "checked": "2026-12-19"
     }
   ],
   "addedAt": "2026-12-06",
-  "verifiedAt": "2026-12-06"
+  "verifiedAt": "2026-12-19"
 }

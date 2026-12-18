@@ -1,0 +1,36 @@
+{
+  "id": "mingit",
+  "name": "MinGit",
+  "vendor": "Git for Windows",
+  "category": "developer",
+  "status": "native",
+  "scope": "windows-on-arm",
+  "maturity": "stable",
+  "confidence": "medium",
+  "version": "2.56.1.2",
+  "homepage": "https://github.com/git-for-windows/git",
+  "summary": {
+    "en": "Minimal Git for Windows bundle for embedding in other tools; the release ships an arm64 zip.",
+    "zh-TW": "供其他工具內嵌使用的精簡版 Git for Windows；發行版提供 arm64 壓縮檔。"
+  },
+  "caveats": [
+    {
+      "en": "Source covers Windows on Arm in general; RTX Spark was not tested.",
+      "zh-TW": "來源涵蓋一般 Windows on Arm，未針對 RTX Spark 測試。"
+    },
+    {
+      "en": "Only the installer architecture in the winget manifest was confirmed; runtime behavior is untested.",
+      "zh-TW": "只確認了 winget 資訊清單中的安裝檔架構，執行行為尚未驗證。"
+    }
+  ],
+  "evidence": [
+    {
+      "url": "https://raw.githubusercontent.com/microsoft/winget-pkgs/master/manifests/g/Git/MinGit/2.56.1.2/Git.MinGit.installer.yaml",
+      "title": "winget manifest 2.56.1.2: MinGit-2.56.1.2-arm64.zip",
+      "type": "release",
+      "checked": "2026-12-19"
+    }
+  ],
+  "addedAt": "2026-12-19",
+  "verifiedAt": "2026-12-19"
+}

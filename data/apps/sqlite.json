@@ -28,9 +28,9 @@
       "url": "https://raw.githubusercontent.com/microsoft/winget-pkgs/master/manifests/s/SQLite/SQLite/3.54.0/SQLite.SQLite.installer.yaml",
       "title": "winget manifest 3.54.0: sqlite-tools-win-arm64-3540000.zip (released 2026-10-09)",
       "type": "release",
-      "checked": "2026-11-26"
+      "checked": "2026-12-19"
     }
   ],
   "addedAt": "2026-11-26",
-  "verifiedAt": "2026-11-26"
+  "verifiedAt": "2026-12-19"
 }

@@ -1,0 +1,39 @@
+{
+  "id": "youdao-dict",
+  "name": "Youdao Dict (有道词典)",
+  "vendor": "NetEase",
+  "category": "productivity",
+  "status": "native",
+  "scope": "windows-on-arm",
+  "maturity": "stable",
+  "confidence": "low",
+  "homepage": "https://cidian.youdao.com/",
+  "aliases": [
+    "有道词典",
+    "有道詞典"
+  ],
+  "summary": {
+    "en": "Chinese–English dictionary app from NetEase. Linaro lists a native Arm64 build, validated by NVIDIA.",
+    "zh-TW": "網易有道的中英辭典程式。Linaro 列為原生 Arm64 版本，並經 NVIDIA 驗證。"
+  },
+  "caveats": [
+    {
+      "en": "Source covers Windows on Arm in general; RTX Spark was not tested.",
+      "zh-TW": "來源涵蓋一般 Windows on Arm，未針對 RTX Spark 測試。"
+    },
+    {
+      "en": "Vendor page could not be read from this environment; the result rests on the Linaro catalog alone.",
+      "zh-TW": "此環境無法讀取原廠頁面，結果僅依據 Linaro 目錄。"
+    }
+  ],
+  "evidence": [
+    {
+      "url": "https://raw.githubusercontent.com/Linaro/works-on-woa/staging/src/data/content/projects.json",
+      "type": "aggregator",
+      "checked": "2026-12-19",
+      "title": "Linaro Works on WoA catalog: youdao-dict (native, NVIDIA-validated)"
+    }
+  ],
+  "addedAt": "2026-12-19",
+  "verifiedAt": "2026-12-19"
+}

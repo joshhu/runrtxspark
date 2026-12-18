@@ -1,0 +1,36 @@
+{
+  "id": "webview2-runtime",
+  "name": "Microsoft Edge WebView2 Runtime",
+  "vendor": "Microsoft",
+  "category": "developer",
+  "status": "native",
+  "scope": "windows-on-arm",
+  "maturity": "stable",
+  "confidence": "medium",
+  "version": "159.0.4402.70",
+  "homepage": "https://developer.microsoft.com/microsoft-edge/webview2/",
+  "summary": {
+    "en": "Runtime that many desktop apps use to show web content; the winget manifest lists an ARM64 installer.",
+    "zh-TW": "許多桌面應用程式用來顯示網頁內容的執行階段；winget 資訊清單列有 ARM64 安裝檔。"
+  },
+  "caveats": [
+    {
+      "en": "Source covers Windows on Arm in general; RTX Spark was not tested.",
+      "zh-TW": "來源涵蓋一般 Windows on Arm，未針對 RTX Spark 測試。"
+    },
+    {
+      "en": "Only the installer architecture in the winget manifest was confirmed; runtime behavior is untested.",
+      "zh-TW": "只確認了 winget 資訊清單中的安裝檔架構，執行行為尚未驗證。"
+    }
+  ],
+  "evidence": [
+    {
+      "url": "https://raw.githubusercontent.com/microsoft/winget-pkgs/master/manifests/m/Microsoft/EdgeWebView2Runtime/159.0.4402.70/Microsoft.EdgeWebView2Runtime.installer.yaml",
+      "title": "winget manifest 159.0.4402.70: MicrosoftEdgeWebView2RuntimeInstallerARM64.exe",
+      "type": "release",
+      "checked": "2026-12-19"
+    }
+  ],
+  "addedAt": "2026-12-19",
+  "verifiedAt": "2026-12-19"
+}
