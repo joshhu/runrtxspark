@@ -1,0 +1,32 @@
+{
+  "id": "marktext",
+  "name": "MarkText",
+  "vendor": "MarkText",
+  "category": "productivity",
+  "status": "native",
+  "scope": "windows-on-arm",
+  "maturity": "stable",
+  "confidence": "medium",
+  "version": "0.24.0",
+  "homepage": "https://github.com/marktext/marktext",
+  "summary": {
+    "en": "Markdown editor. The release lists a win-arm64 setup installer.",
+    "zh-TW": "Markdown 編輯器。釋出版本列有 win-arm64 安裝程式。"
+  },
+  "caveats": [
+    {
+      "en": "Source covers Windows on Arm in general; RTX Spark was not tested.",
+      "zh-TW": "來源涵蓋一般 Windows on Arm，未針對 RTX Spark 測試。"
+    }
+  ],
+  "evidence": [
+    {
+      "url": "https://raw.githubusercontent.com/microsoft/winget-pkgs/master/manifests/m/MarkText/MarkText/0.24.0/MarkText.MarkText.installer.yaml",
+      "title": "winget manifest 0.24.0: marktext-win-arm64-0.24.0-setup.exe (released 2026-12-01)",
+      "type": "release",
+      "checked": "2026-12-20"
+    }
+  ],
+  "addedAt": "2026-12-20",
+  "verifiedAt": "2026-12-20"
+}

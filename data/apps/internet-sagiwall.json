@@ -1,0 +1,43 @@
+{
+  "id": "internet-sagiwall",
+  "name": "Internet SagiWall",
+  "vendor": "SagiWall (sagiwall.jp)",
+  "category": "utility",
+  "status": "prism",
+  "scope": "windows-on-arm",
+  "maturity": "stable",
+  "confidence": "low",
+  "version": "x64 5.0.0",
+  "homepage": "https://www.sagiwall.jp",
+  "aliases": [
+    "詐欺ウォール"
+  ],
+  "summary": {
+    "en": "Japanese anti-fraud security software (詐欺ウォール). Linaro's Works on WoA data lists the x64 build as working under emulation.",
+    "zh-TW": "日本的防詐騙資安軟體（詐欺ウォール）。Linaro 的 Works on WoA 資料列為 x64 版在模擬下可運作。"
+  },
+  "caveats": [
+    {
+      "en": "Source covers Windows on Arm in general; RTX Spark was not tested.",
+      "zh-TW": "來源涵蓋一般 Windows on Arm，未針對 RTX Spark 測試。"
+    },
+    {
+      "en": "Vendor page could not be read from this environment; the result rests on the Linaro catalog alone.",
+      "zh-TW": "此環境無法讀取原廠頁面，結果僅依據 Linaro 目錄。"
+    },
+    {
+      "en": "Security software that installs drivers or filters may behave differently; only the Linaro result was checked.",
+      "zh-TW": "安裝驅動程式或網路過濾的資安軟體行為可能不同，僅確認 Linaro 的結果。"
+    }
+  ],
+  "evidence": [
+    {
+      "url": "https://raw.githubusercontent.com/Linaro/works-on-woa/staging/src/data/content/projects.json",
+      "title": "Linaro Works on WoA catalog: internetsagiwall (emulation, 5.0.0, last updated 2026-09-29)",
+      "type": "aggregator",
+      "checked": "2026-12-20"
+    }
+  ],
+  "addedAt": "2026-12-20",
+  "verifiedAt": "2026-12-20"
+}

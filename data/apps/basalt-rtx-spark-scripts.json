@@ -1,0 +1,36 @@
+{
+  "id": "basalt-rtx-spark-scripts",
+  "name": "Basalt RTX Spark Scripts",
+  "vendor": "eavictor",
+  "category": "ai",
+  "status": "native",
+  "scope": "rtx-spark",
+  "maturity": "community",
+  "confidence": "low",
+  "version": "no release",
+  "homepage": "https://github.com/eavictor/Basalt-RTX-Spark-Scripts",
+  "summary": {
+    "en": "Community batch scripts that install the Basalt inference engine, download models and start a local server on an RTX Spark under Windows on Arm; the installer picks Basalt's windows-arm64 zip (Traditional Chinese guide).",
+    "zh-TW": "社群提供的批次檔，可在 Windows on Arm 的 RTX Spark 上安裝 Basalt 推論引擎、下載模型並啟動本機伺服器；安裝程式會選用 Basalt 的 windows-arm64 壓縮檔（繁體中文說明）。"
+  },
+  "caveats": [
+    {
+      "en": "Self-reported by one developer; the README gives memory figures taken from RTX Spark logs but no formal test matrix, and the repo has no releases.",
+      "zh-TW": "僅為單一開發者自述；README 提供取自 RTX Spark 記錄的記憶體數據，但沒有正式測試矩陣，儲存庫也沒有正式發行版。"
+    },
+    {
+      "en": "The scripts download Basalt, an ARM64 FFmpeg build and NVIDIA cuBLAS at install time. The x64 path is stated as untested.",
+      "zh-TW": "腳本會在安裝時下載 Basalt、ARM64 版 FFmpeg 與 NVIDIA cuBLAS。x64 路徑作者標明未實際測試。"
+    }
+  ],
+  "evidence": [
+    {
+      "url": "https://github.com/eavictor/Basalt-RTX-Spark-Scripts",
+      "title": "README: install, model download and server scripts for Basalt on RTX Spark (Windows on Arm)",
+      "type": "community",
+      "checked": "2026-12-20"
+    }
+  ],
+  "addedAt": "2026-12-20",
+  "verifiedAt": "2026-12-20"
+}

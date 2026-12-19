@@ -32,9 +32,9 @@
       "url": "https://raw.githubusercontent.com/Linaro/works-on-woa/staging/src/data/content/projects.json",
       "title": "Linaro Works on WoA catalog: ahnlab-v3-365-clinic (native, validated by NVIDIA, last updated 2026-09-29)",
       "type": "aggregator",
-      "checked": "2026-11-26"
+      "checked": "2026-12-20"
     }
   ],
   "addedAt": "2026-11-26",
-  "verifiedAt": "2026-11-26"
+  "verifiedAt": "2026-12-20"
 }

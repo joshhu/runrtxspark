@@ -31,9 +31,9 @@
       "url": "https://raw.githubusercontent.com/Linaro/works-on-woa/staging/src/data/content/projects.json",
       "title": "Linaro Works on WoA catalog: hancomofficeviewer (emulation, from 13.0.0.226)",
       "type": "aggregator",
-      "checked": "2026-11-24"
+      "checked": "2026-12-20"
     }
   ],
   "addedAt": "2026-11-24",
-  "verifiedAt": "2026-11-24"
+  "verifiedAt": "2026-12-20"
 }

@@ -1,0 +1,36 @@
+{
+  "id": "tortoisesvn",
+  "name": "TortoiseSVN",
+  "vendor": "TortoiseSVN",
+  "category": "developer",
+  "status": "native",
+  "scope": "windows-on-arm",
+  "maturity": "stable",
+  "confidence": "medium",
+  "version": "1.15.0.29830",
+  "homepage": "https://tortoisesvn.net",
+  "summary": {
+    "en": "Subversion client that integrates with Windows Explorer. The winget manifest lists an ARM64 MSI.",
+    "zh-TW": "整合於檔案總管的 Subversion 用戶端。winget 資訊清單列有 ARM64 MSI 安裝檔。"
+  },
+  "caveats": [
+    {
+      "en": "Source covers Windows on Arm in general; RTX Spark was not tested.",
+      "zh-TW": "來源涵蓋一般 Windows on Arm，未針對 RTX Spark 測試。"
+    },
+    {
+      "en": "Shell-extension behaviour in Explorer on Arm64 was not tested here; only the existence of the ARM64 installer was checked.",
+      "zh-TW": "未實測檔案總管中的殼層擴充功能，僅確認有 ARM64 安裝檔。"
+    }
+  ],
+  "evidence": [
+    {
+      "url": "https://raw.githubusercontent.com/microsoft/winget-pkgs/master/manifests/t/TortoiseSVN/TortoiseSVN/1.15.0.29830/TortoiseSVN.TortoiseSVN.installer.yaml",
+      "title": "winget manifest 1.15.0.29830: TortoiseSVN-1.15.0.29830-ARM64 MSI (released 2026-10-08)",
+      "type": "release",
+      "checked": "2026-12-20"
+    }
+  ],
+  "addedAt": "2026-12-20",
+  "verifiedAt": "2026-12-20"
+}

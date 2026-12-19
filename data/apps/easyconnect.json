@@ -1,0 +1,40 @@
+{
+  "id": "easyconnect",
+  "name": "EasyConnect",
+  "vendor": "Sangfor Technologies",
+  "category": "utility",
+  "status": "native",
+  "scope": "windows-on-arm",
+  "maturity": "stable",
+  "confidence": "low",
+  "version": "7.6.7.201+",
+  "homepage": "https://www.sangfor.com",
+  "summary": {
+    "en": "Corporate SSL VPN client from Sangfor, common on Chinese enterprise networks. Linaro's Works on WoA data lists it as native Arm64, validated by Qualcomm and NVIDIA.",
+    "zh-TW": "深信服的企業 SSL VPN 用戶端，常見於中國企業網路。Linaro 的 Works on WoA 資料列為原生 Arm64，並經 Qualcomm 與 NVIDIA 驗證。"
+  },
+  "caveats": [
+    {
+      "en": "Source covers Windows on Arm in general; RTX Spark was not tested.",
+      "zh-TW": "來源涵蓋一般 Windows on Arm，未針對 RTX Spark 測試。"
+    },
+    {
+      "en": "Vendor page could not be read from this environment; the result rests on the Linaro catalog alone.",
+      "zh-TW": "此環境無法讀取原廠頁面，結果僅依據 Linaro 目錄。"
+    },
+    {
+      "en": "VPN and network drivers depend on the server side and were not tested here.",
+      "zh-TW": "VPN 與網路驅動程式取決於伺服器端，此處未實測。"
+    }
+  ],
+  "evidence": [
+    {
+      "url": "https://raw.githubusercontent.com/Linaro/works-on-woa/staging/src/data/content/projects.json",
+      "title": "Linaro Works on WoA catalog: easyconnect (native, from 7.6.7.201, last updated 2026-09-29)",
+      "type": "aggregator",
+      "checked": "2026-12-20"
+    }
+  ],
+  "addedAt": "2026-12-20",
+  "verifiedAt": "2026-12-20"
+}

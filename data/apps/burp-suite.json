@@ -1,0 +1,35 @@
+{
+  "id": "burp-suite",
+  "name": "Burp Suite",
+  "vendor": "PortSwigger",
+  "category": "developer",
+  "status": "native",
+  "scope": "windows-on-arm",
+  "maturity": "stable",
+  "confidence": "medium",
+  "version": "2026.12.4",
+  "homepage": "https://portswigger.net/burp",
+  "aliases": [
+    "Burp"
+  ],
+  "summary": {
+    "en": "Web security testing toolkit. The winget manifest lists a separate Windows Arm64 installer next to the x64 one.",
+    "zh-TW": "網頁資安測試工具組。winget 資訊清單除 x64 外另列有 Windows Arm64 安裝程式。"
+  },
+  "caveats": [
+    {
+      "en": "Source covers Windows on Arm in general; RTX Spark was not tested.",
+      "zh-TW": "來源涵蓋一般 Windows on Arm，未針對 RTX Spark 測試。"
+    }
+  ],
+  "evidence": [
+    {
+      "url": "https://raw.githubusercontent.com/microsoft/winget-pkgs/master/manifests/p/PortSwigger/BurpSuite/2026.12.4/PortSwigger.BurpSuite.installer.yaml",
+      "title": "winget manifest 2026.12.4: WindowsArm64 installer (released 2026-12-16)",
+      "type": "release",
+      "checked": "2026-12-20"
+    }
+  ],
+  "addedAt": "2026-12-20",
+  "verifiedAt": "2026-12-20"
+}
