@@ -1,0 +1,39 @@
+{
+  "id": "yayoi-payroll",
+  "name": "Yayoi Payroll (弥生給与)",
+  "vendor": "Yayoi",
+  "category": "productivity",
+  "status": "prism",
+  "scope": "windows-on-arm",
+  "maturity": "stable",
+  "confidence": "low",
+  "version": "x64 27.0.1",
+  "homepage": "https://www.yayoi-kk.co.jp/",
+  "aliases": [
+    "弥生給与"
+  ],
+  "summary": {
+    "en": "Japanese payroll software from Yayoi. Linaro records it as running through emulation.",
+    "zh-TW": "弥生的日本薪資管理軟體。Linaro 記錄為透過模擬執行。"
+  },
+  "caveats": [
+    {
+      "en": "Source covers Windows on Arm in general; RTX Spark was not tested.",
+      "zh-TW": "來源涵蓋一般 Windows on Arm，未針對 RTX Spark 測試。"
+    },
+    {
+      "en": "Vendor page could not be read from this environment; the result rests on the Linaro catalog alone.",
+      "zh-TW": "此環境無法讀取原廠頁面，結果僅依據 Linaro 目錄。"
+    }
+  ],
+  "evidence": [
+    {
+      "url": "https://raw.githubusercontent.com/Linaro/works-on-woa/staging/src/data/content/projects.json",
+      "title": "Linaro Works on WoA record: Yayoi Payroll 27.0.1, emulation",
+      "type": "aggregator",
+      "checked": "2026-12-21"
+    }
+  ],
+  "addedAt": "2026-12-21",
+  "verifiedAt": "2026-12-21"
+}

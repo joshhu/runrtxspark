@@ -1,0 +1,32 @@
+{
+  "id": "amazon-prime-video",
+  "name": "Amazon Prime Video",
+  "vendor": "Amazon",
+  "category": "utility",
+  "status": "native",
+  "scope": "windows-on-arm",
+  "maturity": "stable",
+  "confidence": "medium",
+  "version": "1.0.148+",
+  "homepage": "https://apps.microsoft.com/detail/9p6rc76msmmj",
+  "summary": {
+    "en": "Amazon's streaming app for Windows. Linaro lists a native Arm64 build validated by NVIDIA.",
+    "zh-TW": "Amazon 的 Windows 串流影音應用程式。Linaro 列為原生 Arm64 版本，並經 NVIDIA 驗證。"
+  },
+  "caveats": [
+    {
+      "en": "Source covers Windows on Arm in general; RTX Spark was not tested.",
+      "zh-TW": "來源涵蓋一般 Windows on Arm，未針對 RTX Spark 測試。"
+    }
+  ],
+  "evidence": [
+    {
+      "url": "https://raw.githubusercontent.com/Linaro/works-on-woa/staging/src/data/content/projects.json",
+      "title": "Linaro Works on WoA record: Amazon Prime Video 1.0.148.0, native, NVIDIA-validated",
+      "type": "aggregator",
+      "checked": "2026-12-21"
+    }
+  ],
+  "addedAt": "2026-12-21",
+  "verifiedAt": "2026-12-21"
+}

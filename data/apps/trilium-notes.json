@@ -7,7 +7,7 @@
   "scope": "windows-on-arm",
   "maturity": "stable",
   "confidence": "high",
-  "version": "0.107.0+",
+  "version": "0.108.1+",
   "homepage": "https://github.com/TriliumNext/Trilium",
   "summary": {
     "en": "Hierarchical note-taking app with a Windows arm64 installer and zip.",
@@ -21,12 +21,12 @@
   ],
   "evidence": [
     {
-      "url": "https://github.com/TriliumNext/Trilium/releases/expanded_assets/v0.107.0",
-      "title": "TriliumNotes v0.107.0 assets: windows-arm64.exe and .zip",
+      "url": "https://github.com/TriliumNext/Trilium/releases/expanded_assets/v0.108.1",
+      "title": "TriliumNotes v0.108.1 assets: windows-arm64.exe and .zip",
       "type": "release",
-      "checked": "2026-11-25"
+      "checked": "2026-12-21"
     }
   ],
   "addedAt": "2026-11-11",
-  "verifiedAt": "2026-11-25"
+  "verifiedAt": "2026-12-21"
 }

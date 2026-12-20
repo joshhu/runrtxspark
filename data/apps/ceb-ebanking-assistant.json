@@ -1,0 +1,40 @@
+{
+  "id": "ceb-ebanking-assistant",
+  "name": "CEB E-Banking Assistant (光大银行网银助手)",
+  "vendor": "China Everbright Bank",
+  "category": "utility",
+  "status": "prism",
+  "scope": "windows-on-arm",
+  "maturity": "stable",
+  "confidence": "low",
+  "version": "x64 4.0.9",
+  "homepage": "https://www.cebbank.com/site/dzyx/grwsyx/xzzq/index.html",
+  "aliases": [
+    "光大银行网银助手",
+    "光大銀行網銀助手"
+  ],
+  "summary": {
+    "en": "China Everbright Bank's helper component for Chinese online banking. Linaro records it as running through emulation.",
+    "zh-TW": "中國光大銀行的網路銀行輔助元件（中國網銀）。Linaro 記錄為透過模擬執行。"
+  },
+  "caveats": [
+    {
+      "en": "Source covers Windows on Arm in general; RTX Spark was not tested.",
+      "zh-TW": "來源涵蓋一般 Windows on Arm，未針對 RTX Spark 測試。"
+    },
+    {
+      "en": "Vendor page could not be read from this environment; the result rests on the Linaro catalog alone.",
+      "zh-TW": "此環境無法讀取原廠頁面，結果僅依據 Linaro 目錄。"
+    }
+  ],
+  "evidence": [
+    {
+      "url": "https://raw.githubusercontent.com/Linaro/works-on-woa/staging/src/data/content/projects.json",
+      "title": "Linaro Works on WoA record: CEB EBanking Assistant 4.0.9.0, emulation",
+      "type": "aggregator",
+      "checked": "2026-12-21"
+    }
+  ],
+  "addedAt": "2026-12-21",
+  "verifiedAt": "2026-12-21"
+}

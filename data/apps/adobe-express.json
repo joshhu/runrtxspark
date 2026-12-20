@@ -1,0 +1,32 @@
+{
+  "id": "adobe-express",
+  "name": "Adobe Express",
+  "vendor": "Adobe",
+  "category": "adobe",
+  "status": "native",
+  "scope": "windows-on-arm",
+  "maturity": "stable",
+  "confidence": "medium",
+  "version": "2.1+",
+  "homepage": "https://apps.microsoft.com/detail/9p94lh3q1cp5",
+  "summary": {
+    "en": "Adobe's quick design and content app. Linaro lists a native Arm64 build validated by NVIDIA.",
+    "zh-TW": "Adobe 的快速設計與內容製作應用程式。Linaro 列為原生 Arm64 版本，並經 NVIDIA 驗證。"
+  },
+  "caveats": [
+    {
+      "en": "Source covers Windows on Arm in general; RTX Spark was not tested.",
+      "zh-TW": "來源涵蓋一般 Windows on Arm，未針對 RTX Spark 測試。"
+    }
+  ],
+  "evidence": [
+    {
+      "url": "https://raw.githubusercontent.com/Linaro/works-on-woa/staging/src/data/content/projects.json",
+      "title": "Linaro Works on WoA record: Adobe Express 2.1.1.0, native, NVIDIA-validated",
+      "type": "aggregator",
+      "checked": "2026-12-21"
+    }
+  ],
+  "addedAt": "2026-12-21",
+  "verifiedAt": "2026-12-21"
+}

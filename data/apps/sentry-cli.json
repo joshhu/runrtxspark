@@ -7,7 +7,7 @@
   "scope": "windows-on-arm",
   "maturity": "stable",
   "confidence": "high",
-  "version": "3.8.2+",
+  "version": "3.8.4+",
   "homepage": "https://github.com/getsentry/sentry-cli",
   "summary": {
     "en": "Sentry command-line tool with a native Windows aarch64 executable.",
@@ -21,12 +21,12 @@
   ],
   "evidence": [
     {
-      "url": "https://github.com/getsentry/sentry-cli/releases/expanded_assets/3.8.2",
-      "title": "sentry-cli 3.8.2 assets: sentry-cli-Windows-aarch64.exe",
+      "url": "https://github.com/getsentry/sentry-cli/releases/expanded_assets/3.8.4",
+      "title": "sentry-cli 3.8.4 assets: sentry-cli-Windows-aarch64.exe",
       "type": "release",
-      "checked": "2026-11-25"
+      "checked": "2026-12-21"
     }
   ],
   "addedAt": "2026-11-11",
-  "verifiedAt": "2026-11-25"
+  "verifiedAt": "2026-12-21"
 }

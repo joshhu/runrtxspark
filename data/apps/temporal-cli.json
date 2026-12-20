@@ -7,7 +7,7 @@
   "scope": "windows-on-arm",
   "maturity": "stable",
   "confidence": "high",
-  "version": "1.10.0+",
+  "version": "1.11.0+",
   "homepage": "https://github.com/temporalio/cli",
   "summary": {
     "en": "Temporal workflow command-line tool with windows_arm64 zip builds.",
@@ -21,12 +21,12 @@
   ],
   "evidence": [
     {
-      "url": "https://github.com/temporalio/cli/releases/expanded_assets/v1.10.0",
-      "title": "Temporal CLI v1.10.0 assets: temporal_cli_1.10.0_windows_arm64.zip",
+      "url": "https://github.com/temporalio/cli/releases/expanded_assets/v1.11.0",
+      "title": "Temporal CLI v1.11.0 assets: temporal_cli_1.11.0_windows_arm64.zip",
       "type": "release",
-      "checked": "2026-11-25"
+      "checked": "2026-12-21"
     }
   ],
   "addedAt": "2026-11-11",
-  "verifiedAt": "2026-11-25"
+  "verifiedAt": "2026-12-21"
 }

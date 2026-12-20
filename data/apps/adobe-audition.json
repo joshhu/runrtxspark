@@ -1,0 +1,42 @@
+{
+  "id": "adobe-audition",
+  "name": "Adobe Audition",
+  "vendor": "Adobe",
+  "category": "adobe",
+  "status": "native",
+  "scope": "windows-on-arm",
+  "maturity": "beta",
+  "confidence": "medium",
+  "version": "25.3+",
+  "homepage": "https://www.adobe.com/products/audition.html",
+  "summary": {
+    "en": "Adobe's audio editor has a native Windows on Arm build, announced as a public beta.",
+    "zh-TW": "Adobe 的音訊編輯軟體提供原生 Windows on Arm 版本，以公開測試版釋出。"
+  },
+  "caveats": [
+    {
+      "en": "Source covers Windows on Arm in general; RTX Spark was not tested.",
+      "zh-TW": "來源涵蓋一般 Windows on Arm，未針對 RTX Spark 測試。"
+    },
+    {
+      "en": "Adobe's announcement is a July 2025 beta post, and users reported install problems. Check Creative Cloud for the current release status.",
+      "zh-TW": "Adobe 公告為 2025 年 7 月的測試版貼文，並有使用者回報安裝問題。目前發行狀態請查看 Creative Cloud。"
+    }
+  ],
+  "evidence": [
+    {
+      "url": "https://community.adobe.com/t5/audition-beta-discussions/now-in-beta-windows-on-arm-native-in-audition-beta/td-p/15434721",
+      "title": "Adobe community: Windows on ARM native in Audition (public beta, 2025-07-29)",
+      "type": "vendor",
+      "checked": "2026-12-21"
+    },
+    {
+      "url": "https://raw.githubusercontent.com/Linaro/works-on-woa/staging/src/data/content/projects.json",
+      "title": "Linaro Works on WoA record: Adobe Audition 25.3, native, NVIDIA-validated",
+      "type": "aggregator",
+      "checked": "2026-12-21"
+    }
+  ],
+  "addedAt": "2026-12-21",
+  "verifiedAt": "2026-12-21"
+}

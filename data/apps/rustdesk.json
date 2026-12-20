@@ -7,7 +7,7 @@
   "scope": "windows-on-arm",
   "maturity": "stable",
   "confidence": "medium",
-  "version": "1.5.3+",
+  "version": "1.5.5+",
   "homepage": "https://github.com/rustdesk/rustdesk",
   "summary": {
     "en": "Open-source remote desktop; the 1.5.3 release ships Windows aarch64 .exe and .msi installers.",
@@ -26,17 +26,17 @@
   "evidence": [
     {
       "url": "https://github.com/rustdesk/rustdesk/releases/latest",
-      "title": "RustDesk 1.5.3 release: rustdesk-1.5.3-aarch64.exe and rustdesk-1.5.3-aarch64.msi",
+      "title": "RustDesk 1.5.5 release: rustdesk-1.5.5-aarch64.exe and rustdesk-1.5.5-aarch64.msi",
       "type": "release",
-      "checked": "2026-11-26"
+      "checked": "2026-12-21"
     },
     {
       "url": "https://raw.githubusercontent.com/Linaro/works-on-woa/staging/src/data/content/projects.json",
       "title": "Linaro Works on WoA catalog: rustdesk (native, validated by NVIDIA, last updated 2026-09-29)",
       "type": "aggregator",
-      "checked": "2026-11-26"
+      "checked": "2026-12-21"
     }
   ],
   "addedAt": "2026-11-26",
-  "verifiedAt": "2026-11-26"
+  "verifiedAt": "2026-12-21"
 }
