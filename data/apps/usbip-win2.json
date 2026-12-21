@@ -28,9 +28,9 @@
       "url": "https://raw.githubusercontent.com/microsoft/winget-pkgs/master/manifests/v/vadimgrn/usbip-win2/0.9.8.1/vadimgrn.usbip-win2.installer.yaml",
       "title": "winget manifest 0.9.8.1: USBip-0.9.8.1-arm64.exe (released 2026-09-28)",
       "type": "release",
-      "checked": "2026-11-26"
+      "checked": "2026-12-22"
     }
   ],
   "addedAt": "2026-11-26",
-  "verifiedAt": "2026-11-26"
+  "verifiedAt": "2026-12-22"
 }

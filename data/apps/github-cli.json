@@ -17,7 +17,7 @@
       "url": "https://raw.githubusercontent.com/microsoft/winget-pkgs/master/manifests/g/GitHub/cli/2.106.0/GitHub.cli.installer.yaml",
       "title": "winget manifest 2.106.0: arm64 installer gh_2.106.0_windows_arm64.msi",
       "type": "release",
-      "checked": "2026-11-27"
+      "checked": "2026-12-22"
     }
   ],
   "caveats": [
@@ -28,5 +28,5 @@
   ],
   "scope": "windows-on-arm",
   "addedAt": "2026-11-06",
-  "verifiedAt": "2026-11-27"
+  "verifiedAt": "2026-12-22"
 }

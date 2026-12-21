@@ -1,0 +1,36 @@
+{
+  "id": "magpie",
+  "name": "Magpie",
+  "vendor": "Blinue",
+  "category": "utility",
+  "status": "native",
+  "scope": "windows-on-arm",
+  "maturity": "community",
+  "confidence": "medium",
+  "version": "0.13.0",
+  "homepage": "https://github.com/Blinue/Magpie",
+  "summary": {
+    "en": "Popular Chinese-community window upscaler for games and apps; the winget manifest lists an ARM64 zip.",
+    "zh-TW": "在中文社群很受歡迎的視窗放大工具，常用於遊戲與應用程式；winget 清單提供 ARM64 壓縮檔。"
+  },
+  "caveats": [
+    {
+      "en": "Source covers Windows on Arm in general; RTX Spark was not tested.",
+      "zh-TW": "來源涵蓋一般 Windows on Arm，未針對 RTX Spark 測試。"
+    },
+    {
+      "en": "Capture and upscaling rely on the GPU and graphics driver; behavior on RTX Spark was not tested.",
+      "zh-TW": "擷取與放大依賴 GPU 與顯示驅動程式；在 RTX Spark 上的表現未測試。"
+    }
+  ],
+  "evidence": [
+    {
+      "url": "https://raw.githubusercontent.com/microsoft/winget-pkgs/master/manifests/b/Blinue/Magpie/0.13.0/Blinue.Magpie.installer.yaml",
+      "title": "winget manifest 0.13.0: Magpie-v0.13.0-ARM64.zip",
+      "type": "release",
+      "checked": "2026-12-22"
+    }
+  ],
+  "addedAt": "2026-12-22",
+  "verifiedAt": "2026-12-22"
+}

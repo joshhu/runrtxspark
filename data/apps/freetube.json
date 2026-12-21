@@ -1,0 +1,36 @@
+{
+  "id": "freetube",
+  "name": "FreeTube",
+  "vendor": "FreeTube",
+  "category": "utility",
+  "status": "native",
+  "scope": "windows-on-arm",
+  "maturity": "stable",
+  "confidence": "medium",
+  "version": "0.26.1",
+  "homepage": "https://freetubeapp.io",
+  "summary": {
+    "en": "Privacy-oriented YouTube desktop client; the winget manifest lists an arm64 setup.",
+    "zh-TW": "注重隱私的 YouTube 桌面用戶端；winget 清單提供 arm64 安裝程式。"
+  },
+  "caveats": [
+    {
+      "en": "Source covers Windows on Arm in general; RTX Spark was not tested.",
+      "zh-TW": "來源涵蓋一般 Windows on Arm，未針對 RTX Spark 測試。"
+    },
+    {
+      "en": "The installer file name carries a beta tag even though winget lists 0.26.1.",
+      "zh-TW": "安裝檔名稱帶有 beta 標記，但 winget 列為 0.26.1。"
+    }
+  ],
+  "evidence": [
+    {
+      "url": "https://raw.githubusercontent.com/microsoft/winget-pkgs/master/manifests/f/FreeTube/FreeTube/0.26.1/FreeTube.FreeTube.installer.yaml",
+      "title": "winget manifest 0.26.1: freetube-0.26.1-beta-setup-arm64.exe",
+      "type": "release",
+      "checked": "2026-12-22"
+    }
+  ],
+  "addedAt": "2026-12-22",
+  "verifiedAt": "2026-12-22"
+}

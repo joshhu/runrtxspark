@@ -24,9 +24,9 @@
       "url": "https://raw.githubusercontent.com/microsoft/winget-pkgs/master/manifests/g/Google/AntigravityIDE/2.8.0/Google.AntigravityIDE.installer.yaml",
       "title": "winget manifest 2.8.0: arm64 installer Antigravity%20IDE.exe",
       "type": "release",
-      "checked": "2026-11-27"
+      "checked": "2026-12-22"
     }
   ],
   "addedAt": "2026-11-13",
-  "verifiedAt": "2026-11-27"
+  "verifiedAt": "2026-12-22"
 }

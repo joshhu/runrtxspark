@@ -1,0 +1,36 @@
+{
+  "id": "librewolf",
+  "name": "LibreWolf",
+  "vendor": "LibreWolf",
+  "category": "browser",
+  "status": "native",
+  "scope": "windows-on-arm",
+  "maturity": "community",
+  "confidence": "medium",
+  "version": "162.0.1-1",
+  "homepage": "https://librewolf.net",
+  "summary": {
+    "en": "Privacy-focused Firefox fork; the winget manifest lists a windows-arm64 setup from the project's download host.",
+    "zh-TW": "注重隱私的 Firefox 衍生瀏覽器；winget 清單提供專案下載主機上的 windows-arm64 安裝程式。"
+  },
+  "caveats": [
+    {
+      "en": "Source covers Windows on Arm in general; RTX Spark was not tested.",
+      "zh-TW": "來源涵蓋一般 Windows on Arm，未針對 RTX Spark 測試。"
+    },
+    {
+      "en": "Community-maintained fork, not a Mozilla product.",
+      "zh-TW": "由社群維護的分支，並非 Mozilla 官方產品。"
+    }
+  ],
+  "evidence": [
+    {
+      "url": "https://raw.githubusercontent.com/microsoft/winget-pkgs/master/manifests/l/LibreWolf/LibreWolf/162.0.1-1/LibreWolf.LibreWolf.installer.yaml",
+      "title": "winget manifest 162.0.1-1: librewolf-162.0.1-1-windows-arm64-setup.exe",
+      "type": "release",
+      "checked": "2026-12-22"
+    }
+  ],
+  "addedAt": "2026-12-22",
+  "verifiedAt": "2026-12-22"
+}

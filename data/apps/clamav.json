@@ -1,0 +1,36 @@
+{
+  "id": "clamav",
+  "name": "ClamAV",
+  "vendor": "Cisco Talos",
+  "category": "utility",
+  "status": "native",
+  "scope": "windows-on-arm",
+  "maturity": "stable",
+  "confidence": "medium",
+  "version": "1.5.5",
+  "homepage": "https://www.clamav.net",
+  "summary": {
+    "en": "Open-source antivirus engine and command-line scanner; the winget manifest lists a win.arm64 MSI.",
+    "zh-TW": "開源防毒引擎與命令列掃描工具；winget 清單提供 win.arm64 MSI。"
+  },
+  "caveats": [
+    {
+      "en": "Source covers Windows on Arm in general; RTX Spark was not tested.",
+      "zh-TW": "來源涵蓋一般 Windows on Arm，未針對 RTX Spark 測試。"
+    },
+    {
+      "en": "Command-line scanner with no real-time protection by default.",
+      "zh-TW": "為命令列掃描工具，預設不提供即時防護。"
+    }
+  ],
+  "evidence": [
+    {
+      "url": "https://raw.githubusercontent.com/microsoft/winget-pkgs/master/manifests/c/Cisco/ClamAV/1.5.5/Cisco.ClamAV.installer.yaml",
+      "title": "winget manifest 1.5.5: clamav-1.5.5.win.arm64.msi",
+      "type": "release",
+      "checked": "2026-12-22"
+    }
+  ],
+  "addedAt": "2026-12-22",
+  "verifiedAt": "2026-12-22"
+}

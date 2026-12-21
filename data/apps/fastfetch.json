@@ -28,9 +28,9 @@
       "url": "https://raw.githubusercontent.com/microsoft/winget-pkgs/master/manifests/f/Fastfetch-cli/Fastfetch/2.71.0/Fastfetch-cli.Fastfetch.installer.yaml",
       "title": "winget manifest 2.71.0: fastfetch-windows-aarch64.zip",
       "type": "release",
-      "checked": "2026-11-27"
+      "checked": "2026-12-22"
     }
   ],
   "addedAt": "2026-11-27",
-  "verifiedAt": "2026-11-27"
+  "verifiedAt": "2026-12-22"
 }

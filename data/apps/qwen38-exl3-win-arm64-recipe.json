@@ -1,0 +1,36 @@
+{
+  "id": "qwen38-exl3-win-arm64-recipe",
+  "name": "Qwen3.8-Flash-Next EXL3 recipe for RTX Spark N1X",
+  "vendor": "mouwp2026",
+  "category": "ai",
+  "status": "native",
+  "scope": "rtx-spark",
+  "maturity": "community",
+  "confidence": "low",
+  "version": "source build",
+  "homepage": "https://github.com/mouwp2026/qwen3.8-flash-next-exl3-win-arm64",
+  "summary": {
+    "en": "Community recipe for running Qwen3.8-Flash-Next natively on Windows 11 ARM64 with CUDA on an RTX Spark N1X laptop (ExLlamaV3 and TabbyAPI forks), with the author's decode and prefill measurements.",
+    "zh-TW": "社群提供的食譜，可在 RTX Spark N1X 筆電的 Windows 11 ARM64 上以 CUDA 原生執行 Qwen3.8-Flash-Next（ExLlamaV3 與 TabbyAPI 分支），附作者實測的解碼與預填速度。"
+  },
+  "caveats": [
+    {
+      "en": "The README calls it experimental and validated on exactly one configuration; results are self-reported (86 tok/s decode on 2026-11-08).",
+      "zh-TW": "README 自稱為實驗性質，只在單一組態驗證；結果由作者自行回報（2026-11-08 解碼約 86 tok/s）。"
+    },
+    {
+      "en": "No prebuilt binaries or weights: you build the forked engine yourself (about 40 to 90 minutes) and the PQ table is not yet published.",
+      "zh-TW": "未提供預先編譯檔或權重：須自行建置分支引擎（約 40 至 90 分鐘），且 PQ 表尚未公開。"
+    }
+  ],
+  "evidence": [
+    {
+      "url": "https://github.com/mouwp2026/qwen3.8-flash-next-exl3-win-arm64",
+      "title": "README: experimental, validated on one RTX Spark N1X configuration, measured 86 tok/s decode on 2026-11-08, no releases",
+      "type": "community",
+      "checked": "2026-12-22"
+    }
+  ],
+  "addedAt": "2026-12-22",
+  "verifiedAt": "2026-12-22"
+}

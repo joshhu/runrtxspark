@@ -28,9 +28,9 @@
       "url": "https://raw.githubusercontent.com/microsoft/winget-pkgs/master/manifests/g/Google/GeminiDesktop/1.21.1/Google.GeminiDesktop.installer.yaml",
       "title": "winget manifest 1.21.1: a separate arm64 GeminiSetup-1.21.1_uncompressed.exe on dl.google.com",
       "type": "release",
-      "checked": "2026-11-27"
+      "checked": "2026-12-22"
     }
   ],
   "addedAt": "2026-11-27",
-  "verifiedAt": "2026-11-27"
+  "verifiedAt": "2026-12-22"
 }

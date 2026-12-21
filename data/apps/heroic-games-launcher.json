@@ -1,0 +1,36 @@
+{
+  "id": "heroic-games-launcher",
+  "name": "Heroic Games Launcher",
+  "vendor": "Heroic Games Launcher",
+  "category": "game",
+  "status": "native",
+  "scope": "windows-on-arm",
+  "maturity": "community",
+  "confidence": "medium",
+  "version": "2.22.4",
+  "homepage": "https://heroicgameslauncher.com",
+  "summary": {
+    "en": "Open-source launcher for Epic, GOG and Amazon game libraries; the winget manifest lists a Setup-arm64 installer.",
+    "zh-TW": "開源遊戲啟動器，可管理 Epic、GOG 與 Amazon 遊戲庫；winget 清單提供 Setup-arm64 安裝程式。"
+  },
+  "caveats": [
+    {
+      "en": "Source covers Windows on Arm in general; RTX Spark was not tested.",
+      "zh-TW": "來源涵蓋一般 Windows on Arm，未針對 RTX Spark 測試。"
+    },
+    {
+      "en": "The launcher is native, but the games it installs are mostly x64 and run under Prism; anti-cheat titles may not start.",
+      "zh-TW": "啟動器為原生，但它安裝的遊戲多為 x64，需透過 Prism 執行；採用防作弊機制的遊戲可能無法啟動。"
+    }
+  ],
+  "evidence": [
+    {
+      "url": "https://raw.githubusercontent.com/microsoft/winget-pkgs/master/manifests/h/HeroicGamesLauncher/HeroicGamesLauncher/2.22.4/HeroicGamesLauncher.HeroicGamesLauncher.installer.yaml",
+      "title": "winget manifest 2.22.4: Heroic-2.22.4-Setup-arm64.exe",
+      "type": "release",
+      "checked": "2026-12-22"
+    }
+  ],
+  "addedAt": "2026-12-22",
+  "verifiedAt": "2026-12-22"
+}

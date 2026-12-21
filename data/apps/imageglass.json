@@ -1,0 +1,32 @@
+{
+  "id": "imageglass",
+  "name": "ImageGlass",
+  "vendor": "Duong Dieu Phap",
+  "category": "utility",
+  "status": "native",
+  "scope": "windows-on-arm",
+  "maturity": "stable",
+  "confidence": "medium",
+  "version": "10.1.0.1221",
+  "homepage": "https://imageglass.org",
+  "summary": {
+    "en": "Lightweight image viewer; the winget manifest lists a win-arm64 MSIX package.",
+    "zh-TW": "輕量圖片檢視器；winget 清單提供 win-arm64 MSIX 套件。"
+  },
+  "caveats": [
+    {
+      "en": "Source covers Windows on Arm in general; RTX Spark was not tested.",
+      "zh-TW": "來源涵蓋一般 Windows on Arm，未針對 RTX Spark 測試。"
+    }
+  ],
+  "evidence": [
+    {
+      "url": "https://raw.githubusercontent.com/microsoft/winget-pkgs/master/manifests/d/DuongDieuPhap/ImageGlass/10.1.0.1221/DuongDieuPhap.ImageGlass.installer.yaml",
+      "title": "winget manifest 10.1.0.1221: ImageGlass_10.1.0.1221_win-arm64.msix",
+      "type": "release",
+      "checked": "2026-12-22"
+    }
+  ],
+  "addedAt": "2026-12-22",
+  "verifiedAt": "2026-12-22"
+}

@@ -1,0 +1,36 @@
+{
+  "id": "naps2",
+  "name": "NAPS2",
+  "vendor": "Cyanfish",
+  "category": "utility",
+  "status": "native",
+  "scope": "windows-on-arm",
+  "maturity": "stable",
+  "confidence": "medium",
+  "version": "8.6.1",
+  "homepage": "https://www.naps2.com",
+  "summary": {
+    "en": "Open-source document scanning app; the winget manifest lists a win-arm64 installer.",
+    "zh-TW": "開源文件掃描軟體；winget 清單提供 win-arm64 安裝程式。"
+  },
+  "caveats": [
+    {
+      "en": "Source covers Windows on Arm in general; RTX Spark was not tested.",
+      "zh-TW": "來源涵蓋一般 Windows on Arm，未針對 RTX Spark 測試。"
+    },
+    {
+      "en": "Scanner drivers (TWAIN, WIA, ESCL) come from the scanner maker and were not tested.",
+      "zh-TW": "掃描器驅動程式（TWAIN、WIA、ESCL）由掃描器廠商提供，未測試。"
+    }
+  ],
+  "evidence": [
+    {
+      "url": "https://raw.githubusercontent.com/microsoft/winget-pkgs/master/manifests/c/Cyanfish/NAPS2/8.6.1/Cyanfish.NAPS2.installer.yaml",
+      "title": "winget manifest 8.6.1: naps2-8.6.1-win-arm64.exe",
+      "type": "release",
+      "checked": "2026-12-22"
+    }
+  ],
+  "addedAt": "2026-12-22",
+  "verifiedAt": "2026-12-22"
+}

@@ -17,7 +17,7 @@
       "url": "https://raw.githubusercontent.com/microsoft/winget-pkgs/master/manifests/g/GoLang/Go/1.27.4/GoLang.Go.installer.yaml",
       "title": "winget manifest 1.27.4: arm64 installer go1.27.4.windows-arm64.msi",
       "type": "release",
-      "checked": "2026-11-27"
+      "checked": "2026-12-22"
     }
   ],
   "caveats": [
@@ -28,5 +28,5 @@
   ],
   "scope": "windows-on-arm",
   "addedAt": "2026-11-06",
-  "verifiedAt": "2026-11-27"
+  "verifiedAt": "2026-12-22"
 }

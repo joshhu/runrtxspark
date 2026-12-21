@@ -1,0 +1,36 @@
+{
+  "id": "expressvpn",
+  "name": "ExpressVPN",
+  "vendor": "Expressco Services, LLC",
+  "category": "utility",
+  "status": "native",
+  "scope": "windows-on-arm",
+  "maturity": "stable",
+  "confidence": "medium",
+  "version": "14.4.1",
+  "homepage": "https://www.expressvpn.com",
+  "summary": {
+    "en": "Consumer VPN client; the winget manifest lists a Windows arm64 installer from the vendor's download host.",
+    "zh-TW": "消費型 VPN 用戶端；winget 清單提供原廠下載主機上的 Windows arm64 安裝程式。"
+  },
+  "caveats": [
+    {
+      "en": "Source covers Windows on Arm in general; RTX Spark was not tested.",
+      "zh-TW": "來源涵蓋一般 Windows on Arm，未針對 RTX Spark 測試。"
+    },
+    {
+      "en": "VPN clients install a network driver; connection and driver behavior were not tested.",
+      "zh-TW": "VPN 用戶端會安裝網路驅動程式；連線與驅動程式行為未測試。"
+    }
+  ],
+  "evidence": [
+    {
+      "url": "https://raw.githubusercontent.com/microsoft/winget-pkgs/master/manifests/e/ExpressVPN/ExpressVPN/14.4.1+17600/ExpressVPN.ExpressVPN.installer.yaml",
+      "title": "winget manifest 14.4.1: expressvpn-windows-arm64-14.4.1.17600_release.exe",
+      "type": "release",
+      "checked": "2026-12-22"
+    }
+  ],
+  "addedAt": "2026-12-22",
+  "verifiedAt": "2026-12-22"
+}

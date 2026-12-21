@@ -17,7 +17,7 @@
       "url": "https://raw.githubusercontent.com/microsoft/winget-pkgs/master/manifests/k/kangfenmao/CherryStudio/2.2.3/kangfenmao.CherryStudio.installer.yaml",
       "title": "winget manifest 2.2.3: arm64 installer Cherry-Studio-2.2.3-win-arm64-setup.exe",
       "type": "release",
-      "checked": "2026-11-27"
+      "checked": "2026-12-22"
     }
   ],
   "caveats": [
@@ -28,5 +28,5 @@
   ],
   "scope": "windows-on-arm",
   "addedAt": "2026-11-06",
-  "verifiedAt": "2026-11-27"
+  "verifiedAt": "2026-12-22"
 }
