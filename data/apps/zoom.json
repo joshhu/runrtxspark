@@ -7,7 +7,7 @@
   "scope": "windows-on-arm",
   "maturity": "stable",
   "confidence": "high",
-  "version": "5.15.7+",
+  "version": "6.1.43316+",
   "homepage": "https://zoom.us",
   "aliases": [
     "Zoom"
@@ -21,9 +21,9 @@
   "evidence": [
     {
       "url": "https://github.com/microsoft/winget-pkgs/tree/master/manifests/z/Zoom/Zoom",
-      "title": "winget manifest: Zoom",
+      "title": "winget manifest Zoom 6.1.43316: installer lists an arm64 build (archType=winarm64)",
       "type": "release",
-      "checked": "2026-11-24"
+      "checked": "2026-12-23"
     },
     {
       "url": "https://learn.microsoft.com/surface/surface-arm-faq",
@@ -33,5 +33,5 @@
     }
   ],
   "addedAt": "2026-10-31",
-  "verifiedAt": "2026-11-24"
+  "verifiedAt": "2026-12-23"
 }

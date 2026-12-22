@@ -1,0 +1,36 @@
+{
+  "id": "filebot",
+  "name": "FileBot",
+  "vendor": "PointPlanck",
+  "category": "utility",
+  "status": "native",
+  "scope": "windows-on-arm",
+  "maturity": "stable",
+  "confidence": "medium",
+  "version": "5.3.1",
+  "homepage": "https://www.filebot.net",
+  "summary": {
+    "en": "Media file renamer and organizer; the 5.3.1 winget manifest lists a separate arm64 MSI.",
+    "zh-TW": "媒體檔案重新命名與整理工具；5.3.1 版的 winget 資訊清單列有獨立的 arm64 MSI。"
+  },
+  "caveats": [
+    {
+      "en": "Source covers Windows on Arm in general; RTX Spark was not tested.",
+      "zh-TW": "來源涵蓋一般 Windows on Arm，未針對 RTX Spark 測試。"
+    },
+    {
+      "en": "Only the installer architecture in the winget manifest was confirmed; runtime behavior is untested.",
+      "zh-TW": "只確認了 winget 資訊清單中的安裝檔架構，執行行為尚未驗證。"
+    }
+  ],
+  "evidence": [
+    {
+      "url": "https://raw.githubusercontent.com/microsoft/winget-pkgs/master/manifests/p/PointPlanck/FileBot/5.3.1/PointPlanck.FileBot.installer.yaml",
+      "title": "winget manifest 5.3.1: FileBot_5.3.1_arm64.msi",
+      "type": "release",
+      "checked": "2026-12-23"
+    }
+  ],
+  "addedAt": "2026-12-23",
+  "verifiedAt": "2026-12-23"
+}

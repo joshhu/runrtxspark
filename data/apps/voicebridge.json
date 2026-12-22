@@ -7,7 +7,7 @@
   "scope": "windows-on-arm",
   "maturity": "community",
   "confidence": "medium",
-  "version": "0.3.3+",
+  "version": "0.3.7+",
   "homepage": "https://github.com/cclngit/VoiceBridge",
   "summary": {
     "en": "Offline real-time speech-to-text and translation app in Rust; v0.3.3 lists a Windows ARM64 setup installer.",
@@ -28,7 +28,7 @@
       "url": "https://github.com/cclngit/VoiceBridge/releases",
       "title": "VoiceBridge v0.3.3 release: VoiceBridge-windows-arm64-setup-*.exe",
       "type": "release",
-      "checked": "2026-11-26"
+      "checked": "2026-12-23"
     },
     {
       "url": "https://github.com/cclngit/VoiceBridge",
@@ -38,5 +38,5 @@
     }
   ],
   "addedAt": "2026-11-26",
-  "verifiedAt": "2026-11-26"
+  "verifiedAt": "2026-12-23"
 }

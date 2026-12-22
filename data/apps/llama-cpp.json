@@ -7,7 +7,7 @@
   "scope": "windows-on-arm",
   "maturity": "stable",
   "confidence": "high",
-  "version": "b12651",
+  "version": "b13638",
   "homepage": "https://github.com/ggml-org/llama.cpp",
   "caveats": [
     {
@@ -20,9 +20,9 @@
       "url": "https://github.com/ggml-org/llama.cpp/releases",
       "title": "llama.cpp b12651 release assets: win-cpu/vulkan/opencl-adreno/cuda-13.5 arm64",
       "type": "release",
-      "checked": "2026-11-24"
+      "checked": "2026-12-23"
     }
   ],
   "addedAt": "2026-10-31",
-  "verifiedAt": "2026-11-24"
+  "verifiedAt": "2026-12-23"
 }

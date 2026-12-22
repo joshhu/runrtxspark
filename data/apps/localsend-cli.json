@@ -28,9 +28,9 @@
       "url": "https://raw.githubusercontent.com/microsoft/winget-pkgs/master/manifests/l/LocalSend/LocalSend/CLI/1.19.0/LocalSend.LocalSend.CLI.installer.yaml",
       "title": "winget manifest 1.19.0: LocalSend-CLI-1.19.0-windows-arm-64.exe",
       "type": "release",
-      "checked": "2026-11-27"
+      "checked": "2026-12-23"
     }
   ],
   "addedAt": "2026-11-27",
-  "verifiedAt": "2026-11-27"
+  "verifiedAt": "2026-12-23"
 }

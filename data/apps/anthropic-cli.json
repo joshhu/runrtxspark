@@ -1,0 +1,36 @@
+{
+  "id": "anthropic-cli",
+  "name": "Claude Platform CLI (ant)",
+  "vendor": "Anthropic",
+  "category": "developer",
+  "status": "native",
+  "scope": "windows-on-arm",
+  "maturity": "stable",
+  "confidence": "medium",
+  "version": "2.23.0",
+  "homepage": "https://github.com/anthropics/anthropic-cli",
+  "summary": {
+    "en": "Command-line client for the Claude Platform API; release 2.23.0 ships a windows_arm64 zip.",
+    "zh-TW": "Claude Platform API 的命令列用戶端；2.23.0 版提供 windows_arm64 壓縮檔。"
+  },
+  "caveats": [
+    {
+      "en": "Source covers Windows on Arm in general; RTX Spark was not tested.",
+      "zh-TW": "來源涵蓋一般 Windows on Arm，未針對 RTX Spark 測試。"
+    },
+    {
+      "en": "Only the installer architecture in the winget manifest was confirmed; runtime behavior is untested.",
+      "zh-TW": "只確認了 winget 資訊清單中的安裝檔架構，執行行為尚未驗證。"
+    }
+  ],
+  "evidence": [
+    {
+      "url": "https://raw.githubusercontent.com/microsoft/winget-pkgs/master/manifests/a/Anthropic/Ant/2.23.0/Anthropic.Ant.installer.yaml",
+      "title": "winget manifest 2.23.0: ant_2.23.0_windows_arm64.zip",
+      "type": "release",
+      "checked": "2026-12-23"
+    }
+  ],
+  "addedAt": "2026-12-23",
+  "verifiedAt": "2026-12-23"
+}

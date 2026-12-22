@@ -28,9 +28,9 @@
       "url": "https://raw.githubusercontent.com/microsoft/winget-pkgs/master/manifests/n/Nushell/Nushell/0.117.0/Nushell.Nushell.installer.yaml",
       "title": "winget manifest 0.117.0: nu-0.117.0-aarch64-pc-windows-msvc.msi",
       "type": "release",
-      "checked": "2026-11-27"
+      "checked": "2026-12-23"
     }
   ],
   "addedAt": "2026-11-27",
-  "verifiedAt": "2026-11-27"
+  "verifiedAt": "2026-12-23"
 }

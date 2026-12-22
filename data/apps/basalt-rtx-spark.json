@@ -7,7 +7,7 @@
   "scope": "rtx-spark",
   "maturity": "community",
   "confidence": "low",
-  "version": "0.4.1-rtx-spark.2",
+  "version": "0.8.0-rtx-spark.2",
   "homepage": "https://github.com/SuperDistance/basalt-rtx-spark",
   "summary": {
     "en": "Community local LLM inference engine with a native Windows Arm64 CUDA (sm_121) build, measured by its author on an RTX Spark N1X laptop.",
@@ -28,15 +28,15 @@
       "url": "https://github.com/SuperDistance/basalt-rtx-spark",
       "title": "Basalt RTX Spark README: native Windows on Arm, RTX Spark N1X, CUDA sm_121",
       "type": "community",
-      "checked": "2026-11-27"
+      "checked": "2026-12-23"
     },
     {
       "url": "https://github.com/SuperDistance/basalt-rtx-spark/releases",
-      "title": "Release v0.4.1-rtx-spark.2: Windows Arm64 ZIP, tested on HP OmniBook X with RTX Spark N1X",
+      "title": "Release v0.8.0-rtx-spark.2 (17 Dec 2026): native Windows 11 Arm64 ZIP for RTX Spark N1X, sm_121; this release page does not name the laptop",
       "type": "community",
-      "checked": "2026-11-27"
+      "checked": "2026-12-23"
     }
   ],
   "addedAt": "2026-11-27",
-  "verifiedAt": "2026-11-27"
+  "verifiedAt": "2026-12-23"
 }

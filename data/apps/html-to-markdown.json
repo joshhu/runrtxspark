@@ -1,0 +1,36 @@
+{
+  "id": "html-to-markdown",
+  "name": "html-to-markdown",
+  "vendor": "Johannes Kaufmann",
+  "category": "developer",
+  "status": "native",
+  "scope": "windows-on-arm",
+  "maturity": "stable",
+  "confidence": "medium",
+  "version": "2.5.3",
+  "homepage": "https://github.com/JohannesKaufmann/html-to-markdown",
+  "summary": {
+    "en": "Command-line tool and Go library that converts HTML to Markdown; 2.5.3 ships a Windows arm64 zip.",
+    "zh-TW": "將 HTML 轉成 Markdown 的命令列工具與 Go 函式庫；2.5.3 版提供 Windows arm64 壓縮檔。"
+  },
+  "caveats": [
+    {
+      "en": "Source covers Windows on Arm in general; RTX Spark was not tested.",
+      "zh-TW": "來源涵蓋一般 Windows on Arm，未針對 RTX Spark 測試。"
+    },
+    {
+      "en": "Only the installer architecture in the winget manifest was confirmed; runtime behavior is untested.",
+      "zh-TW": "只確認了 winget 資訊清單中的安裝檔架構，執行行為尚未驗證。"
+    }
+  ],
+  "evidence": [
+    {
+      "url": "https://raw.githubusercontent.com/microsoft/winget-pkgs/master/manifests/j/JohannesKaufmann/html2markdown/2.5.3/JohannesKaufmann.html2markdown.installer.yaml",
+      "title": "winget manifest 2.5.3: html-to-markdown_Windows_arm64.zip",
+      "type": "release",
+      "checked": "2026-12-23"
+    }
+  ],
+  "addedAt": "2026-12-23",
+  "verifiedAt": "2026-12-23"
+}

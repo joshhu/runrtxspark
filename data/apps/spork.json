@@ -1,0 +1,36 @@
+{
+  "id": "spork",
+  "name": "Spork",
+  "vendor": "bambash",
+  "category": "ai",
+  "status": "native",
+  "scope": "rtx-spark",
+  "maturity": "community",
+  "confidence": "low",
+  "version": "alpha",
+  "homepage": "https://github.com/bambash/spork",
+  "summary": {
+    "en": "Community model server that runs the Basalt engine and serves OpenAI and Anthropic APIs; the README names a Windows Arm64 zip and an ASUS ProArt P16 test machine.",
+    "zh-TW": "社群製作的模型伺服器，執行 Basalt 引擎並提供 OpenAI 與 Anthropic API；README 列出 Windows Arm64 壓縮檔，並以 ASUS ProArt P16 作為測試機。"
+  },
+  "caveats": [
+    {
+      "en": "Alpha release, unsigned, and the releases list was empty when read, so no version or asset could be confirmed beyond the README.",
+      "zh-TW": "Alpha 版、未簽署，且讀取時發行清單為空，除 README 外無法確認版本或檔案。"
+    },
+    {
+      "en": "Benchmarks are self-reported by the author on one machine.",
+      "zh-TW": "效能數據由作者自行回報，僅來自一台機器。"
+    }
+  ],
+  "evidence": [
+    {
+      "url": "https://github.com/bambash/spork",
+      "title": "Spork README: spork-windows-arm64.zip, tested on ASUS ProArt P16 (RTX Spark), driver branch R616+",
+      "type": "community",
+      "checked": "2026-12-23"
+    }
+  ],
+  "addedAt": "2026-12-23",
+  "verifiedAt": "2026-12-23"
+}
