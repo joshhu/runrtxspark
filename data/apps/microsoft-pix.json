@@ -24,9 +24,9 @@
       "url": "https://raw.githubusercontent.com/microsoft/winget-pkgs/master/manifests/m/Microsoft/PIX/2611.19/Microsoft.PIX.installer.yaml",
       "title": "winget manifest 2611.19: arm64 installer PIX-2611.19-Installer-ARM64.exe",
       "type": "release",
-      "checked": "2026-11-27"
+      "checked": "2026-12-24"
     }
   ],
   "addedAt": "2026-11-13",
-  "verifiedAt": "2026-11-27"
+  "verifiedAt": "2026-12-24"
 }

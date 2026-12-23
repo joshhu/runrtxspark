@@ -28,9 +28,9 @@
       "url": "https://raw.githubusercontent.com/microsoft/winget-pkgs/master/manifests/s/ShiningLight/OpenSSL/Light/4.1.0/ShiningLight.OpenSSL.Light.installer.yaml",
       "title": "winget manifest 4.1.0: Win64ARMOpenSSL_Light-4_1_0.msi",
       "type": "release",
-      "checked": "2026-11-27"
+      "checked": "2026-12-24"
     }
   ],
   "addedAt": "2026-11-27",
-  "verifiedAt": "2026-11-27"
+  "verifiedAt": "2026-12-24"
 }

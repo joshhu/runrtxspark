@@ -1,0 +1,36 @@
+{
+  "id": "ungoogled-chromium",
+  "name": "Ungoogled Chromium",
+  "vendor": "ungoogled-software",
+  "category": "browser",
+  "status": "native",
+  "scope": "windows-on-arm",
+  "maturity": "community",
+  "confidence": "medium",
+  "version": "158.0.8127.36",
+  "homepage": "https://github.com/ungoogled-software/ungoogled-chromium-windows",
+  "summary": {
+    "en": "Community Chromium build without Google services, with an arm64 installer.",
+    "zh-TW": "移除 Google 服務的社群版 Chromium，提供 arm64 安裝程式。"
+  },
+  "caveats": [
+    {
+      "en": "Unofficial community build; the winget manifest lags the latest Chromium release.",
+      "zh-TW": "非官方社群版本；winget 資訊落後最新的 Chromium 版本。"
+    },
+    {
+      "en": "Source covers Windows on Arm in general; RTX Spark was not tested.",
+      "zh-TW": "來源涵蓋一般 Windows on Arm，未針對 RTX Spark 測試。"
+    }
+  ],
+  "evidence": [
+    {
+      "url": "https://raw.githubusercontent.com/microsoft/winget-pkgs/master/manifests/e/eloston/ungoogled-chromium/158.0.8127.36/eloston.ungoogled-chromium.installer.yaml",
+      "title": "winget manifest 158.0.8127.36: ungoogled-chromium_158.0.8127.36-1.1_installer_arm64.exe",
+      "type": "release",
+      "checked": "2026-12-24"
+    }
+  ],
+  "addedAt": "2026-12-24",
+  "verifiedAt": "2026-12-24"
+}

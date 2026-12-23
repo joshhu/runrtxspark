@@ -28,9 +28,9 @@
       "url": "https://raw.githubusercontent.com/microsoft/winget-pkgs/master/manifests/m/Microsoft/Copilot/158.0.4370.45/Microsoft.Copilot.installer.yaml",
       "title": "winget manifest 158.0.4370.45: CopilotStableEnterpriseARM64.msi",
       "type": "release",
-      "checked": "2026-11-27"
+      "checked": "2026-12-24"
     }
   ],
   "addedAt": "2026-11-27",
-  "verifiedAt": "2026-11-27"
+  "verifiedAt": "2026-12-24"
 }

@@ -24,9 +24,9 @@
       "url": "https://raw.githubusercontent.com/microsoft/winget-pkgs/master/manifests/o/OpenAI/OpenAICLI/1.57.0/OpenAI.OpenAICLI.installer.yaml",
       "title": "winget manifest 1.57.0: arm64 installer openai_1.57.0_windows_arm64.zip",
       "type": "release",
-      "checked": "2026-11-27"
+      "checked": "2026-12-24"
     }
   ],
   "addedAt": "2026-11-13",
-  "verifiedAt": "2026-11-27"
+  "verifiedAt": "2026-12-24"
 }

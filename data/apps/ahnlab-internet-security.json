@@ -1,0 +1,39 @@
+{
+  "id": "ahnlab-internet-security",
+  "name": "AhnLab Internet Security",
+  "vendor": "AhnLab",
+  "category": "utility",
+  "status": "prism",
+  "scope": "windows-on-arm",
+  "maturity": "stable",
+  "confidence": "low",
+  "version": "x64 1.0.19+",
+  "homepage": "https://www.ahnlab.com",
+  "aliases": [
+    "안랩 인터넷 시큐리티"
+  ],
+  "summary": {
+    "en": "Korean security suite. Linaro's catalog lists it as running under emulation.",
+    "zh-TW": "韓國資安軟體套件。Linaro 目錄列為透過模擬執行。"
+  },
+  "caveats": [
+    {
+      "en": "Source covers Windows on Arm in general; RTX Spark was not tested.",
+      "zh-TW": "來源涵蓋一般 Windows on Arm，未針對 RTX Spark 測試。"
+    },
+    {
+      "en": "Vendor page could not be read from this environment; the result rests on the Linaro catalog alone.",
+      "zh-TW": "此環境無法讀取原廠頁面，結果僅依據 Linaro 目錄。"
+    }
+  ],
+  "evidence": [
+    {
+      "url": "https://raw.githubusercontent.com/Linaro/works-on-woa/staging/src/data/content/projects.json",
+      "title": "Linaro Works on WoA catalog: AhnLab Internet Security (emulation, from 1.0.19.10)",
+      "type": "aggregator",
+      "checked": "2026-12-24"
+    }
+  ],
+  "addedAt": "2026-12-24",
+  "verifiedAt": "2026-12-24"
+}

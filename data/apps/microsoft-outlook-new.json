@@ -1,0 +1,32 @@
+{
+  "id": "microsoft-outlook-new",
+  "name": "Outlook for Windows (new)",
+  "vendor": "Microsoft",
+  "category": "productivity",
+  "status": "native",
+  "scope": "windows-on-arm",
+  "maturity": "stable",
+  "confidence": "high",
+  "version": "1.2026.1201.200",
+  "homepage": "https://www.microsoft.com/microsoft-365/outlook/outlook-for-windows",
+  "summary": {
+    "en": "The new Outlook for Windows ships a separate arm64 MSIX package.",
+    "zh-TW": "新版 Outlook for Windows 提供獨立的 arm64 MSIX 套件。"
+  },
+  "caveats": [
+    {
+      "en": "Source covers Windows on Arm in general; RTX Spark was not tested.",
+      "zh-TW": "來源涵蓋一般 Windows on Arm，未針對 RTX Spark 測試。"
+    }
+  ],
+  "evidence": [
+    {
+      "url": "https://raw.githubusercontent.com/microsoft/winget-pkgs/master/manifests/m/Microsoft/Outlook/1.2026.1201.200/Microsoft.Outlook.installer.yaml",
+      "title": "winget manifest 1.2026.1201.200: Microsoft.OutlookForWindows_arm64.msix",
+      "type": "release",
+      "checked": "2026-12-24"
+    }
+  ],
+  "addedAt": "2026-12-24",
+  "verifiedAt": "2026-12-24"
+}

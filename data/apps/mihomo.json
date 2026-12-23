@@ -1,0 +1,32 @@
+{
+  "id": "mihomo",
+  "name": "Mihomo",
+  "vendor": "MetaCubeX",
+  "category": "utility",
+  "status": "native",
+  "scope": "windows-on-arm",
+  "maturity": "community",
+  "confidence": "medium",
+  "version": "1.19.35",
+  "homepage": "https://github.com/MetaCubeX/mihomo",
+  "summary": {
+    "en": "Open-source proxy core with a windows-arm64 release build (mihomo-windows-arm64-v1.19.35.zip).",
+    "zh-TW": "開源代理核心，提供 windows-arm64 發行版本（mihomo-windows-arm64-v1.19.35.zip）。"
+  },
+  "caveats": [
+    {
+      "en": "Source covers Windows on Arm in general; RTX Spark was not tested.",
+      "zh-TW": "來源涵蓋一般 Windows on Arm，未針對 RTX Spark 測試。"
+    }
+  ],
+  "evidence": [
+    {
+      "url": "https://raw.githubusercontent.com/microsoft/winget-pkgs/master/manifests/m/MetaCubeX/Mihomo/1.19.35/MetaCubeX.Mihomo.installer.yaml",
+      "title": "winget manifest 1.19.35: mihomo-windows-arm64-v1.19.35.zip",
+      "type": "release",
+      "checked": "2026-12-24"
+    }
+  ],
+  "addedAt": "2026-12-24",
+  "verifiedAt": "2026-12-24"
+}

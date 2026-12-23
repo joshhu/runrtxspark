@@ -1,0 +1,36 @@
+{
+  "id": "explorerpatcher",
+  "name": "ExplorerPatcher",
+  "vendor": "valinet",
+  "category": "utility",
+  "status": "native",
+  "scope": "windows-on-arm",
+  "maturity": "community",
+  "confidence": "medium",
+  "version": "26100.9711.71.3",
+  "homepage": "https://github.com/valinet/ExplorerPatcher",
+  "summary": {
+    "en": "Community shell customization tool with an arm64 setup (ep_setup_arm64.exe).",
+    "zh-TW": "社群開發的殼層自訂工具，提供 arm64 安裝程式（ep_setup_arm64.exe）。"
+  },
+  "caveats": [
+    {
+      "en": "It patches Windows Explorer internals and is tied to specific Windows builds; check it matches your OS build.",
+      "zh-TW": "會修改檔案總管內部行為，且與特定 Windows 組建相關，請確認符合你的系統版本。"
+    },
+    {
+      "en": "Source covers Windows on Arm in general; RTX Spark was not tested.",
+      "zh-TW": "來源涵蓋一般 Windows on Arm，未針對 RTX Spark 測試。"
+    }
+  ],
+  "evidence": [
+    {
+      "url": "https://raw.githubusercontent.com/microsoft/winget-pkgs/master/manifests/v/valinet/ExplorerPatcher/26100.9711.71.3/valinet.ExplorerPatcher.installer.yaml",
+      "title": "winget manifest 26100.9711.71.3: ep_setup_arm64.exe",
+      "type": "release",
+      "checked": "2026-12-24"
+    }
+  ],
+  "addedAt": "2026-12-24",
+  "verifiedAt": "2026-12-24"
+}

@@ -28,9 +28,9 @@
       "url": "https://raw.githubusercontent.com/microsoft/winget-pkgs/master/manifests/n/NymTech/NymVPNClient/2026.15.0/NymTech.NymVPNClient.installer.yaml",
       "title": "winget manifest 2026.15.0: NymVPN_2026.15.0_arm64-setup.exe",
       "type": "release",
-      "checked": "2026-11-27"
+      "checked": "2026-12-24"
     }
   ],
   "addedAt": "2026-11-27",
-  "verifiedAt": "2026-11-27"
+  "verifiedAt": "2026-12-24"
 }
