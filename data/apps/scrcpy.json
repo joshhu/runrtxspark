@@ -28,9 +28,9 @@
       "url": "https://raw.githubusercontent.com/microsoft/winget-pkgs/master/manifests/g/Genymobile/scrcpy/5.0/Genymobile.scrcpy.installer.yaml",
       "title": "winget manifest 5.0: scrcpy-winarm64-v5.0.zip",
       "type": "release",
-      "checked": "2026-11-27"
+      "checked": "2026-12-25"
     }
   ],
   "addedAt": "2026-11-27",
-  "verifiedAt": "2026-11-27"
+  "verifiedAt": "2026-12-25"
 }

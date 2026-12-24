@@ -1,0 +1,32 @@
+{
+  "id": "waterfox",
+  "name": "Waterfox",
+  "vendor": "BrowserWorks",
+  "category": "browser",
+  "status": "native",
+  "scope": "windows-on-arm",
+  "maturity": "stable",
+  "confidence": "high",
+  "version": "6.7.10+",
+  "homepage": "https://www.waterfox.com",
+  "summary": {
+    "en": "Firefox-based browser with a WINNT_aarch64 build.",
+    "zh-TW": "以 Firefox 為基礎的瀏覽器，提供 WINNT_aarch64 版本。"
+  },
+  "caveats": [
+    {
+      "en": "Source covers Windows on Arm in general; RTX Spark was not tested.",
+      "zh-TW": "來源涵蓋一般 Windows on Arm，未針對 RTX Spark 測試。"
+    }
+  ],
+  "evidence": [
+    {
+      "url": "https://raw.githubusercontent.com/microsoft/winget-pkgs/master/manifests/w/Waterfox/Waterfox/6.7.10/Waterfox.Waterfox.installer.yaml",
+      "title": "winget manifest: Waterfox 6.7.10 (WINNT_aarch64 installer listed)",
+      "type": "release",
+      "checked": "2026-12-25"
+    }
+  ],
+  "addedAt": "2026-12-25",
+  "verifiedAt": "2026-12-25"
+}

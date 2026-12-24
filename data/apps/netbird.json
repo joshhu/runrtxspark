@@ -1,0 +1,36 @@
+{
+  "id": "netbird",
+  "name": "NetBird",
+  "vendor": "NetBird GmbH",
+  "category": "utility",
+  "status": "native",
+  "scope": "windows-on-arm",
+  "maturity": "stable",
+  "confidence": "medium",
+  "version": "0.85.2+",
+  "homepage": "https://netbird.io",
+  "summary": {
+    "en": "Open-source WireGuard-based mesh VPN with arm64 Windows installers.",
+    "zh-TW": "開源的 WireGuard 網狀 VPN，提供 arm64 Windows 安裝程式。"
+  },
+  "caveats": [
+    {
+      "en": "Source covers Windows on Arm in general; RTX Spark was not tested.",
+      "zh-TW": "來源涵蓋一般 Windows on Arm，未針對 RTX Spark 測試。"
+    },
+    {
+      "en": "VPN clients install network drivers; whether the driver works on RTX Spark was not tested.",
+      "zh-TW": "VPN 用戶端會安裝網路驅動程式，在 RTX Spark 上是否正常未經測試。"
+    }
+  ],
+  "evidence": [
+    {
+      "url": "https://raw.githubusercontent.com/microsoft/winget-pkgs/master/manifests/n/Netbird/Netbird/0.85.2/Netbird.Netbird.installer.yaml",
+      "title": "winget manifest: NetBird 0.85.2 (windows_arm64 exe and msi listed)",
+      "type": "release",
+      "checked": "2026-12-25"
+    }
+  ],
+  "addedAt": "2026-12-25",
+  "verifiedAt": "2026-12-25"
+}

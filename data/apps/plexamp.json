@@ -1,0 +1,32 @@
+{
+  "id": "plexamp",
+  "name": "Plexamp",
+  "vendor": "Plex",
+  "category": "utility",
+  "status": "native",
+  "scope": "windows-on-arm",
+  "maturity": "stable",
+  "confidence": "high",
+  "version": "4.75.1+",
+  "homepage": "https://plexamp.com",
+  "summary": {
+    "en": "Plex's music player with an aarch64 Windows installer.",
+    "zh-TW": "Plex 音樂播放器，提供 aarch64 Windows 安裝程式。"
+  },
+  "caveats": [
+    {
+      "en": "Source covers Windows on Arm in general; RTX Spark was not tested.",
+      "zh-TW": "來源涵蓋一般 Windows on Arm，未針對 RTX Spark 測試。"
+    }
+  ],
+  "evidence": [
+    {
+      "url": "https://raw.githubusercontent.com/microsoft/winget-pkgs/master/manifests/p/Plex/Plexamp/4.75.1/Plex.Plexamp.installer.yaml",
+      "title": "winget manifest: Plexamp 4.75.1 (aarch64-setup.exe listed)",
+      "type": "release",
+      "checked": "2026-12-25"
+    }
+  ],
+  "addedAt": "2026-12-25",
+  "verifiedAt": "2026-12-25"
+}

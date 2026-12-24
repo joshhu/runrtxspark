@@ -1,0 +1,32 @@
+{
+  "id": "bcut",
+  "name": "BCut (必剪)",
+  "vendor": "Bilibili",
+  "category": "creative",
+  "status": "prism",
+  "scope": "windows-on-arm",
+  "maturity": "stable",
+  "confidence": "low",
+  "version": "x64 3.4.7",
+  "homepage": "https://bcut.bilibili.cn/",
+  "summary": {
+    "en": "Bilibili's video editor; runs as an x64 build under emulation.",
+    "zh-TW": "嗶哩嗶哩的影片剪輯軟體；以 x64 版本透過模擬執行。"
+  },
+  "caveats": [
+    {
+      "en": "Source covers Windows on Arm in general (Linaro validation: qualcomm and nvidia, last updated 2026-09-29); RTX Spark was not tested. Only the aggregator was read; the vendor site is not reachable from this environment.",
+      "zh-TW": "來源涵蓋一般 Windows on Arm（Linaro 驗證：qualcomm and nvidia），未針對 RTX Spark 測試。僅讀取彙整來源，無法連到廠商網站。"
+    }
+  ],
+  "evidence": [
+    {
+      "url": "https://raw.githubusercontent.com/Linaro/works-on-woa/staging/src/data/content/projects.json",
+      "title": "Linaro Works on WoA record: BCut (必剪), emulation, from 3.4.7",
+      "type": "aggregator",
+      "checked": "2026-12-25"
+    }
+  ],
+  "addedAt": "2026-12-25",
+  "verifiedAt": "2026-12-25"
+}

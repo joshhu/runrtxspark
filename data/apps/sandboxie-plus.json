@@ -1,0 +1,36 @@
+{
+  "id": "sandboxie-plus",
+  "name": "Sandboxie-Plus",
+  "vendor": "Sandboxie-Plus",
+  "category": "utility",
+  "status": "native",
+  "scope": "windows-on-arm",
+  "maturity": "stable",
+  "confidence": "medium",
+  "version": "1.19.2+",
+  "homepage": "https://sandboxie-plus.com",
+  "summary": {
+    "en": "Application sandbox with a dedicated ARM64 installer.",
+    "zh-TW": "應用程式沙箱，提供專用 ARM64 安裝程式。"
+  },
+  "caveats": [
+    {
+      "en": "Source covers Windows on Arm in general; RTX Spark was not tested.",
+      "zh-TW": "來源涵蓋一般 Windows on Arm，未針對 RTX Spark 測試。"
+    },
+    {
+      "en": "It relies on a kernel driver; whether it loads on RTX Spark was not tested.",
+      "zh-TW": "依賴核心驅動程式，在 RTX Spark 上是否能載入未經測試。"
+    }
+  ],
+  "evidence": [
+    {
+      "url": "https://raw.githubusercontent.com/microsoft/winget-pkgs/master/manifests/s/Sandboxie/Plus/1.19.2/Sandboxie.Plus.installer.yaml",
+      "title": "winget manifest: Sandboxie-Plus 1.19.2 (ARM64 installer listed)",
+      "type": "release",
+      "checked": "2026-12-25"
+    }
+  ],
+  "addedAt": "2026-12-25",
+  "verifiedAt": "2026-12-25"
+}

@@ -17,7 +17,7 @@
       "url": "https://raw.githubusercontent.com/microsoft/winget-pkgs/master/manifests/d/Dell/Optimizer/6.3.7.0/Dell.Optimizer.installer.yaml",
       "title": "winget manifest 6.3.7.0: arm64 installer Dell-Optimizer-Application_FC6CC_WINARM64_6.3.7.0_A00.EXE",
       "type": "release",
-      "checked": "2026-11-28"
+      "checked": "2026-12-25"
     }
   ],
   "caveats": [
@@ -28,5 +28,5 @@
   ],
   "scope": "windows-on-arm",
   "addedAt": "2026-11-28",
-  "verifiedAt": "2026-11-28"
+  "verifiedAt": "2026-12-25"
 }

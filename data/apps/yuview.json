@@ -28,9 +28,9 @@
       "url": "https://raw.githubusercontent.com/microsoft/winget-pkgs/master/manifests/i/IENT/YUView/2.15/IENT.YUView.installer.yaml",
       "title": "winget manifest 2.15: YUView-windows-11-vs2026-arm.zip",
       "type": "release",
-      "checked": "2026-11-27"
+      "checked": "2026-12-25"
     }
   ],
   "addedAt": "2026-11-27",
-  "verifiedAt": "2026-11-27"
+  "verifiedAt": "2026-12-25"
 }

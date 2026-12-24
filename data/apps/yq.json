@@ -28,9 +28,9 @@
       "url": "https://raw.githubusercontent.com/microsoft/winget-pkgs/master/manifests/m/MikeFarah/yq/4.54.2/MikeFarah.yq.installer.yaml",
       "title": "winget manifest 4.54.2: yq_windows_arm64.exe",
       "type": "release",
-      "checked": "2026-11-27"
+      "checked": "2026-12-25"
     }
   ],
   "addedAt": "2026-11-27",
-  "verifiedAt": "2026-11-27"
+  "verifiedAt": "2026-12-25"
 }

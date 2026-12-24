@@ -17,7 +17,7 @@
       "url": "https://raw.githubusercontent.com/microsoft/winget-pkgs/master/manifests/o/OpenTofu/Tofu/1.13.10/OpenTofu.Tofu.installer.yaml",
       "title": "winget manifest 1.13.10: arm64 installer tofu_1.13.10_windows_arm64.zip",
       "type": "release",
-      "checked": "2026-11-28"
+      "checked": "2026-12-25"
     }
   ],
   "caveats": [
@@ -28,5 +28,5 @@
   ],
   "scope": "windows-on-arm",
   "addedAt": "2026-11-28",
-  "verifiedAt": "2026-11-28"
+  "verifiedAt": "2026-12-25"
 }
