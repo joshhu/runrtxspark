@@ -1,0 +1,32 @@
+{
+  "id": "revo-scan",
+  "name": "Revo Scan 6",
+  "vendor": "Revopoint",
+  "category": "creative",
+  "status": "broken",
+  "scope": "rtx-spark",
+  "maturity": "community",
+  "confidence": "low",
+  "version": "6.4.8",
+  "homepage": "https://github.com/erenken/revoscan-n1x",
+  "summary": {
+    "en": "3D scanning software; a community test on one Surface Laptop Ultra found 6.4.8 discards the RTX Spark GPU and reports no compatible device.",
+    "zh-TW": "3D 掃描軟體；社群在一台 Surface Laptop Ultra 上測試，6.4.8 版會捨棄 RTX Spark 的 GPU，並回報沒有相容的裝置。"
+  },
+  "caveats": [
+    {
+      "en": "Single-machine community report, not vendor-confirmed. The author got a scan to finish with a locally modified copy; no supported fix exists.",
+      "zh-TW": "僅為單一機器的社群回報，未經廠商確認。作者以自行修改的複本完成掃描，但沒有官方支援的修正。"
+    }
+  ],
+  "evidence": [
+    {
+      "url": "https://github.com/erenken/revoscan-n1x",
+      "title": "revoscan-n1x README: Revo Scan 6.4.8 finds no compatible CUDA device on RTX Spark N1X",
+      "type": "community",
+      "checked": "2026-12-26"
+    }
+  ],
+  "addedAt": "2026-12-26",
+  "verifiedAt": "2026-12-26"
+}

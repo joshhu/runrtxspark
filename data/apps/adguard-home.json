@@ -28,9 +28,9 @@
       "url": "https://raw.githubusercontent.com/microsoft/winget-pkgs/master/manifests/a/AdGuard/AdGuardHome/0.107.79/AdGuard.AdGuardHome.installer.yaml",
       "title": "winget manifest 0.107.79: AdGuardHome_windows_arm64.zip",
       "type": "release",
-      "checked": "2026-11-29"
+      "checked": "2026-12-26"
     }
   ],
   "addedAt": "2026-11-29",
-  "verifiedAt": "2026-11-29"
+  "verifiedAt": "2026-12-26"
 }

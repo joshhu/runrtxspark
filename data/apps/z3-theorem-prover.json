@@ -17,7 +17,7 @@
       "url": "https://raw.githubusercontent.com/microsoft/winget-pkgs/master/manifests/m/Microsoft/Z3/5.1.0/Microsoft.Z3.installer.yaml",
       "title": "winget manifest 5.1.0: arm64 installer z3-5.1.0-arm64-win.zip",
       "type": "release",
-      "checked": "2026-11-28"
+      "checked": "2026-12-26"
     }
   ],
   "caveats": [
@@ -28,5 +28,5 @@
   ],
   "scope": "windows-on-arm",
   "addedAt": "2026-11-28",
-  "verifiedAt": "2026-11-28"
+  "verifiedAt": "2026-12-26"
 }

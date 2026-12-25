@@ -1,0 +1,36 @@
+{
+  "id": "abdownloadmanager",
+  "name": "AB Download Manager",
+  "vendor": "abdownloadmanager.com",
+  "category": "utility",
+  "status": "native",
+  "scope": "windows-on-arm",
+  "maturity": "stable",
+  "confidence": "medium",
+  "version": "1.12.0+",
+  "homepage": "https://abdownloadmanager.com",
+  "summary": {
+    "en": "Open-source download manager; 1.12.0 ships a Windows arm64 installer.",
+    "zh-TW": "開源下載管理員；1.12.0 版提供 Windows arm64 安裝檔。"
+  },
+  "caveats": [
+    {
+      "en": "Source covers Windows on Arm in general; RTX Spark was not tested.",
+      "zh-TW": "來源涵蓋一般 Windows on Arm，未針對 RTX Spark 測試。"
+    },
+    {
+      "en": "Only the installer architecture in the winget manifest was confirmed; runtime behavior is untested.",
+      "zh-TW": "只確認了 winget 資訊清單中的安裝檔架構，執行行為尚未驗證。"
+    }
+  ],
+  "evidence": [
+    {
+      "url": "https://raw.githubusercontent.com/microsoft/winget-pkgs/master/manifests/a/amir1376/ABDownloadManager/1.12.0/amir1376.ABDownloadManager.installer.yaml",
+      "title": "winget manifest 1.12.0: ABDownloadManager_1.12.0_windows_arm64.exe",
+      "type": "release",
+      "checked": "2026-12-26"
+    }
+  ],
+  "addedAt": "2026-12-26",
+  "verifiedAt": "2026-12-26"
+}

@@ -1,0 +1,31 @@
+{
+  "id": "qwen-asr-server",
+  "name": "Qwen-ASR-Server",
+  "vendor": "eavictor",
+  "category": "ai",
+  "status": "native",
+  "scope": "rtx-spark",
+  "maturity": "community",
+  "confidence": "low",
+  "homepage": "https://github.com/eavictor/Qwen-ASR-Server",
+  "summary": {
+    "en": "Community OpenAI-compatible speech-to-text service using Qwen3-ASR, run on native ARM64 Python with CUDA on an RTX Spark laptop, with SRT/VTT output.",
+    "zh-TW": "社群開發、相容 OpenAI 格式的語音轉文字服務，以 Qwen3-ASR 在 RTX Spark 筆電上用原生 ARM64 Python 與 CUDA 執行，支援 SRT/VTT 字幕。"
+  },
+  "caveats": [
+    {
+      "en": "Runs from source with native ARM64 Python 3.15 and install scripts; no release or version number; tested by the author only on an ASUS ProArt P16 with synthetic speech audio.",
+      "zh-TW": "需以原生 ARM64 Python 3.15 與安裝腳本從原始碼執行；沒有發行版與版本號；作者僅在 ASUS ProArt P16 上以合成語音測試。"
+    }
+  ],
+  "evidence": [
+    {
+      "url": "https://github.com/eavictor/Qwen-ASR-Server",
+      "title": "README: Qwen3-ASR service on Windows ARM64 (RTX Spark), tested 2026-12-23 on ASUS ProArt P16",
+      "type": "community",
+      "checked": "2026-12-26"
+    }
+  ],
+  "addedAt": "2026-12-26",
+  "verifiedAt": "2026-12-26"
+}

@@ -1,0 +1,36 @@
+{
+  "id": "devin-desktop",
+  "name": "Devin",
+  "vendor": "Cognition",
+  "category": "developer",
+  "status": "native",
+  "scope": "windows-on-arm",
+  "maturity": "stable",
+  "confidence": "medium",
+  "version": "3.17.22+",
+  "homepage": "https://windsurf.com",
+  "summary": {
+    "en": "AI coding agent and editor for local and cloud agents; the 3.17.22 release ships Windows arm64 installers.",
+    "zh-TW": "AI 程式開發代理與編輯器，可管理本機與雲端代理；3.17.22 版提供 Windows arm64 安裝檔。"
+  },
+  "caveats": [
+    {
+      "en": "Source covers Windows on Arm in general; RTX Spark was not tested.",
+      "zh-TW": "來源涵蓋一般 Windows on Arm，未針對 RTX Spark 測試。"
+    },
+    {
+      "en": "Only the installer architecture in the winget manifest was confirmed; runtime behavior is untested.",
+      "zh-TW": "只確認了 winget 資訊清單中的安裝檔架構，執行行為尚未驗證。"
+    }
+  ],
+  "evidence": [
+    {
+      "url": "https://raw.githubusercontent.com/microsoft/winget-pkgs/master/manifests/c/CognitionAI/DevinDesktop/3.17.22/CognitionAI.DevinDesktop.installer.yaml",
+      "title": "winget manifest 3.17.22: DevinSetup-arm64-3.17.22.exe",
+      "type": "release",
+      "checked": "2026-12-26"
+    }
+  ],
+  "addedAt": "2026-12-26",
+  "verifiedAt": "2026-12-26"
+}

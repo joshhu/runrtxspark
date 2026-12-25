@@ -1,0 +1,36 @@
+{
+  "id": "dbvisualizer",
+  "name": "DbVisualizer",
+  "vendor": "DbVis Software AB",
+  "category": "developer",
+  "status": "native",
+  "scope": "windows-on-arm",
+  "maturity": "stable",
+  "confidence": "medium",
+  "version": "26.3.1+",
+  "homepage": "https://www.dbvis.com",
+  "summary": {
+    "en": "SQL client and database tool; 26.3.1 ships a Windows arm64 installer that bundles a JRE.",
+    "zh-TW": "SQL 用戶端與資料庫工具；26.3.1 版提供內附 JRE 的 Windows arm64 安裝檔。"
+  },
+  "caveats": [
+    {
+      "en": "Source covers Windows on Arm in general; RTX Spark was not tested.",
+      "zh-TW": "來源涵蓋一般 Windows on Arm，未針對 RTX Spark 測試。"
+    },
+    {
+      "en": "Only the installer architecture in the winget manifest was confirmed; runtime behavior is untested.",
+      "zh-TW": "只確認了 winget 資訊清單中的安裝檔架構，執行行為尚未驗證。"
+    }
+  ],
+  "evidence": [
+    {
+      "url": "https://raw.githubusercontent.com/microsoft/winget-pkgs/master/manifests/d/DBVis/DBVisualizer/26.3.1/DBVis.DBVisualizer.installer.yaml",
+      "title": "winget manifest 26.3.1: dbvis_windows-arm64_26_3_1_jre.exe",
+      "type": "release",
+      "checked": "2026-12-26"
+    }
+  ],
+  "addedAt": "2026-12-26",
+  "verifiedAt": "2026-12-26"
+}

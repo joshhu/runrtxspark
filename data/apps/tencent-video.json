@@ -17,7 +17,7 @@
       "url": "https://raw.githubusercontent.com/Linaro/works-on-woa/staging/src/data/content/projects.json",
       "title": "Linaro Works on WoA record: 腾讯视频 (Tencent Video), native, from 11.113.2730.0",
       "type": "aggregator",
-      "checked": "2026-11-28"
+      "checked": "2026-12-26"
     }
   ],
   "caveats": [
@@ -28,5 +28,5 @@
   ],
   "scope": "windows-on-arm",
   "addedAt": "2026-11-28",
-  "verifiedAt": "2026-11-28"
+  "verifiedAt": "2026-12-26"
 }

@@ -17,7 +17,7 @@
       "url": "https://raw.githubusercontent.com/microsoft/winget-pkgs/master/manifests/m/Microsoft/VisualStudioCode/CLI/1.148.0/Microsoft.VisualStudioCode.CLI.installer.yaml",
       "title": "winget manifest 1.148.0: arm64 installer vscode_cli_win32_arm64_cli.zip",
       "type": "release",
-      "checked": "2026-11-28"
+      "checked": "2026-12-26"
     }
   ],
   "caveats": [
@@ -28,5 +28,5 @@
   ],
   "scope": "windows-on-arm",
   "addedAt": "2026-11-28",
-  "verifiedAt": "2026-11-28"
+  "verifiedAt": "2026-12-26"
 }

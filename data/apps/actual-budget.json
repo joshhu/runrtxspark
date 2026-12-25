@@ -28,9 +28,9 @@
       "url": "https://raw.githubusercontent.com/microsoft/winget-pkgs/master/manifests/a/ActualBudget/ActualBudget/26.11.0/ActualBudget.ActualBudget.installer.yaml",
       "title": "winget manifest 26.11.0: Actual-windows-arm64.exe",
       "type": "release",
-      "checked": "2026-11-29"
+      "checked": "2026-12-26"
     }
   ],
   "addedAt": "2026-11-29",
-  "verifiedAt": "2026-11-29"
+  "verifiedAt": "2026-12-26"
 }

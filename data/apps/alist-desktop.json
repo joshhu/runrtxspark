@@ -1,0 +1,36 @@
+{
+  "id": "alist-desktop",
+  "name": "AList Desktop",
+  "vendor": "AList (nn.ci)",
+  "category": "utility",
+  "status": "native",
+  "scope": "windows-on-arm",
+  "maturity": "stable",
+  "confidence": "medium",
+  "version": "3.69.0+",
+  "homepage": "https://ad.nn.ci/",
+  "summary": {
+    "en": "Desktop manager for the AList multi-cloud file listing server, from China; 3.69.0 ships a Windows arm64 installer.",
+    "zh-TW": "來自中國的 AList 多雲端檔案列表伺服器桌面管理程式；3.69.0 版提供 Windows arm64 安裝檔。"
+  },
+  "caveats": [
+    {
+      "en": "Source covers Windows on Arm in general; RTX Spark was not tested.",
+      "zh-TW": "來源涵蓋一般 Windows on Arm，未針對 RTX Spark 測試。"
+    },
+    {
+      "en": "Only the installer architecture in the winget manifest was confirmed; runtime behavior is untested.",
+      "zh-TW": "只確認了 winget 資訊清單中的安裝檔架構，執行行為尚未驗證。"
+    }
+  ],
+  "evidence": [
+    {
+      "url": "https://raw.githubusercontent.com/microsoft/winget-pkgs/master/manifests/a/AList/AListDesktop/3.69.0/AList.AListDesktop.installer.yaml",
+      "title": "winget manifest 3.69.0: alist-desktop_3.69.0_arm64-setup.exe",
+      "type": "release",
+      "checked": "2026-12-26"
+    }
+  ],
+  "addedAt": "2026-12-26",
+  "verifiedAt": "2026-12-26"
+}

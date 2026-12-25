@@ -1,0 +1,36 @@
+{
+  "id": "ente-photos",
+  "name": "ente Photos",
+  "vendor": "ente",
+  "category": "utility",
+  "status": "native",
+  "scope": "windows-on-arm",
+  "maturity": "stable",
+  "confidence": "medium",
+  "version": "2.0.0+",
+  "homepage": "https://ente.io",
+  "summary": {
+    "en": "Desktop client for the end-to-end encrypted ente photo service; 2.0.0 ships a Windows arm64 installer.",
+    "zh-TW": "端對端加密相簿服務 ente 的桌面用戶端；2.0.0 版提供 Windows arm64 安裝檔。"
+  },
+  "caveats": [
+    {
+      "en": "Source covers Windows on Arm in general; RTX Spark was not tested.",
+      "zh-TW": "來源涵蓋一般 Windows on Arm，未針對 RTX Spark 測試。"
+    },
+    {
+      "en": "Only the installer architecture in the winget manifest was confirmed; runtime behavior is untested.",
+      "zh-TW": "只確認了 winget 資訊清單中的安裝檔架構，執行行為尚未驗證。"
+    }
+  ],
+  "evidence": [
+    {
+      "url": "https://raw.githubusercontent.com/microsoft/winget-pkgs/master/manifests/e/ente-io/photos-desktop/2.0.0/ente-io.photos-desktop.installer.yaml",
+      "title": "winget manifest 2.0.0: ente-2.0.0-arm64.exe",
+      "type": "release",
+      "checked": "2026-12-26"
+    }
+  ],
+  "addedAt": "2026-12-26",
+  "verifiedAt": "2026-12-26"
+}
