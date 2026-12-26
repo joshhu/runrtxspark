@@ -1,0 +1,40 @@
+{
+  "id": "antutu",
+  "name": "Antutu Benchmark (安兔兔)",
+  "vendor": "Antutu",
+  "category": "utility",
+  "status": "native",
+  "scope": "windows-on-arm",
+  "maturity": "stable",
+  "confidence": "medium",
+  "version": "2.0.0.112+",
+  "homepage": "https://www.antutu.com/download.htm",
+  "aliases": [
+    "安兔兔",
+    "安兔兔評測"
+  ],
+  "summary": {
+    "en": "Antutu benchmark for Windows (China's widely used hardware benchmark); Linaro lists it as native Arm64 from 2.0.0.112.",
+    "zh-TW": "安兔兔（中國常用的硬體跑分工具）Windows 版；Linaro 列為自 2.0.0.112 起原生 Arm64。"
+  },
+  "caveats": [
+    {
+      "en": "Source covers Windows on Arm in general (Linaro record validated on Qualcomm and NVIDIA hardware, last updated 2026-09-29); it does not state an RTX Spark test.",
+      "zh-TW": "來源涵蓋一般 Windows on Arm（Linaro 紀錄於 高通與 NVIDIA 硬體驗證，最後更新 2026-09-29），未明確說明 RTX Spark 測試。"
+    },
+    {
+      "en": "Only Linaro's record was read; the vendor site could not be reached from this environment.",
+      "zh-TW": "僅讀取 Linaro 紀錄；本環境無法連線原廠網站。"
+    }
+  ],
+  "evidence": [
+    {
+      "url": "https://raw.githubusercontent.com/Linaro/works-on-woa/staging/src/data/content/projects.json",
+      "title": "Linaro Works on WoA record: 安兔兔 (Antutu), native, from 2.0.0.112",
+      "type": "aggregator",
+      "checked": "2026-12-27"
+    }
+  ],
+  "addedAt": "2026-12-27",
+  "verifiedAt": "2026-12-27"
+}

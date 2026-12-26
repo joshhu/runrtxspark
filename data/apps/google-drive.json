@@ -1,0 +1,36 @@
+{
+  "id": "google-drive",
+  "name": "Google Drive for desktop",
+  "vendor": "Google",
+  "category": "productivity",
+  "status": "native",
+  "scope": "windows-on-arm",
+  "maturity": "stable",
+  "confidence": "medium",
+  "version": "100.0.2.0+",
+  "homepage": "https://www.google.com/drive/download/",
+  "summary": {
+    "en": "Google Drive desktop sync client; Linaro lists a native Arm64 build from 100.0.2.0.",
+    "zh-TW": "Google 雲端硬碟桌面同步用戶端；Linaro 列為自 100.0.2.0 起提供原生 Arm64 版本。"
+  },
+  "caveats": [
+    {
+      "en": "Source covers Windows on Arm in general (Linaro record validated on Qualcomm and NVIDIA hardware, last updated 2026-09-29); it does not state an RTX Spark test.",
+      "zh-TW": "來源涵蓋一般 Windows on Arm（Linaro 紀錄於 高通與 NVIDIA 硬體驗證，最後更新 2026-09-29），未明確說明 RTX Spark 測試。"
+    },
+    {
+      "en": "The link in Linaro's record points to an Arm64 beta installer, so early Arm64 builds may have been beta.",
+      "zh-TW": "Linaro 紀錄的連結指向 Arm64 beta 安裝檔，早期 Arm64 版本可能為 beta。"
+    }
+  ],
+  "evidence": [
+    {
+      "url": "https://raw.githubusercontent.com/Linaro/works-on-woa/staging/src/data/content/projects.json",
+      "title": "Linaro Works on WoA record: Google Drive, native, from 100.0.2.0",
+      "type": "aggregator",
+      "checked": "2026-12-27"
+    }
+  ],
+  "addedAt": "2026-12-27",
+  "verifiedAt": "2026-12-27"
+}

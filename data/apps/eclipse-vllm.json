@@ -1,0 +1,42 @@
+{
+  "id": "eclipse-vllm",
+  "name": "Eclipse (vLLM Control Bar)",
+  "vendor": "adrianweidig",
+  "category": "ai",
+  "status": "native",
+  "scope": "rtx-spark",
+  "maturity": "community",
+  "confidence": "low",
+  "version": "0.5.1",
+  "homepage": "https://github.com/adrianweidig/eclipse-vllm",
+  "summary": {
+    "en": "Open-source desktop control bar for local and remote vLLM servers; releases include a Windows ARM64 installer and an RTX Spark N1X profile developed on an ASUS ProArt P16.",
+    "zh-TW": "開源桌面工具列，用來管理本機與遠端 vLLM 伺服器；發行版包含 Windows ARM64 安裝程式與 RTX Spark N1X 設定檔，作者在 ASUS ProArt P16 上開發。"
+  },
+  "caveats": [
+    {
+      "en": "Community project by one author; the README points to a separate N1X runtime document for test coverage, which was not read.",
+      "zh-TW": "單一作者的社群專案；README 另有 N1X 執行環境文件說明測試範圍，本次未讀取。"
+    },
+    {
+      "en": "The vLLM server itself typically runs on Linux, WSL 2 or a remote machine; the Windows ARM64 app is the control client.",
+      "zh-TW": "vLLM 伺服器通常在 Linux、WSL 2 或遠端機器上執行；Windows ARM64 應用程式只是控制端。"
+    }
+  ],
+  "evidence": [
+    {
+      "url": "https://github.com/adrianweidig/eclipse-vllm",
+      "title": "Eclipse README: RTX Spark N1X profile, developed on ASUS ProArt P16 H7607",
+      "type": "community",
+      "checked": "2026-12-27"
+    },
+    {
+      "url": "https://github.com/adrianweidig/eclipse-vllm/releases",
+      "title": "Eclipse 0.5.1 release: Eclipse-vLLM-0.5.1-windows-arm64-setup.exe",
+      "type": "community",
+      "checked": "2026-12-27"
+    }
+  ],
+  "addedAt": "2026-12-27",
+  "verifiedAt": "2026-12-27"
+}

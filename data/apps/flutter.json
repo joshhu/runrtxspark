@@ -1,0 +1,32 @@
+{
+  "id": "flutter",
+  "name": "Flutter",
+  "vendor": "Google",
+  "category": "developer",
+  "status": "native",
+  "scope": "windows-on-arm",
+  "maturity": "stable",
+  "confidence": "medium",
+  "version": "3.10.6+",
+  "homepage": "https://docs.flutter.dev/get-started/install/windows",
+  "summary": {
+    "en": "Flutter SDK; Linaro lists it as native Arm64 from 3.10.6.",
+    "zh-TW": "Flutter SDK；Linaro 列為自 3.10.6 起原生 Arm64。"
+  },
+  "caveats": [
+    {
+      "en": "Source covers Windows on Arm in general (Linaro record validated on Qualcomm and NVIDIA hardware, last updated 2026-09-29); it does not state an RTX Spark test.",
+      "zh-TW": "來源涵蓋一般 Windows on Arm（Linaro 紀錄於 高通與 NVIDIA 硬體驗證，最後更新 2026-09-29），未明確說明 RTX Spark 測試。"
+    }
+  ],
+  "evidence": [
+    {
+      "url": "https://raw.githubusercontent.com/Linaro/works-on-woa/staging/src/data/content/projects.json",
+      "title": "Linaro Works on WoA record: Flutter, native, from 3.10.6",
+      "type": "aggregator",
+      "checked": "2026-12-27"
+    }
+  ],
+  "addedAt": "2026-12-27",
+  "verifiedAt": "2026-12-27"
+}

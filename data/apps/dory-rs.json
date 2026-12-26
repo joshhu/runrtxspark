@@ -1,0 +1,42 @@
+{
+  "id": "dory-rs",
+  "name": "dory-rs",
+  "vendor": "Davood-M",
+  "category": "ai",
+  "status": "native",
+  "scope": "rtx-spark",
+  "maturity": "community",
+  "confidence": "low",
+  "version": "v0.1.3",
+  "homepage": "https://github.com/Davood-M/dory-rs",
+  "summary": {
+    "en": "Small Rust inference engine and OpenAI-compatible chat server for NVIDIA Dory 2.0 4B, shipped as a Windows ARM64 release tested by its author on an RTX Spark N1X laptop.",
+    "zh-TW": "以 Rust 撰寫的小型推論引擎與相容 OpenAI 的聊天伺服器，執行 NVIDIA Dory 2.0 4B；提供 Windows ARM64 版本，作者在 RTX Spark N1X 筆電上測試。"
+  },
+  "caveats": [
+    {
+      "en": "Test claim is self-reported by the author on one 64 GiB laptop (driver 616.30); the model weights (about 8.25 GB) are downloaded separately from NVIDIA.",
+      "zh-TW": "測試結果為作者自行回報，僅一台 64 GiB 筆電（驅動程式 616.30）；模型權重（約 8.25 GB）需另從 NVIDIA 下載。"
+    },
+    {
+      "en": "Releases page lists v0.1.0 to v0.1.3 (all 25 Dec); individual asset file names were not visible when read.",
+      "zh-TW": "發行頁列出 v0.1.0 至 v0.1.3（皆為 12 月 25 日）；讀取時看不到各檔案名稱。"
+    }
+  ],
+  "evidence": [
+    {
+      "url": "https://github.com/Davood-M/dory-rs",
+      "title": "dory-rs README: Windows ARM64 ZIP, tested on an RTX Spark N1X laptop",
+      "type": "community",
+      "checked": "2026-12-27"
+    },
+    {
+      "url": "https://github.com/Davood-M/dory-rs/releases",
+      "title": "dory-rs releases: v0.1.3 for Windows ARM64 (latest)",
+      "type": "community",
+      "checked": "2026-12-27"
+    }
+  ],
+  "addedAt": "2026-12-27",
+  "verifiedAt": "2026-12-27"
+}

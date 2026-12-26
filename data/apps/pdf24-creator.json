@@ -28,9 +28,9 @@
       "url": "https://raw.githubusercontent.com/microsoft/winget-pkgs/master/manifests/g/geeksoftwareGmbH/PDF24Creator/11.36.0/geeksoftwareGmbH.PDF24Creator.installer.yaml",
       "title": "winget manifest 11.36.0: pdf24-creator-11.36.0-arm64.msi",
       "type": "release",
-      "checked": "2026-11-29"
+      "checked": "2026-12-27"
     }
   ],
   "addedAt": "2026-11-29",
-  "verifiedAt": "2026-11-29"
+  "verifiedAt": "2026-12-27"
 }

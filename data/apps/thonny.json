@@ -28,9 +28,9 @@
       "url": "https://raw.githubusercontent.com/microsoft/winget-pkgs/master/manifests/a/AivarAnnamaa/Thonny/5.0.1/AivarAnnamaa.Thonny.installer.yaml",
       "title": "winget manifest 5.0.1: thonny-5.0.1-arm64.exe",
       "type": "release",
-      "checked": "2026-11-29"
+      "checked": "2026-12-27"
     }
   ],
   "addedAt": "2026-11-29",
-  "verifiedAt": "2026-11-29"
+  "verifiedAt": "2026-12-27"
 }

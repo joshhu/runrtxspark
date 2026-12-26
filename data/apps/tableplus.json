@@ -1,0 +1,35 @@
+{
+  "id": "tableplus",
+  "name": "TablePlus",
+  "vendor": "TablePlus",
+  "category": "developer",
+  "status": "native",
+  "scope": "windows-on-arm",
+  "maturity": "stable",
+  "confidence": "medium",
+  "homepage": "https://tableplus.com/",
+  "summary": {
+    "en": "Database management GUI; Linaro lists it as native Arm64 and validated on NVIDIA hardware.",
+    "zh-TW": "資料庫管理圖形介面工具；Linaro 列為原生 Arm64，並於 NVIDIA 硬體驗證。"
+  },
+  "caveats": [
+    {
+      "en": "Source covers Windows on Arm in general (Linaro record validated on NVIDIA hardware, last updated 2026-09-29); it does not state an RTX Spark test.",
+      "zh-TW": "來源涵蓋一般 Windows on Arm（Linaro 紀錄於 NVIDIA 硬體驗證，最後更新 2026-09-29），未明確說明 RTX Spark 測試。"
+    },
+    {
+      "en": "Linaro's record gives no version number.",
+      "zh-TW": "Linaro 紀錄未提供版本號。"
+    }
+  ],
+  "evidence": [
+    {
+      "url": "https://raw.githubusercontent.com/Linaro/works-on-woa/staging/src/data/content/projects.json",
+      "title": "Linaro Works on WoA record: TablePlus, native",
+      "type": "aggregator",
+      "checked": "2026-12-27"
+    }
+  ],
+  "addedAt": "2026-12-27",
+  "verifiedAt": "2026-12-27"
+}

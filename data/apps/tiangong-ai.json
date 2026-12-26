@@ -1,0 +1,40 @@
+{
+  "id": "tiangong-ai",
+  "name": "TianGong AI (天工AI)",
+  "vendor": "Kunlun Tech",
+  "category": "ai",
+  "status": "native",
+  "scope": "windows-on-arm",
+  "maturity": "stable",
+  "confidence": "medium",
+  "version": "1.1.0.0+",
+  "homepage": "https://apps.microsoft.com/detail/9NBS0BLH052B",
+  "aliases": [
+    "天工AI",
+    "天工 AI"
+  ],
+  "summary": {
+    "en": "Kunlun Tech's Chinese AI assistant desktop app; Linaro lists it as native Arm64 from 1.1.0.0.",
+    "zh-TW": "崑崙萬維的中國 AI 助理桌面版；Linaro 列為自 1.1.0.0 起原生 Arm64。"
+  },
+  "caveats": [
+    {
+      "en": "Source covers Windows on Arm in general (Linaro record validated on Qualcomm hardware, last updated 2026-03-02); it does not state an RTX Spark test.",
+      "zh-TW": "來源涵蓋一般 Windows on Arm（Linaro 紀錄於 高通硬體驗證，最後更新 2026-03-02），未明確說明 RTX Spark 測試。"
+    },
+    {
+      "en": "Only Linaro's record was read; the vendor listing could not be reached from this environment.",
+      "zh-TW": "僅讀取 Linaro 紀錄；本環境無法連線原廠頁面。"
+    }
+  ],
+  "evidence": [
+    {
+      "url": "https://raw.githubusercontent.com/Linaro/works-on-woa/staging/src/data/content/projects.json",
+      "title": "Linaro Works on WoA record: 天工AI (TianGong AI), native, from 1.1.0.0",
+      "type": "aggregator",
+      "checked": "2026-12-27"
+    }
+  ],
+  "addedAt": "2026-12-27",
+  "verifiedAt": "2026-12-27"
+}
