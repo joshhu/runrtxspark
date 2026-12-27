@@ -28,9 +28,9 @@
       "url": "https://raw.githubusercontent.com/microsoft/winget-pkgs/master/manifests/a/astral-sh/uv/0.13.10/astral-sh.uv.installer.yaml",
       "title": "winget manifest 0.13.10: uv-aarch64-pc-windows-msvc.zip",
       "type": "release",
-      "checked": "2026-11-29"
+      "checked": "2026-12-28"
     }
   ],
   "addedAt": "2026-11-29",
-  "verifiedAt": "2026-11-29"
+  "verifiedAt": "2026-12-28"
 }

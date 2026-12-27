@@ -1,0 +1,36 @@
+{
+  "id": "tchmaterial-parser",
+  "name": "國家中小學智慧教育平台 資源下載工具",
+  "vendor": "happycola233",
+  "category": "utility",
+  "status": "native",
+  "scope": "windows-on-arm",
+  "maturity": "community",
+  "confidence": "medium",
+  "version": "4.5",
+  "homepage": "https://github.com/happycola233/tchMaterial-parser",
+  "summary": {
+    "en": "Downloader for textbooks on China's national primary and secondary school education platform; v4.5 ships a Windows arm64 executable.",
+    "zh-TW": "中國「國家中小學智慧教育平台」教材下載工具；4.5 版提供 Windows arm64 執行檔。"
+  },
+  "caveats": [
+    {
+      "en": "Source covers Windows on Arm in general; RTX Spark was not tested.",
+      "zh-TW": "來源涵蓋一般 Windows on Arm，未針對 RTX Spark 測試。"
+    },
+    {
+      "en": "Only the installer architecture in the winget manifest was confirmed; runtime behavior is untested. Mainland China service, community tool.",
+      "zh-TW": "僅確認 winget 資訊清單所列的安裝檔架構；執行行為未測試。為中國大陸服務的社群工具。"
+    }
+  ],
+  "evidence": [
+    {
+      "url": "https://raw.githubusercontent.com/microsoft/winget-pkgs/master/manifests/h/happycola233/tchMaterial-parser/4.5/happycola233.tchMaterial-parser.installer.yaml",
+      "title": "winget manifest 4.5: tchMaterial-parser-windows-arm64.exe",
+      "type": "release",
+      "checked": "2026-12-28"
+    }
+  ],
+  "addedAt": "2026-12-28",
+  "verifiedAt": "2026-12-28"
+}

@@ -24,9 +24,9 @@
       "url": "https://raw.githubusercontent.com/microsoft/winget-pkgs/master/manifests/e/EclipseFoundation/Eclipse/Java/2026-09/EclipseFoundation.Eclipse.Java.installer.yaml",
       "title": "winget manifest 2026-09: eclipse-java-2026-09-R-win32-aarch64.zip",
       "type": "release",
-      "checked": "2026-11-30"
+      "checked": "2026-12-28"
     }
   ],
   "addedAt": "2026-11-30",
-  "verifiedAt": "2026-11-30"
+  "verifiedAt": "2026-12-28"
 }

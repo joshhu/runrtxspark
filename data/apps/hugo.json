@@ -24,9 +24,9 @@
       "url": "https://raw.githubusercontent.com/microsoft/winget-pkgs/master/manifests/h/Hugo/Hugo/0.170.1/Hugo.Hugo.installer.yaml",
       "title": "winget manifest 0.170.1: arm64 installer",
       "type": "release",
-      "checked": "2026-12-01"
+      "checked": "2026-12-28"
     }
   ],
   "addedAt": "2026-12-01",
-  "verifiedAt": "2026-12-01"
+  "verifiedAt": "2026-12-28"
 }

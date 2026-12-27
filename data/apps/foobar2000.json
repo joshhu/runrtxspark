@@ -24,9 +24,9 @@
       "url": "https://raw.githubusercontent.com/microsoft/winget-pkgs/master/manifests/p/PeterPawlowski/foobar2000/2.26.3/PeterPawlowski.foobar2000.installer.yaml",
       "title": "winget manifest 2.26.3: foobar2000-arm64ec_v2.26.3.exe",
       "type": "release",
-      "checked": "2026-11-30"
+      "checked": "2026-12-28"
     }
   ],
   "addedAt": "2026-11-30",
-  "verifiedAt": "2026-11-30"
+  "verifiedAt": "2026-12-28"
 }

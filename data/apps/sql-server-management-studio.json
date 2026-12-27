@@ -1,0 +1,36 @@
+{
+  "id": "sql-server-management-studio",
+  "name": "SQL Server Management Studio",
+  "vendor": "Microsoft",
+  "category": "developer",
+  "status": "native",
+  "scope": "windows-on-arm",
+  "maturity": "stable",
+  "confidence": "high",
+  "version": "22.13.2",
+  "homepage": "https://learn.microsoft.com/en-us/ssms/",
+  "summary": {
+    "en": "SSMS 22 runs natively on Windows Arm64 for core scenarios such as connecting and querying.",
+    "zh-TW": "SSMS 22 在 Windows Arm64 上可原生執行核心功能，例如連線與查詢。"
+  },
+  "caveats": [
+    {
+      "en": "Source covers Windows on Arm in general; RTX Spark was not tested.",
+      "zh-TW": "來源涵蓋一般 Windows on Arm，未針對 RTX Spark 測試。"
+    },
+    {
+      "en": "Arm64 support began as initial support for core scenarios; the Migrate SQL Server command is unavailable on Arm64 (use x64 SSMS), and Profiler and Database Tuning Advisor run as 32-bit applications.",
+      "zh-TW": "Arm64 支援起初僅涵蓋核心情境；Arm64 上無法使用「Migrate SQL Server」命令（請改用 x64 SSMS），Profiler 與 Database Tuning Advisor 以 32 位元應用程式執行。"
+    }
+  ],
+  "evidence": [
+    {
+      "url": "https://learn.microsoft.com/en-us/ssms/release-notes-22",
+      "title": "SSMS 22 release notes (22.13.2, Dec 16, 2026): Arm64 support entries and fixes",
+      "type": "vendor",
+      "checked": "2026-12-28"
+    }
+  ],
+  "addedAt": "2026-12-28",
+  "verifiedAt": "2026-12-28"
+}

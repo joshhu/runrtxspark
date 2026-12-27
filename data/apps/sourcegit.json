@@ -24,9 +24,9 @@
       "url": "https://raw.githubusercontent.com/microsoft/winget-pkgs/master/manifests/s/sourcegit-scm/SourceGit/2026.23/sourcegit-scm.SourceGit.installer.yaml",
       "title": "winget manifest 2026.23: sourcegit_2026.23.win-arm64.zip",
       "type": "release",
-      "checked": "2026-11-30"
+      "checked": "2026-12-28"
     }
   ],
   "addedAt": "2026-11-30",
-  "verifiedAt": "2026-11-30"
+  "verifiedAt": "2026-12-28"
 }

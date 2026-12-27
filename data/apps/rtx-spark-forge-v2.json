@@ -1,0 +1,32 @@
+{
+  "id": "rtx-spark-forge-v2",
+  "name": "RTX Spark Forge v2",
+  "vendor": "Albin0903",
+  "category": "ai",
+  "status": "native",
+  "scope": "rtx-spark",
+  "maturity": "community",
+  "confidence": "low",
+  "version": "v2",
+  "homepage": "https://github.com/Albin0903/rtx-spark-forge-v2",
+  "summary": {
+    "en": "Community local LLM server (Basalt engine build) for Windows 11 ARM64 on RTX Spark N1X, built from source and measured by its author.",
+    "zh-TW": "社群製作的本機 LLM 伺服器（Basalt 引擎），適用 RTX Spark N1X 上的 Windows 11 ARM64，需自行從原始碼建置，作者已實測。"
+  },
+  "caveats": [
+    {
+      "en": "No prebuilt release; build from source with Visual Studio ARM64 tools and CUDA 13.5. Measurements come from one laptop and are self-reported.",
+      "zh-TW": "沒有預先編譯的發行版；需以 Visual Studio ARM64 工具與 CUDA 13.5 從原始碼建置。測量結果僅來自一台筆電，由作者自行回報。"
+    }
+  ],
+  "evidence": [
+    {
+      "url": "https://github.com/Albin0903/rtx-spark-forge-v2",
+      "title": "README: built and measured on Windows ARM64, RTX Spark N1X laptop, 23 Dec 2026",
+      "type": "community",
+      "checked": "2026-12-28"
+    }
+  ],
+  "addedAt": "2026-12-28",
+  "verifiedAt": "2026-12-28"
+}

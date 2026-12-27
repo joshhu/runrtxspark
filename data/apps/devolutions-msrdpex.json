@@ -1,0 +1,36 @@
+{
+  "id": "devolutions-msrdpex",
+  "name": "Devolutions Microsoft RDP Extensions",
+  "vendor": "Devolutions",
+  "category": "utility",
+  "status": "native",
+  "scope": "windows-on-arm",
+  "maturity": "stable",
+  "confidence": "medium",
+  "version": "2026.12.19.0",
+  "homepage": "https://github.com/Devolutions/MsRdpEx",
+  "summary": {
+    "en": "Extensions for the Microsoft RDP client; the release ships an arm64 MSI.",
+    "zh-TW": "Microsoft RDP 用戶端的擴充元件；發行版提供 arm64 MSI。"
+  },
+  "caveats": [
+    {
+      "en": "Source covers Windows on Arm in general; RTX Spark was not tested.",
+      "zh-TW": "來源涵蓋一般 Windows on Arm，未針對 RTX Spark 測試。"
+    },
+    {
+      "en": "Only the installer architecture in the winget manifest was confirmed; runtime behavior is untested.",
+      "zh-TW": "僅確認 winget 資訊清單所列的安裝檔架構；執行行為未測試。"
+    }
+  ],
+  "evidence": [
+    {
+      "url": "https://raw.githubusercontent.com/microsoft/winget-pkgs/master/manifests/d/Devolutions/MsRdpEx/2026.12.19.0/Devolutions.MsRdpEx.installer.yaml",
+      "title": "winget manifest 2026.12.19.0: MsRdpEx-2026.12.19.0-arm64.msi",
+      "type": "release",
+      "checked": "2026-12-28"
+    }
+  ],
+  "addedAt": "2026-12-28",
+  "verifiedAt": "2026-12-28"
+}
