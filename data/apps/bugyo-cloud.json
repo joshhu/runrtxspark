@@ -1,0 +1,32 @@
+{
+  "id": "bugyo-cloud",
+  "name": "Bugyo Cloud (奉行クラウド)",
+  "vendor": "OBC (Japan)",
+  "category": "productivity",
+  "status": "prism",
+  "scope": "windows-on-arm",
+  "maturity": "stable",
+  "confidence": "low",
+  "version": "x64",
+  "homepage": "https://www.obcnet.jp/news/25015",
+  "summary": {
+    "en": "Japanese business accounting and payroll service client; Linaro lists it as running under emulation.",
+    "zh-TW": "日本的企業會計與薪資服務用戶端；Linaro 列為以模擬方式執行。"
+  },
+  "caveats": [
+    {
+      "en": "Source covers Windows on Arm in general (Linaro record, last updated 2026-04-17); RTX Spark was not tested.",
+      "zh-TW": "來源涵蓋一般 Windows on Arm（Linaro 紀錄，最後更新 2026-04-17），未針對 RTX Spark 測試。"
+    }
+  ],
+  "evidence": [
+    {
+      "url": "https://raw.githubusercontent.com/Linaro/works-on-woa/staging/src/data/content/projects.json",
+      "title": "Linaro Works on WoA record: 奉行クラウド, emulation",
+      "type": "aggregator",
+      "checked": "2026-12-29"
+    }
+  ],
+  "addedAt": "2026-12-29",
+  "verifiedAt": "2026-12-29"
+}

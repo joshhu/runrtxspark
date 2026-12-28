@@ -1,0 +1,32 @@
+{
+  "id": "asus-storycube",
+  "name": "StoryCube",
+  "vendor": "ASUS",
+  "category": "creative",
+  "status": "native",
+  "scope": "windows-on-arm",
+  "maturity": "stable",
+  "confidence": "medium",
+  "version": "unlisted",
+  "homepage": "https://www.asus.com/",
+  "summary": {
+    "en": "ASUS photo and media organizer; Linaro lists it as native Arm64 and NVIDIA-validated.",
+    "zh-TW": "華碩的相片與媒體整理軟體；Linaro 列為原生 Arm64，並標示經 NVIDIA 驗證。"
+  },
+  "caveats": [
+    {
+      "en": "Source covers Windows on Arm in general (Linaro record, last updated 2026-09-29); RTX Spark was not tested.",
+      "zh-TW": "來源涵蓋一般 Windows on Arm（Linaro 紀錄，最後更新 2026-09-29），未針對 RTX Spark 測試。"
+    }
+  ],
+  "evidence": [
+    {
+      "url": "https://raw.githubusercontent.com/Linaro/works-on-woa/staging/src/data/content/projects.json",
+      "title": "Linaro Works on WoA record: StoryCube, native, validated by NVIDIA",
+      "type": "aggregator",
+      "checked": "2026-12-29"
+    }
+  ],
+  "addedAt": "2026-12-29",
+  "verifiedAt": "2026-12-29"
+}

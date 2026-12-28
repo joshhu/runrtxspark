@@ -1,0 +1,32 @@
+{
+  "id": "zoomit",
+  "name": "ZoomIt",
+  "vendor": "Microsoft (Sysinternals)",
+  "category": "utility",
+  "status": "native",
+  "scope": "windows-on-arm",
+  "maturity": "stable",
+  "confidence": "medium",
+  "version": "8.01+",
+  "homepage": "https://learn.microsoft.com/en-us/sysinternals/downloads/zoomit",
+  "summary": {
+    "en": "Screen zoom and annotation tool for presentations; Linaro lists it as native Arm64.",
+    "zh-TW": "簡報用的螢幕放大與標註工具；Linaro 列為原生 Arm64。"
+  },
+  "caveats": [
+    {
+      "en": "Source covers Windows on Arm in general (Linaro record, last updated 2026-03-02); RTX Spark was not tested.",
+      "zh-TW": "來源涵蓋一般 Windows on Arm（Linaro 紀錄，最後更新 2026-03-02），未針對 RTX Spark 測試。"
+    }
+  ],
+  "evidence": [
+    {
+      "url": "https://raw.githubusercontent.com/Linaro/works-on-woa/staging/src/data/content/projects.json",
+      "title": "Linaro Works on WoA record: ZoomIt, native, from 8.01",
+      "type": "aggregator",
+      "checked": "2026-12-29"
+    }
+  ],
+  "addedAt": "2026-12-29",
+  "verifiedAt": "2026-12-29"
+}

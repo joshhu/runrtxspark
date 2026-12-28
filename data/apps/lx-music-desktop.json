@@ -24,15 +24,15 @@
       "url": "https://github.com/lyswhut/lx-music-desktop/releases/tag/v2.12.7",
       "title": "LX Music v2.12.7 release: arm64-Setup.exe and win_arm64-green.7z",
       "type": "release",
-      "checked": "2026-11-30"
+      "checked": "2026-12-29"
     },
     {
       "url": "https://raw.githubusercontent.com/microsoft/winget-pkgs/master/manifests/l/lyswhut/lx-music-desktop/2.12.7/lyswhut.lx-music-desktop.installer.yaml",
       "title": "winget manifest 2.12.7: arm64-Setup.exe",
       "type": "release",
-      "checked": "2026-11-30"
+      "checked": "2026-12-29"
     }
   ],
   "addedAt": "2026-11-30",
-  "verifiedAt": "2026-11-30"
+  "verifiedAt": "2026-12-29"
 }

@@ -1,0 +1,32 @@
+{
+  "id": "n1xlaunch",
+  "name": "N1XLaunch",
+  "vendor": "retr0gr4d3",
+  "category": "utility",
+  "status": "native",
+  "scope": "windows-on-arm",
+  "maturity": "community",
+  "confidence": "low",
+  "version": "unlisted",
+  "homepage": "https://github.com/retr0gr4d3/N1XLAUNCH",
+  "summary": {
+    "en": "Community full-screen launcher for AI tools on RTX Spark (N1X) laptops with Copilot key support; built from source for Windows on Arm64.",
+    "zh-TW": "社群製作的全螢幕 AI 工具啟動器，支援 Copilot 鍵，適用 RTX Spark（N1X）筆電；需自行從原始碼建置 Arm64 版本。"
+  },
+  "caveats": [
+    {
+      "en": "No prebuilt release; build with the .NET 10 SDK. The README does not state an RTX Spark test result, so scope is Windows on Arm.",
+      "zh-TW": "沒有預先編譯的發行版；需以 .NET 10 SDK 建置。README 未說明 RTX Spark 實測結果，因此範圍標為 Windows on Arm。"
+    }
+  ],
+  "evidence": [
+    {
+      "url": "https://github.com/retr0gr4d3/N1XLAUNCH",
+      "title": "README: needs Windows on ARM64 and .NET 10 SDK; scripts do not build for x64",
+      "type": "community",
+      "checked": "2026-12-29"
+    }
+  ],
+  "addedAt": "2026-12-29",
+  "verifiedAt": "2026-12-29"
+}

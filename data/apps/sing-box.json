@@ -1,0 +1,36 @@
+{
+  "id": "sing-box",
+  "name": "sing-box",
+  "vendor": "SagerNet",
+  "category": "utility",
+  "status": "native",
+  "scope": "windows-on-arm",
+  "maturity": "stable",
+  "confidence": "medium",
+  "version": "1.14.9+",
+  "homepage": "https://sing-box.sagernet.org/",
+  "summary": {
+    "en": "Universal proxy platform; the 1.14.9 release ships a windows-arm64 zip.",
+    "zh-TW": "通用代理平台；1.14.9 版提供 windows-arm64 壓縮檔。"
+  },
+  "caveats": [
+    {
+      "en": "Source covers Windows on Arm in general; RTX Spark was not tested.",
+      "zh-TW": "來源涵蓋一般 Windows on Arm，未針對 RTX Spark 測試。"
+    },
+    {
+      "en": "Only the installer architecture in the winget manifest was confirmed; runtime behavior is untested.",
+      "zh-TW": "只確認了 winget 資訊清單中的安裝檔架構，執行行為尚未驗證。"
+    }
+  ],
+  "evidence": [
+    {
+      "url": "https://raw.githubusercontent.com/microsoft/winget-pkgs/master/manifests/s/SagerNet/sing-box/1.14.9/SagerNet.sing-box.installer.yaml",
+      "title": "winget manifest 1.14.9: sing-box-1.14.9-windows-arm64.zip",
+      "type": "release",
+      "checked": "2026-12-29"
+    }
+  ],
+  "addedAt": "2026-12-29",
+  "verifiedAt": "2026-12-29"
+}
