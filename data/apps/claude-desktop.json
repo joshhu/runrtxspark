@@ -6,7 +6,7 @@
   "status": "native",
   "scope": "windows-on-arm",
   "maturity": "stable",
-  "confidence": "high",
+  "confidence": "medium",
   "homepage": "https://claude.ai/download",
   "aliases": [
     "Claude"
@@ -16,9 +16,15 @@
       "url": "https://claude.ai/download",
       "title": "Claude downloads",
       "type": "vendor",
-      "checked": "2026-11-30"
+      "checked": "2026-12-30"
     }
   ],
   "addedAt": "2026-10-31",
-  "verifiedAt": "2026-11-30"
+  "verifiedAt": "2026-12-30",
+  "caveats": [
+    {
+      "en": "On 2026-12-30 the download page listed only an x64 Windows installer and a Microsoft Store entry, with no explicit Arm64 download, so native status is no longer confirmed by the page. Re-verify when a vendor source states it.",
+      "zh-TW": "2026-12-30 下載頁面只列出 x64 Windows 安裝檔與 Microsoft Store 項目，沒有明確的 Arm64 下載，因此該頁面已無法確認原生狀態。待有廠商來源明確說明時再重新驗證。"
+    }
+  ]
 }

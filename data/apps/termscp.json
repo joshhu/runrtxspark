@@ -1,0 +1,36 @@
+{
+  "id": "termscp",
+  "name": "termscp",
+  "vendor": "veeso",
+  "category": "utility",
+  "status": "native",
+  "scope": "windows-on-arm",
+  "maturity": "stable",
+  "confidence": "medium",
+  "version": "1.2.3",
+  "homepage": "https://github.com/veeso/termscp",
+  "summary": {
+    "en": "Terminal file-transfer client (SCP, SFTP, FTP, S3); the 1.2.3 release ships an aarch64-pc-windows-msvc zip.",
+    "zh-TW": "終端機檔案傳輸用戶端（SCP、SFTP、FTP、S3）；1.2.3 版提供 aarch64-pc-windows-msvc 壓縮檔。"
+  },
+  "caveats": [
+    {
+      "en": "Source covers Windows on Arm in general; RTX Spark was not tested.",
+      "zh-TW": "來源涵蓋一般 Windows on Arm，未針對 RTX Spark 測試。"
+    },
+    {
+      "en": "Only the installer architecture in the winget manifest was confirmed; runtime behavior is untested.",
+      "zh-TW": "只確認了 winget 資訊清單中的安裝檔架構，執行行為尚未驗證。"
+    }
+  ],
+  "evidence": [
+    {
+      "url": "https://raw.githubusercontent.com/microsoft/winget-pkgs/master/manifests/v/veeso/termscp/1.2.3/veeso.termscp.installer.yaml",
+      "title": "winget manifest 1.2.3: termscp-v1.2.3-aarch64-pc-windows-msvc.zip",
+      "type": "release",
+      "checked": "2026-12-30"
+    }
+  ],
+  "addedAt": "2026-12-30",
+  "verifiedAt": "2026-12-30"
+}

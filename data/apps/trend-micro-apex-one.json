@@ -1,0 +1,36 @@
+{
+  "id": "trend-micro-apex-one",
+  "name": "Trend Micro Apex One Security Agent",
+  "vendor": "Trend Micro 趨勢科技",
+  "category": "utility",
+  "status": "native",
+  "scope": "windows-on-arm",
+  "maturity": "stable",
+  "confidence": "medium",
+  "version": "20.0.0-6912",
+  "homepage": "https://www.trendmicro.com/en_us/business/products/endpoint-security.html",
+  "summary": {
+    "en": "Trend Micro's business endpoint security agent; Linaro lists the Arm build as native.",
+    "zh-TW": "趨勢科技的企業端點防護代理程式；Linaro 記錄 Arm 版為原生。"
+  },
+  "caveats": [
+    {
+      "en": "Source covers Windows on Arm in general; RTX Spark was not tested.",
+      "zh-TW": "來源涵蓋一般 Windows on Arm，未針對 RTX Spark 測試。"
+    },
+    {
+      "en": "Vendor page was not read; the result rests on the Linaro record alone. Enterprise agents may need Arm-specific policies from the management console.",
+      "zh-TW": "未讀取廠商頁面，結果僅依據 Linaro 記錄。企業版代理程式可能需要在管理主控台另設 Arm 專用政策。"
+    }
+  ],
+  "evidence": [
+    {
+      "url": "https://raw.githubusercontent.com/Linaro/works-on-woa/staging/src/data/content/projects.json",
+      "title": "Linaro Works on WoA record trendmicroapex: native, 20.0.0-6912, validated on Qualcomm, updated 2026-03-02",
+      "type": "aggregator",
+      "checked": "2026-12-30"
+    }
+  ],
+  "addedAt": "2026-12-30",
+  "verifiedAt": "2026-12-30"
+}

@@ -1,0 +1,32 @@
+{
+  "id": "model-desk",
+  "name": "Model-Desk",
+  "vendor": "Hearts-miku (community)",
+  "category": "ai",
+  "status": "native",
+  "scope": "rtx-spark",
+  "maturity": "community",
+  "confidence": "low",
+  "version": "0.10.1",
+  "homepage": "https://github.com/Hearts-miku/Model-Desk",
+  "summary": {
+    "en": "Community bilingual local AI model manager for Windows 11 ARM64, shipped as a portable arm64 zip.",
+    "zh-TW": "社群製作的雙語本機 AI 模型管理工具，提供 Windows 11 ARM64 可攜式壓縮檔。"
+  },
+  "caveats": [
+    {
+      "en": "Self-reported by one developer with no benchmarks. The exe is unsigned, and the author marks x64 as unverified.",
+      "zh-TW": "僅為單一開發者自述，沒有效能數據。執行檔未簽章，作者也標示 x64 版未驗證。"
+    }
+  ],
+  "evidence": [
+    {
+      "url": "https://github.com/Hearts-miku/Model-Desk",
+      "title": "README and release v0.10.1: Model-Desk-0.10.1-windows-arm64.zip; 'tested on NVIDIA RTX Spark N1X'",
+      "type": "community",
+      "checked": "2026-12-30"
+    }
+  ],
+  "addedAt": "2026-12-30",
+  "verifiedAt": "2026-12-30"
+}

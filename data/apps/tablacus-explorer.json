@@ -1,0 +1,36 @@
+{
+  "id": "tablacus-explorer",
+  "name": "Tablacus Explorer",
+  "vendor": "Gaku (tablacus)",
+  "category": "utility",
+  "status": "native",
+  "scope": "windows-on-arm",
+  "maturity": "stable",
+  "confidence": "low",
+  "version": "26.6.11+",
+  "homepage": "https://tablacus.github.io/explorer_en.html",
+  "summary": {
+    "en": "Tabbed file manager with add-on support; release 26.6.11 added an ARM64 build.",
+    "zh-TW": "支援附加元件的分頁式檔案總管；26.6.11 版新增 ARM64 版本。"
+  },
+  "caveats": [
+    {
+      "en": "Source covers Windows on Arm in general; RTX Spark was not tested.",
+      "zh-TW": "來源涵蓋一般 Windows on Arm，未針對 RTX Spark 測試。"
+    },
+    {
+      "en": "The maintainer says he has no Windows Arm device and could not test the ARM64 build; he asked users to report results.",
+      "zh-TW": "作者表示沒有 Windows Arm 裝置，無法自行測試 ARM64 版本，並請使用者回報結果。"
+    }
+  ],
+  "evidence": [
+    {
+      "url": "https://github.com/tablacus/TablacusExplorer/releases",
+      "title": "Releases: 26.6.11 'ARM64 support' with a TEARM64 zip; latest 26.12.20",
+      "type": "release",
+      "checked": "2026-12-30"
+    }
+  ],
+  "addedAt": "2026-12-30",
+  "verifiedAt": "2026-12-30"
+}
