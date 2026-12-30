@@ -7,7 +7,7 @@
   "scope": "windows-on-arm",
   "maturity": "stable",
   "confidence": "medium",
-  "version": "6.1.7",
+  "version": "6.1.10",
   "homepage": "https://www.bitwig.com",
   "summary": {
     "en": "Music production software. The winget manifest links the Windows Arm installer (released 2026-11-05).",
@@ -25,12 +25,12 @@
   ],
   "evidence": [
     {
-      "url": "https://raw.githubusercontent.com/microsoft/winget-pkgs/master/manifests/b/bitwig/bitwig/6.1.7/bitwig.bitwig.installer.yaml",
-      "title": "winget manifest 6.1.7: arm64 installer",
+      "url": "https://raw.githubusercontent.com/microsoft/winget-pkgs/master/manifests/b/bitwig/bitwig/6.1.10/bitwig.bitwig.installer.yaml",
+      "title": "winget manifest 6.1.10: arm64 installer",
       "type": "release",
-      "checked": "2026-12-01"
+      "checked": "2026-12-31"
     }
   ],
   "addedAt": "2026-12-01",
-  "verifiedAt": "2026-12-01"
+  "verifiedAt": "2026-12-31"
 }

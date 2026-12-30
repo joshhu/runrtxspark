@@ -1,0 +1,36 @@
+{
+  "id": "dida365",
+  "name": "滴答清单 (Dida365)",
+  "vendor": "Hangzhou Suibiji Network Technology",
+  "category": "productivity",
+  "status": "native",
+  "scope": "windows-on-arm",
+  "maturity": "stable",
+  "confidence": "medium",
+  "version": "6.2.2.0",
+  "homepage": "https://dida365.com/windows",
+  "summary": {
+    "en": "Chinese to-do and calendar app (the Chinese edition of TickTick). Linaro records a native Arm64 build.",
+    "zh-TW": "中國的待辦與行事曆應用（TickTick 中國版）。Linaro 記錄有原生 Arm64 版本。"
+  },
+  "caveats": [
+    {
+      "en": "Source covers Windows on Arm in general; RTX Spark was not tested.",
+      "zh-TW": "來源涵蓋一般 Windows on Arm，未針對 RTX Spark 測試。"
+    },
+    {
+      "en": "Vendor page was not read; the result rests on the Linaro record alone.",
+      "zh-TW": "未讀取廠商頁面，結果僅依據 Linaro 記錄。"
+    }
+  ],
+  "evidence": [
+    {
+      "url": "https://raw.githubusercontent.com/Linaro/works-on-woa/staging/src/data/content/projects.json",
+      "title": "Linaro Works on WoA record dida365: native, 6.2.2.0, validated on Qualcomm, updated 2026-03-02",
+      "type": "aggregator",
+      "checked": "2026-12-31"
+    }
+  ],
+  "addedAt": "2026-12-31",
+  "verifiedAt": "2026-12-31"
+}

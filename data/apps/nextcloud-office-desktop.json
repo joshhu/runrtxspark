@@ -1,0 +1,32 @@
+{
+  "id": "nextcloud-office-desktop",
+  "name": "Nextcloud Office Desktop",
+  "vendor": "Nextcloud GmbH",
+  "category": "productivity",
+  "status": "native",
+  "scope": "windows-on-arm",
+  "maturity": "stable",
+  "confidence": "medium",
+  "version": "9.3.10",
+  "homepage": "https://nextcloud.com/office/",
+  "summary": {
+    "en": "Desktop editors for documents stored on Nextcloud. The winget manifest lists a Windows arm64 installer.",
+    "zh-TW": "用於編輯 Nextcloud 文件的桌面編輯器，winget 清單提供 Windows arm64 安裝程式。"
+  },
+  "caveats": [
+    {
+      "en": "Source covers Windows on Arm in general; RTX Spark was not tested.",
+      "zh-TW": "來源涵蓋一般 Windows on Arm，未針對 RTX Spark 測試。"
+    }
+  ],
+  "evidence": [
+    {
+      "url": "https://raw.githubusercontent.com/microsoft/winget-pkgs/master/manifests/n/Nextcloud/Office/9.3.10/Nextcloud.Office.installer.yaml",
+      "title": "winget manifest 9.3.10: Nextcloud-Office-DesktopEditors-9.3.10-0-windows-arm64.exe",
+      "type": "release",
+      "checked": "2026-12-31"
+    }
+  ],
+  "addedAt": "2026-12-31",
+  "verifiedAt": "2026-12-31"
+}

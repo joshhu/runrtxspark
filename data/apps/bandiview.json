@@ -7,7 +7,7 @@
   "scope": "windows-on-arm",
   "maturity": "stable",
   "confidence": "medium",
-  "version": "8.05",
+  "version": "8.06",
   "homepage": "https://www.bandisoft.com/bandiview/",
   "summary": {
     "en": "Image viewer from Korea. The winget manifest lists an arm64 installer.",
@@ -21,12 +21,12 @@
   ],
   "evidence": [
     {
-      "url": "https://raw.githubusercontent.com/microsoft/winget-pkgs/master/manifests/b/Bandisoft/BandiView/8.05/Bandisoft.BandiView.installer.yaml",
-      "title": "winget manifest 8.05: arm64 installer",
+      "url": "https://raw.githubusercontent.com/microsoft/winget-pkgs/master/manifests/b/Bandisoft/BandiView/8.06/Bandisoft.BandiView.installer.yaml",
+      "title": "winget manifest 8.06: arm64 installer",
       "type": "release",
-      "checked": "2026-12-01"
+      "checked": "2026-12-31"
     }
   ],
   "addedAt": "2026-12-01",
-  "verifiedAt": "2026-12-01"
+  "verifiedAt": "2026-12-31"
 }

@@ -1,0 +1,40 @@
+{
+  "id": "hd-kakumei-copydrive-8",
+  "name": "HD革命/CopyDrive Ver.8",
+  "vendor": "Function (Japan)",
+  "category": "utility",
+  "status": "native",
+  "scope": "windows-on-arm",
+  "maturity": "stable",
+  "confidence": "medium",
+  "version": "8.1.1",
+  "homepage": "https://function-fc.com/copydrive8forarm.html",
+  "summary": {
+    "en": "Japanese disk copy and backup tool with an Arm edition. Linaro records a native Arm64 build.",
+    "zh-TW": "日本的磁碟複製與備份工具，提供 Arm 版。Linaro 記錄有原生 Arm64 版本。"
+  },
+  "caveats": [
+    {
+      "en": "Source covers Windows on Arm in general; RTX Spark was not tested.",
+      "zh-TW": "來源涵蓋一般 Windows on Arm，未針對 RTX Spark 測試。"
+    },
+    {
+      "en": "Vendor page was not read; the result rests on the Linaro record alone.",
+      "zh-TW": "未讀取廠商頁面，結果僅依據 Linaro 記錄。"
+    },
+    {
+      "en": "Disk tools use low-level drivers; behavior on RTX Spark is unknown.",
+      "zh-TW": "磁碟工具使用底層驅動程式，在 RTX Spark 上的行為未知。"
+    }
+  ],
+  "evidence": [
+    {
+      "url": "https://raw.githubusercontent.com/Linaro/works-on-woa/staging/src/data/content/projects.json",
+      "title": "Linaro Works on WoA record hdcopydrivever8: native, 8.1.1, validated on Qualcomm, updated 2026-03-02",
+      "type": "aggregator",
+      "checked": "2026-12-31"
+    }
+  ],
+  "addedAt": "2026-12-31",
+  "verifiedAt": "2026-12-31"
+}

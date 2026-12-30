@@ -7,7 +7,7 @@
   "scope": "windows-on-arm",
   "maturity": "stable",
   "confidence": "high",
-  "version": "1.104.4",
+  "version": "1.106.5",
   "homepage": "https://tailscale.com",
   "summary": {
     "en": "Tailscale publishes a Windows Arm64 installer on its package site.",
@@ -27,12 +27,12 @@
       "checked": "2026-11-02"
     },
     {
-      "url": "https://raw.githubusercontent.com/microsoft/winget-pkgs/master/manifests/t/Tailscale/Tailscale/1.104.4/Tailscale.Tailscale.installer.yaml",
-      "title": "winget manifest 1.104.4: tailscale-setup-1.104.4-arm64.msi",
+      "url": "https://raw.githubusercontent.com/microsoft/winget-pkgs/master/manifests/t/Tailscale/Tailscale/1.106.5/Tailscale.Tailscale.installer.yaml",
+      "title": "winget manifest 1.106.5: tailscale-setup-1.106.5-arm64.msi",
       "type": "release",
-      "checked": "2026-12-01"
+      "checked": "2026-12-31"
     }
   ],
   "addedAt": "2026-11-02",
-  "verifiedAt": "2026-12-01"
+  "verifiedAt": "2026-12-31"
 }

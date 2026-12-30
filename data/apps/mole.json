@@ -1,0 +1,32 @@
+{
+  "id": "mole",
+  "name": "Mole",
+  "vendor": "Tw93",
+  "category": "utility",
+  "status": "native",
+  "scope": "windows-on-arm",
+  "maturity": "stable",
+  "confidence": "medium",
+  "version": "0.22.0",
+  "homepage": "https://mole.fit/windows",
+  "summary": {
+    "en": "PC cleaner, uninstaller and monitor. The winget manifest lists a Windows arm64 installer.",
+    "zh-TW": "電腦清理、解除安裝與監控工具，winget 清單提供 Windows arm64 安裝程式。"
+  },
+  "caveats": [
+    {
+      "en": "Source covers Windows on Arm in general; RTX Spark was not tested.",
+      "zh-TW": "來源涵蓋一般 Windows on Arm，未針對 RTX Spark 測試。"
+    }
+  ],
+  "evidence": [
+    {
+      "url": "https://raw.githubusercontent.com/microsoft/winget-pkgs/master/manifests/t/tw93/Mole/0.22.0/tw93.Mole.installer.yaml",
+      "title": "winget manifest 0.22.0: Tw93.Mole-0.22.0-win-arm64-Setup.exe",
+      "type": "release",
+      "checked": "2026-12-31"
+    }
+  ],
+  "addedAt": "2026-12-31",
+  "verifiedAt": "2026-12-31"
+}

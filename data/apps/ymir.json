@@ -1,0 +1,36 @@
+{
+  "id": "ymir",
+  "name": "Ymir",
+  "vendor": "StrikerX3",
+  "category": "game",
+  "status": "native",
+  "scope": "windows-on-arm",
+  "maturity": "stable",
+  "confidence": "medium",
+  "version": "0.4.1",
+  "homepage": "https://github.com/ymir-emu/Ymir",
+  "summary": {
+    "en": "Sega Saturn emulator (work in progress). The winget manifest lists a Windows ARM64 build.",
+    "zh-TW": "世嘉 Saturn 模擬器（開發中），winget 清單提供 Windows ARM64 版。"
+  },
+  "caveats": [
+    {
+      "en": "Source covers Windows on Arm in general; RTX Spark was not tested.",
+      "zh-TW": "來源涵蓋一般 Windows on Arm，未針對 RTX Spark 測試。"
+    },
+    {
+      "en": "Emulator is described as work in progress.",
+      "zh-TW": "此模擬器仍在開發中。"
+    }
+  ],
+  "evidence": [
+    {
+      "url": "https://raw.githubusercontent.com/microsoft/winget-pkgs/master/manifests/s/StrikerX3/Ymir/0.4.1/StrikerX3.Ymir.installer.yaml",
+      "title": "winget manifest 0.4.1: ymir-windows-ARM64-v0.4.1.zip",
+      "type": "release",
+      "checked": "2026-12-31"
+    }
+  ],
+  "addedAt": "2026-12-31",
+  "verifiedAt": "2026-12-31"
+}

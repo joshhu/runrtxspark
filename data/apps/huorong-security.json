@@ -1,0 +1,40 @@
+{
+  "id": "huorong-security",
+  "name": "火绒安全 (Huorong Security)",
+  "vendor": "Beijing Huorong Network Technology",
+  "category": "utility",
+  "status": "native",
+  "scope": "windows-on-arm",
+  "maturity": "stable",
+  "confidence": "medium",
+  "version": "6.0.5.4",
+  "homepage": "https://www.huorong.cn/",
+  "summary": {
+    "en": "Chinese antivirus. Linaro records a native Arm64 build.",
+    "zh-TW": "中國的防毒軟體。Linaro 記錄有原生 Arm64 版本。"
+  },
+  "caveats": [
+    {
+      "en": "Source covers Windows on Arm in general; RTX Spark was not tested.",
+      "zh-TW": "來源涵蓋一般 Windows on Arm，未針對 RTX Spark 測試。"
+    },
+    {
+      "en": "Vendor page was not read; the result rests on the Linaro record alone.",
+      "zh-TW": "未讀取廠商頁面，結果僅依據 Linaro 記錄。"
+    },
+    {
+      "en": "Security software installs drivers; check driver support on RTX Spark before relying on it.",
+      "zh-TW": "安全軟體會安裝驅動程式，使用前請確認 RTX Spark 的驅動支援。"
+    }
+  ],
+  "evidence": [
+    {
+      "url": "https://raw.githubusercontent.com/Linaro/works-on-woa/staging/src/data/content/projects.json",
+      "title": "Linaro Works on WoA record huorongsecurity: native, 6.0.5.4, validated on Qualcomm, updated 2026-03-02",
+      "type": "aggregator",
+      "checked": "2026-12-31"
+    }
+  ],
+  "addedAt": "2026-12-31",
+  "verifiedAt": "2026-12-31"
+}
