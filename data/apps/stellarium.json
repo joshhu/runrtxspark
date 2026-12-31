@@ -1,0 +1,32 @@
+{
+  "id": "stellarium",
+  "name": "Stellarium",
+  "vendor": "Stellarium Team",
+  "category": "utility",
+  "status": "native",
+  "scope": "windows-on-arm",
+  "maturity": "stable",
+  "confidence": "medium",
+  "version": "26.4",
+  "homepage": "https://stellarium.org",
+  "summary": {
+    "en": "Open-source planetarium. The release ships a stellarium-26.4-qt6-arm64.exe installer.",
+    "zh-TW": "開源的天象儀軟體。發行版提供 stellarium-26.4-qt6-arm64.exe 安裝程式。"
+  },
+  "caveats": [
+    {
+      "en": "Source covers Windows on Arm in general; RTX Spark was not tested.",
+      "zh-TW": "來源涵蓋一般 Windows on Arm，未針對 RTX Spark 測試。"
+    }
+  ],
+  "evidence": [
+    {
+      "url": "https://raw.githubusercontent.com/microsoft/winget-pkgs/master/manifests/s/Stellarium/Stellarium/26.4/Stellarium.Stellarium.installer.yaml",
+      "title": "winget manifest 26.4: stellarium-26.4-qt6-arm64.exe",
+      "type": "release",
+      "checked": "2027-01-01"
+    }
+  ],
+  "addedAt": "2027-01-01",
+  "verifiedAt": "2027-01-01"
+}

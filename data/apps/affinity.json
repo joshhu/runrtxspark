@@ -17,7 +17,7 @@
       "url": "https://affinity.studio/download",
       "title": "Affinity downloads",
       "type": "vendor",
-      "checked": "2026-11-15"
+      "checked": "2027-01-01"
     },
     {
       "url": "https://learn.microsoft.com/surface/surface-arm-faq",
@@ -27,5 +27,5 @@
     }
   ],
   "addedAt": "2026-10-31",
-  "verifiedAt": "2026-12-02"
+  "verifiedAt": "2027-01-01"
 }

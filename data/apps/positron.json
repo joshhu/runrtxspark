@@ -1,0 +1,32 @@
+{
+  "id": "positron",
+  "name": "Positron",
+  "vendor": "Posit",
+  "category": "developer",
+  "status": "native",
+  "scope": "windows-on-arm",
+  "maturity": "stable",
+  "confidence": "medium",
+  "version": "2026.12.0",
+  "homepage": "https://positron.posit.co",
+  "summary": {
+    "en": "Data science IDE from Posit for R and Python. The winget manifest lists arm64 user and system installers.",
+    "zh-TW": "Posit 推出的 R 與 Python 資料科學 IDE。winget 清單提供 arm64 的使用者與系統安裝程式。"
+  },
+  "caveats": [
+    {
+      "en": "Source covers Windows on Arm in general; RTX Spark was not tested.",
+      "zh-TW": "來源涵蓋一般 Windows on Arm，未針對 RTX Spark 測試。"
+    }
+  ],
+  "evidence": [
+    {
+      "url": "https://raw.githubusercontent.com/microsoft/winget-pkgs/master/manifests/p/Posit/Positron/2026.12.0/Posit.Positron.installer.yaml",
+      "title": "winget manifest 2026.12.0: Positron-2026.12.0-353-Setup-arm64.exe",
+      "type": "release",
+      "checked": "2027-01-01"
+    }
+  ],
+  "addedAt": "2027-01-01",
+  "verifiedAt": "2027-01-01"
+}

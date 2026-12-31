@@ -1,0 +1,32 @@
+{
+  "id": "duckstation",
+  "name": "DuckStation",
+  "vendor": "Stenzek",
+  "category": "game",
+  "status": "native",
+  "scope": "windows-on-arm",
+  "maturity": "stable",
+  "confidence": "medium",
+  "version": "0.1.13282",
+  "homepage": "https://www.duckstation.org",
+  "summary": {
+    "en": "PlayStation 1 emulator. The release ships duckstation-windows-arm64-release.zip.",
+    "zh-TW": "PlayStation 1 模擬器。發行版提供 duckstation-windows-arm64-release.zip。"
+  },
+  "caveats": [
+    {
+      "en": "Source covers Windows on Arm in general; RTX Spark was not tested.",
+      "zh-TW": "來源涵蓋一般 Windows on Arm，未針對 RTX Spark 測試。"
+    }
+  ],
+  "evidence": [
+    {
+      "url": "https://raw.githubusercontent.com/microsoft/winget-pkgs/master/manifests/s/Stenzek/DuckStation/0.1.13282/Stenzek.DuckStation.installer.yaml",
+      "title": "winget manifest 0.1.13282: duckstation-windows-arm64-release.zip",
+      "type": "release",
+      "checked": "2027-01-01"
+    }
+  ],
+  "addedAt": "2027-01-01",
+  "verifiedAt": "2027-01-01"
+}
