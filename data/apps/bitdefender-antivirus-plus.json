@@ -1,0 +1,36 @@
+{
+  "id": "bitdefender-antivirus-plus",
+  "name": "Bitdefender Antivirus Plus",
+  "vendor": "Bitdefender",
+  "category": "utility",
+  "status": "native",
+  "scope": "windows-on-arm",
+  "maturity": "stable",
+  "confidence": "medium",
+  "version": "27.0.38.163",
+  "homepage": "https://www.bitdefender.com/consumer/support/answer/1776/",
+  "summary": {
+    "en": "Consumer antivirus. Linaro records a native Arm64 build.",
+    "zh-TW": "消費型防毒軟體。Linaro 記錄為原生 Arm64 版本。"
+  },
+  "caveats": [
+    {
+      "en": "Source covers Windows on Arm in general; RTX Spark was not tested.",
+      "zh-TW": "來源涵蓋一般 Windows on Arm，未針對 RTX Spark 測試。"
+    },
+    {
+      "en": "Result rests on the Linaro catalog (validated on qualcomm hardware, last updated 2026-03-02); the vendor page was not read.",
+      "zh-TW": "結果依據 Linaro 目錄（於 qualcomm 硬體驗證，最後更新 2026-03-02），未讀取原廠頁面。"
+    }
+  ],
+  "evidence": [
+    {
+      "url": "https://raw.githubusercontent.com/Linaro/works-on-woa/staging/src/data/content/projects.json",
+      "title": "Linaro Works on WoA record: Bitdefender Antivirus Plus 27.0.38.163, native",
+      "type": "aggregator",
+      "checked": "2027-01-02"
+    }
+  ],
+  "addedAt": "2027-01-02",
+  "verifiedAt": "2027-01-02"
+}

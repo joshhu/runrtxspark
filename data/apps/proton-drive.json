@@ -24,9 +24,9 @@
       "url": "https://raw.githubusercontent.com/microsoft/winget-pkgs/master/manifests/p/Proton/ProtonDrive/3.1.0/Proton.ProtonDrive.installer.yaml",
       "title": "winget manifest 3.1.0: arm64 installer",
       "type": "release",
-      "checked": "2026-12-02"
+      "checked": "2027-01-02"
     }
   ],
   "addedAt": "2026-12-02",
-  "verifiedAt": "2026-12-02"
+  "verifiedAt": "2027-01-02"
 }

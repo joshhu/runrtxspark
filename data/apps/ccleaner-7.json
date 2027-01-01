@@ -1,0 +1,36 @@
+{
+  "id": "ccleaner-7",
+  "name": "CCleaner 7",
+  "vendor": "Piriform (Gen Digital)",
+  "category": "utility",
+  "status": "native",
+  "scope": "windows-on-arm",
+  "maturity": "stable",
+  "confidence": "medium",
+  "version": "7.2.1080.1295",
+  "homepage": "https://apps.microsoft.com/detail/XPFCWP0SQWXM3V",
+  "summary": {
+    "en": "PC cleanup and optimization utility. Linaro records a native Arm64 build.",
+    "zh-TW": "電腦清理與最佳化工具。Linaro 記錄為原生 Arm64 版本。"
+  },
+  "caveats": [
+    {
+      "en": "Source covers Windows on Arm in general; RTX Spark was not tested.",
+      "zh-TW": "來源涵蓋一般 Windows on Arm，未針對 RTX Spark 測試。"
+    },
+    {
+      "en": "Result rests on the Linaro catalog (validated on qualcomm hardware, last updated 2026-05-08); the vendor page was not read.",
+      "zh-TW": "結果依據 Linaro 目錄（於 qualcomm 硬體驗證，最後更新 2026-05-08），未讀取原廠頁面。"
+    }
+  ],
+  "evidence": [
+    {
+      "url": "https://raw.githubusercontent.com/Linaro/works-on-woa/staging/src/data/content/projects.json",
+      "title": "Linaro Works on WoA record: CCleaner 7 7.2.1080.1295, native",
+      "type": "aggregator",
+      "checked": "2027-01-02"
+    }
+  ],
+  "addedAt": "2027-01-02",
+  "verifiedAt": "2027-01-02"
+}

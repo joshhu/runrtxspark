@@ -1,0 +1,36 @@
+{
+  "id": "rtx-spark-egpu",
+  "name": "RTX-Spark-eGPU",
+  "vendor": "thatguywob",
+  "category": "utility",
+  "status": "native",
+  "scope": "rtx-spark",
+  "maturity": "community",
+  "confidence": "low",
+  "version": "no release",
+  "homepage": "https://github.com/thatguywob/RTX-Spark-eGPU",
+  "summary": {
+    "en": "Community PowerShell scripts that bind the RTX Spark ARM64 driver to an external NVIDIA eGPU over USB4/Thunderbolt on Windows on Arm. The scripts run natively on ARM64 PowerShell.",
+    "zh-TW": "社群提供的 PowerShell 腳本，可在 Windows on Arm 上透過 USB4/Thunderbolt 將 RTX Spark 的 ARM64 驅動程式綁定到外接 NVIDIA eGPU。腳本以原生 ARM64 PowerShell 執行。"
+  },
+  "caveats": [
+    {
+      "en": "The README calls this an unsupported driver binding. Its tested-hardware table cites forum reports on an HP OmniBook X 14: an RTX 4070 and an RTX 3090 work (Code 43 can return), an RTX 5090 fails with Code 12, and an NVIDIA A2 stays at Code 43.",
+      "zh-TW": "README 自稱這是不受支援的驅動程式綁定。其測試硬體表引用 HP OmniBook X 14 上的論壇回報：RTX 4070 與 RTX 3090 可用（Code 43 可能再次出現），RTX 5090 出現 Code 12 而失敗，NVIDIA A2 仍為 Code 43。"
+    },
+    {
+      "en": "Repository has no releases and only a few commits; the results are self-reported, and the author notes that live inspection does not establish CUDA, graphics or safe hot-removal support.",
+      "zh-TW": "儲存庫沒有正式發行版且提交數很少；結果為自述，作者並說明即時檢查無法確認 CUDA、圖形或安全熱移除的支援。"
+    }
+  ],
+  "evidence": [
+    {
+      "url": "https://github.com/thatguywob/RTX-Spark-eGPU",
+      "title": "README: eGPU driver-binding scripts and tested-hardware table for RTX Spark (Windows on Arm)",
+      "type": "community",
+      "checked": "2027-01-02"
+    }
+  ],
+  "addedAt": "2027-01-02",
+  "verifiedAt": "2027-01-02"
+}

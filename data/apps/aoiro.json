@@ -1,0 +1,40 @@
+{
+  "id": "aoiro",
+  "name": "Aoiro (会計アプリAoiro)",
+  "vendor": "Aoiro",
+  "category": "productivity",
+  "status": "prism",
+  "scope": "windows-on-arm",
+  "maturity": "stable",
+  "confidence": "medium",
+  "version": "x64 1.9.12",
+  "homepage": "https://apps.microsoft.com/detail/9PN4250XKSSL",
+  "summary": {
+    "en": "Japanese bookkeeping app used for blue-form tax returns (e-Tax filing). Linaro records it as running through emulation.",
+    "zh-TW": "日本記帳應用程式，用於青色申告（e-Tax 報稅）。Linaro 記錄為透過模擬執行。"
+  },
+  "caveats": [
+    {
+      "en": "Source covers Windows on Arm in general; RTX Spark was not tested.",
+      "zh-TW": "來源涵蓋一般 Windows on Arm，未針對 RTX Spark 測試。"
+    },
+    {
+      "en": "Result rests on the Linaro catalog (validated on qualcomm hardware, last updated 2026-03-02); the vendor page was not read.",
+      "zh-TW": "結果依據 Linaro 目錄（於 qualcomm 硬體驗證，最後更新 2026-03-02），未讀取原廠頁面。"
+    }
+  ],
+  "evidence": [
+    {
+      "url": "https://raw.githubusercontent.com/Linaro/works-on-woa/staging/src/data/content/projects.json",
+      "title": "Linaro Works on WoA record: Aoiro (会計アプリAoiro) 1.9.12, emulation",
+      "type": "aggregator",
+      "checked": "2027-01-02"
+    }
+  ],
+  "addedAt": "2027-01-02",
+  "verifiedAt": "2027-01-02",
+  "aliases": [
+    "会計アプリAoiro",
+    "Aoiro 青色申告"
+  ]
+}

@@ -1,0 +1,36 @@
+{
+  "id": "avast-premium-security",
+  "name": "Avast Premium Security",
+  "vendor": "Gen Digital (Avast)",
+  "category": "utility",
+  "status": "native",
+  "scope": "windows-on-arm",
+  "maturity": "stable",
+  "confidence": "medium",
+  "version": "24.7.9311.1963",
+  "homepage": "https://www.avast.com/en-in/premium-security#pc",
+  "summary": {
+    "en": "Consumer security suite. Linaro records a native Arm64 build.",
+    "zh-TW": "消費型資安防護軟體。Linaro 記錄為原生 Arm64 版本。"
+  },
+  "caveats": [
+    {
+      "en": "Source covers Windows on Arm in general; RTX Spark was not tested.",
+      "zh-TW": "來源涵蓋一般 Windows on Arm，未針對 RTX Spark 測試。"
+    },
+    {
+      "en": "Result rests on the Linaro catalog (validated on qualcomm hardware, last updated 2026-03-02); the vendor page was not read.",
+      "zh-TW": "結果依據 Linaro 目錄（於 qualcomm 硬體驗證，最後更新 2026-03-02），未讀取原廠頁面。"
+    }
+  ],
+  "evidence": [
+    {
+      "url": "https://raw.githubusercontent.com/Linaro/works-on-woa/staging/src/data/content/projects.json",
+      "title": "Linaro Works on WoA record: Avast Premium Security 24.7.9311.1963, native",
+      "type": "aggregator",
+      "checked": "2027-01-02"
+    }
+  ],
+  "addedAt": "2027-01-02",
+  "verifiedAt": "2027-01-02"
+}

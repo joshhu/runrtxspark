@@ -1,0 +1,40 @@
+{
+  "id": "zwcad",
+  "name": "ZWCAD (中望CAD)",
+  "vendor": "ZWSOFT",
+  "category": "creative",
+  "status": "prism",
+  "scope": "windows-on-arm",
+  "maturity": "stable",
+  "confidence": "medium",
+  "version": "x64 26.5.0.181",
+  "homepage": "https://www.zwsoft.cn/product/zwcad",
+  "summary": {
+    "en": "Chinese 2D/3D CAD program widely used as an AutoCAD alternative. Linaro records it as running through emulation.",
+    "zh-TW": "中國廣泛使用的 2D/3D CAD 軟體，常作為 AutoCAD 替代品。Linaro 記錄為透過模擬執行。"
+  },
+  "caveats": [
+    {
+      "en": "Source covers Windows on Arm in general; RTX Spark was not tested.",
+      "zh-TW": "來源涵蓋一般 Windows on Arm，未針對 RTX Spark 測試。"
+    },
+    {
+      "en": "Result rests on the Linaro catalog (validated on qualcomm hardware, last updated 2026-03-02); the vendor page was not read.",
+      "zh-TW": "結果依據 Linaro 目錄（於 qualcomm 硬體驗證，最後更新 2026-03-02），未讀取原廠頁面。"
+    }
+  ],
+  "evidence": [
+    {
+      "url": "https://raw.githubusercontent.com/Linaro/works-on-woa/staging/src/data/content/projects.json",
+      "title": "Linaro Works on WoA record: ZWCAD (中望CAD) 26.5.0.181, emulation",
+      "type": "aggregator",
+      "checked": "2027-01-02"
+    }
+  ],
+  "addedAt": "2027-01-02",
+  "verifiedAt": "2027-01-02",
+  "aliases": [
+    "中望CAD",
+    "ZWSoft CAD"
+  ]
+}

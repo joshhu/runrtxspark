@@ -1,0 +1,36 @@
+{
+  "id": "adobe-digital-editions",
+  "name": "Adobe Digital Editions",
+  "vendor": "Adobe",
+  "category": "adobe",
+  "status": "prism",
+  "scope": "windows-on-arm",
+  "maturity": "stable",
+  "confidence": "medium",
+  "version": "x64 4.5.12.112",
+  "homepage": "https://www.adobe.com/in/solutions/ebook/digital-editions/download.html",
+  "summary": {
+    "en": "E-book and PDF reader for DRM-protected library books. Linaro records it as running through emulation.",
+    "zh-TW": "可閱讀受 DRM 保護之電子書與 PDF 的閱讀程式。Linaro 記錄為透過模擬執行。"
+  },
+  "caveats": [
+    {
+      "en": "Source covers Windows on Arm in general; RTX Spark was not tested.",
+      "zh-TW": "來源涵蓋一般 Windows on Arm，未針對 RTX Spark 測試。"
+    },
+    {
+      "en": "Result rests on the Linaro catalog (validated on qualcomm hardware, last updated 2026-03-02); the vendor page was not read.",
+      "zh-TW": "結果依據 Linaro 目錄（於 qualcomm 硬體驗證，最後更新 2026-03-02），未讀取原廠頁面。"
+    }
+  ],
+  "evidence": [
+    {
+      "url": "https://raw.githubusercontent.com/Linaro/works-on-woa/staging/src/data/content/projects.json",
+      "title": "Linaro Works on WoA record: Adobe Digital Editions 4.5.12.112, emulation",
+      "type": "aggregator",
+      "checked": "2027-01-02"
+    }
+  ],
+  "addedAt": "2027-01-02",
+  "verifiedAt": "2027-01-02"
+}
